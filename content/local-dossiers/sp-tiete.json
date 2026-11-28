@@ -17,7 +17,7 @@
       "organization": "Prefeitura de Tietê",
       "documentTitle": "Comunicado — Recesso do Procon/PAV",
       "sourceLocation": "https://www.tiete.sp.gov.br/noticia/5120/comunicado-recesso-do-proconpav/",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-11-28",
       "extractedFact": "Comunicado de 09/11/2026: o Procon/PAV estará em recesso entre os dias 09 e 27 de novembro, sem atendimento presencial; nesse período, os consumidores poderão registrar denúncias e buscar orientações pelos canais digitais oficiais da Fundação Procon-SP e da Receita Federal.",
       "relevanceToReader": "Quem precisa reclamar de banco ou financeira em novembro não encontra o balcão aberto e precisa do canal digital."
     },
@@ -25,7 +25,7 @@
       "organization": "Prefeitura de Tietê",
       "documentTitle": "Procon — como reclamar (portal da Prefeitura)",
       "sourceLocation": "https://www.tiete.sp.gov.br/prefeitura/detalhe-departamento/51/assuntos-juridicos/",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-11-28",
       "extractedFact": "Procon de Tietê: Praça Dr. J. A. Correa, 127 — Centro; (15) 3282-1575; procontiete@tiete.sp.gov.br; atendimento das 08h às 12h e das 13h às 17h. Para assuntos financeiros (financiamentos, cartões de crédito, bancos, consórcios, leasing), documentos necessários: contrato, proposta, comprovantes de pagamento, faturas, extratos; juntar boletim de ocorrência no caso de saques indevidos e apólice no caso de seguro. Reclamações anônimas não são acolhidas.",
       "relevanceToReader": "Saber o que levar evita a segunda viagem; e a lista mostra que BO é exigido em saque indevido."
     },
@@ -33,7 +33,7 @@
       "organization": "Fundação Procon-SP",
       "documentTitle": "Tietê — Procon municipal",
       "sourceLocation": "https://www.procon.sp.gov.br/tiete/",
-      "checkedAt": "2026-11-09",
+      "checkedAt": "2026-11-28",
       "extractedFact": "Procon Tietê: Praça Dr. J. A. Correa, 127, Centro, CEP 18530-039; telefone (15) 3282-1575; atendimento de segunda a sexta das 8h às 12h e das 13h às 17h.",
       "relevanceToReader": "Endereço, telefone e horário coincidem com a página da Prefeitura."
     },
@@ -44,14 +44,22 @@
       "checkedAt": "2026-11-09",
       "extractedFact": "A página de departamento descreve o Banco do Povo Paulista como parceria do Estado com a Prefeitura e indica a entrega de pedidos na Rua Presidente Kennedy, 23, Centro, mas traz condições antigas (juros de 1% ao mês, até R$ 5.000, contratação pelo Banco Nossa Caixa), incompatíveis com a carta de serviços estadual vigente.",
       "relevanceToReader": "Mostra que a página municipal do programa está desatualizada; o endereço atual precisa ser confirmado por telefone."
+    },
+    {
+      "organization": "Prefeitura de Tietê",
+      "documentTitle": "Procon Municipal de Tietê / SP — página de instituições",
+      "sourceLocation": "https://www.tiete.sp.gov.br/pagina/20/instituicoes/sub-pagina/30/",
+      "checkedAt": "2026-11-28",
+      "extractedFact": "A página mostra horário de atendimento das 12h às 17h, endereço Rua Bento Antonio de Moraes, 78, Centro, telefone (15) 3282-1575 e e-mail procon@tiete.sp.gov.br — dados que divergem da página do departamento de Assuntos Jurídicos e do registro da Fundação Procon-SP.",
+      "relevanceToReader": "É a página que a visão de IA do Google cita para o horário; o guia declara a divergência e orienta a ligar antes."
     }
   ],
   "consumerProtectionResources": [
     {
       "organization": "Procon Tietê",
-      "service": "Praça Dr. J. A. Correa, 127 — Centro; (15) 3282-1575; procontiete@tiete.sp.gov.br; segunda a sexta, 8h–12h e 13h–17h. Em recesso, sem atendimento presencial, de 09 a 27/11/2026",
+      "service": "Praça Dr. J. A. Correa, 127 — Centro; (15) 3282-1575; procontiete@tiete.sp.gov.br; segunda a sexta, 8h–12h e 13h–17h. Recesso sem atendimento presencial de 09 a 27/11/2026; reabertura sem aviso oficial até 28/11/2026",
       "officialSource": "https://www.tiete.sp.gov.br/prefeitura/detalhe-departamento/51/assuntos-juridicos/",
-      "checkedAt": "2026-11-09"
+      "checkedAt": "2026-11-28"
     },
     {
       "organization": "Consumidor.gov.br (plataforma federal)",
@@ -78,7 +86,127 @@
   ],
   "pendingVerification": [
     "Endereço e telefone atuais do Banco do Povo Paulista em Tietê: páginas oficiais citam Rua Presidente Kennedy, 23; Rua São Benedito, 98 (ACET); e Casa do Empreendedor, Rua Domingos Aparecido Lazarin, 19. O site estadual do programa estava fora do ar em 09/11/2026.",
-    "Confirmação da reabertura do atendimento presencial do Procon após 27/11/2026.",
-    "Significado de 'PAV' no comunicado do recesso (a nota cita a Receita Federal como canal alternativo)."
+    "Significado de 'PAV' no comunicado do recesso (a nota cita a Receita Federal como canal alternativo).",
+    "Confirmação da reabertura do atendimento presencial do Procon após o recesso de 09 a 27/11/2026: em 28/11/2026, nem o comunicado nem a lista de notícias da Prefeitura traziam aviso de reabertura ou prorrogação.",
+    "Horário e endereço do Procon na página de instituições do portal (sub-página 30): 12h às 17h, Rua Bento Antonio de Moraes, 78, procon@tiete.sp.gov.br, em divergência com a página do departamento e a da Fundação Procon-SP (Praça Dr. J. A. Correa, 127; 8h–12h e 13h–17h)."
+  ],
+  "serpEvidence": [
+    {
+      "busca": "procon tietê",
+      "data": "2026-11-28",
+      "aparelho": "mobile",
+      "local": "Tiete,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "procon tietê telefone",
+        "procon tietê sp",
+        "procon tiete endereco",
+        "procon tiete sp endereço"
+      ],
+      "pessoasTambemPerguntam": [],
+      "outrasPesquisas": [],
+      "visaoDeIA": {
+        "texto": [
+          "O Procon Municipal de Tietê / SP [Início do texto destacado] atende consultas, orientações e reclamações de consumo na cidade [Fim do texto destacado] .",
+          "Informações e contato",
+          "Endereço cadastrado no Procon-SP: Praça Dr. J. A. Correa, 127, Centro, Tietê/SP (CEP 18530-039). ; Telefone: (15) 3282-1575. ; Horário de atendimento: 12h às 17h (informado na página municipal). Nota: Em comunicado de novembro de 2026, a Prefeitura informou recesso do Procon/PAV de 9 a 27 de novembro de 2026, e hoje é sábado.",
+          "Como registrar reclamação",
+          "Identificação: Reclamações anônimas não são aceitas. ; Documentos: Tenha em mãos comprovantes (contrato, nota fiscal, cupom, faturas, extratos ou comprovantes de pagamento) e os dados completos do fornecedor (nome, endereço e telefone). ; Canais digitais: Reclamações e orientações também podem ser feitas pelo portal Procon-SP e pela plataforma Consumidor.gov.br.",
+          "Se você quiser, informe o tipo de problema (como cobrança indevida, banco, telefonia ou produto com defeito) e se você já tem documentos e comprovantes para eu orientar o próximo passo."
+        ],
+        "fontes": [
+          {
+            "fonte": "Prefeitura Municipal de Tietê",
+            "link": "https://www.tiete.sp.gov.br/pagina/20/instituicoes/sub-pagina/30/"
+          },
+          {
+            "fonte": "Procon-SP",
+            "link": "https://www.procon.sp.gov.br/tiete/"
+          },
+          {
+            "fonte": "Prefeitura Municipal de Tietê",
+            "link": "https://www.tiete.sp.gov.br/noticia/1660/prefeitura-informa-sobre-atendimento-do-procon/"
+          },
+          {
+            "fonte": "Instagram",
+            "link": "https://www.instagram.com/p/DTOK9txjew-/"
+          },
+          {
+            "fonte": "Procon-SP",
+            "link": "https://www.procon.sp.gov.br/"
+          },
+          {
+            "fonte": "www.gov.br",
+            "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/consumidor-gov-br-saiba-como-registrar-uma-reclamacao-pela-plataforma"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "https://www.procon.sp.gov.br/category/instituciona...",
+          "link": "https://www.procon.sp.gov.br/category/institucional/page/19/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Unidade móvel do Procon.SP atende consumidores com dívidas e dúvidas no ...",
+          "link": "https://www.jornalspnorte.com.br/unidade-movel-do-procon-sp-atende-consumidores-com-dividas-e-duvidas/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Procon - Centro, Tietê, SP",
+          "link": "https://www.apontador.com.br/local/sp/tiete/defesa_do_consumidor/C40387581F3E5D3E58/procon.html"
+        },
+        {
+          "posicao": 4,
+          "titulo": "procon",
+          "link": "https://saocarlos.sp.gov.br/index.php/utilidade-publica/procon.html"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Notificação do Procon para fornecedores de Pontal",
+          "link": "https://servicos.sp.gov.br/fcarta/BE3C9721-5F51-4B59-AD8E-15E7C876ADB4"
+        },
+        {
+          "posicao": 6,
+          "titulo": "EXPEDIENTE INTERNO",
+          "link": "https://www.procon.sp.gov.br/agenda/expediente-interno/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "https://www.saopaulo.sp.gov.br/secretaria-da-justi...",
+          "link": "https://www.saopaulo.sp.gov.br/secretaria-da-justica-e-cidadania/black-friday-procon-sp-tem-espaco-exclusivo-para-reclamacoes/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Servico Consumidor API",
+          "link": "https://servicos.procon.sp.gov.br/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Reclamar no Consumidor.gov.br em Tietê (SP): como agir com segurança | Agiotagem",
+          "link": "https://agiotagem.com.br/cidades/sp/tiete/consumidor-gov/"
+        }
+      ],
+      "mapa": []
+    }
+  ],
+  "serpNotes": {
+    "formato": "'procon tietê' (celular, Tietê): sem mapa, sem PAA e sem outras pesquisas; orgânicos fracos (listagens do Procon-SP, jornal, apontador, outras cidades, agiotagem.com.br). Busca de endereço e telefone: a página continua guia de texto.",
+    "visaoDeIA": "Resposta em lista: endereço e telefone do registro do Procon-SP, horário 12h às 17h tirado da página de instituições da Prefeitura, nota sobre o recesso de 9 a 27/11, documentos e canais digitais. Cita prefeitura (2x), Procon-SP (2x), Instagram e gov.br.",
+    "concorrentes": "Nenhum guia forte: Procon-SP com páginas de categoria, apontador, jornal regional e agiotagem.com.br na 9ª posição."
+  },
+  "serpImpact": [
+    {
+      "dado": "Autocompletar 'telefone', 'endereço', 'sp endereço'",
+      "efeito": "Abertura com endereço, telefone e horário logo na primeira frase."
+    },
+    {
+      "dado": "Visão de IA com horário 12h às 17h (página de instituições)",
+      "efeito": "Conferência das três páginas oficiais; a divergência ficou declarada no guia e no FAQ do horário, com a orientação de ligar antes."
+    },
+    {
+      "dado": "Visão de IA com a nota do recesso de 9 a 27/11",
+      "efeito": "Seção do recesso no passado, com a lacuna declarada: sem aviso oficial de reabertura até 28/11."
+    }
   ]
 }
