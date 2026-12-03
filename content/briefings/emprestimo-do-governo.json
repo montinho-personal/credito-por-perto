@@ -165,12 +165,106 @@
         }
       ],
       "mapa": []
+    },
+    {
+      "busca": "empréstimo do governo para reforma de casa",
+      "data": "2026-12-03",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "empréstimo do governo para reforma de casa como funciona",
+        "emprestimo do governo para reforma de casas",
+        "empréstimo do governo para construção",
+        "empréstimo do governo para comprar casa",
+        "empréstimo do governo para casa"
+      ],
+      "pessoasTambemPerguntam": [
+        "Como vai funcionar o empréstimo do governo para reforma de casa?",
+        "Quem tem direito ao auxílio reforma?",
+        "Como se inscrever no programa reforma casa Brasil?",
+        "Qual banco libera empréstimo para reforma de casa?"
+      ],
+      "outrasPesquisas": [],
+      "visaoDeIA": {
+        "texto": [
+          "O Reforma Casa Brasil é a linha de crédito do governo federal, operada pela CAIXA, para reformas em imóveis urbanos já existentes. Ele oferece empréstimos de R$ 10.000 a R$ 50.000, com juros de 0,99% ao mês, prazos de 36 a 72 meses e sem cobrança de taxas.",
+          "Principais condições e requisitos",
+          "Valor do crédito: de R$ 10.000 a R$ 50.000 (sujeito à análise de crédito e capacidade de pagamento). ; Renda familiar: renda bruta familiar de até R$ 13.000. ; Juros e prazo: 0,99% ao mês, parcelamento de 36 a 72 meses, sem taxas. ; Liberação do dinheiro: 90% inicial e 10% após o envio de fotos da obra concluída (em até 55 dias). ; Regras do imóvel: deve ser moradia urbana (não alugada a terceiros), fora de área de risco e sem construção irregular.",
+          "O que pode ser feito com o recurso",
+          "Instalações elétricas e hidráulicas. ; Correção de infiltrações, reboco, revestimento e pintura. ; Troca de telhado, portas e janelas. ; Acessibilidade, energia solar e construção de novos cômodos.",
+          "Como solicitar",
+          "A solicitação e o envio de fotos podem ser feitos pelos canais digitais da CAIXA (site e aplicativo). Quando a renda familiar envolve mais de uma pessoa, o atendimento é direcionado a uma agência da CAIXA com documentos de identificação (RG/CPF) e comprovante de endereço dos participantes.",
+          "Para detalhes oficiais, consulte a página do Reforma Casa Brasil | CAIXA ou a orientação do serviço no Portal Gov.br.",
+          "Para eu te ajudar a verificar o enquadramento e simular melhor, informe:",
+          "A renda bruta mensal da família (e se envolve mais de uma pessoa) ; O valor estimado da reforma e o tipo de serviço (ex.: telhado, hidráulica, novo cômodo) ; Se o imóvel é próprio e fica em área urbana"
+        ],
+        "fontes": [
+          {
+            "fonte": "Caixa",
+            "link": "https://www.caixa.gov.br/voce/habitacao/reforma-casa-brasil/Paginas/default.aspx"
+          },
+          {
+            "fonte": "GOV.BR",
+            "link": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/reforma-casa-brasil"
+          },
+          {
+            "fonte": "Caixa",
+            "link": "https://www.caixa.gov.br/voce/habitacao/reforma-casa-brasil/perguntas-frequentes/Paginas/default.aspx"
+          },
+          {
+            "fonte": "GOV.BR",
+            "link": "https://www.gov.br/pt-br/servicos/obter-recurso-do-programa-reforma-casa-brasil-para-reforma-de-moradias"
+          },
+          {
+            "fonte": "Facebook",
+            "link": "https://www.facebook.com/pagoufacil/videos/reforma-casa-brasil-j%C3%A1-ouviu-falar-esse-%C3%A9-uma-linha-de-empr%C3%A9stimo-do-minha-casa/1663143305346640/"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Programa de governo Lula para financiar obras em moradias se chamará Reforma Casa Brasil - Folha",
+          "link": "https://www1.folha.uol.com.br/colunas/painel/2025/10/programa-de-governo-lula-para-financiar-obras-em-moradias-se-chamara-reforma-casa-brasil.shtml"
+        },
+        {
+          "posicao": 2,
+          "titulo": "QUAIS SÃO OS SERVIÇOS PARA SOLICITAR O EMPRESTIMO REFORMA CASA BRASIL?",
+          "link": "https://www.instagram.com/reel/DTA39oRESAL/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Governo libera crédito para reformar casa com juros a partir de 1,17%",
+          "link": "https://www.agazeta.com.br/economia/governo-libera-credito-para-reformar-casa-com-juros-a-partir-de-117-1125"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Caixa inicia contratações do programa Reforma Casa Brasil",
+          "link": "https://www.youtube.com/watch?v=Pix2kMBMkdA"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Moradia - Veja o que é preciso para entrar no programa do governo de crédito para reforma da casa",
+          "link": "https://www.opoder.com.br/noticias/27857/moradia-veja-o-que-e-preciso-para-entrar-no-programa-do-governo-de-credito-para-reforma-da-casa"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Programa Reforma Casa Brasil oferece crédito com juros reduzidos para obras e melhorias",
+          "link": "https://iclnoticias.com.br/economia/reforma-casa-brasil-juros-baixos/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Linha de crédito para reforma de casas dará empréstimo de até R$ 100 mil para 2 mi de famílias",
+          "link": "https://ndmais.com.br/economia/linha-de-credito-para-reforma-de-casas-veja/"
+        }
+      ],
+      "mapa": []
     }
   ],
   "serpNotes": {
-    "formato": "Texto, com notícias e vídeo; sem mapa.",
-    "visaoDeIA": "Resposta em lista: Crédito do Trabalhador (35% da renda, FGTS como garantia, Carteira de Trabalho Digital) e Acredita/linhas para pequenos negócios; termina perguntando se a pessoa é CLT ou MEI. Cita gov.br (2x), Agência Gov e Facebook (2x).",
-    "concorrentes": "gov.br (Fazenda), Caixa, YouTube, CNN e portais: fortes no topo; o restante é blog."
+    "formato": "Texto, com notícias e vídeo; sem mapa. | 03/12/2026, 'empréstimo do governo para reforma de casa': texto e notícias (Folha, A Gazeta, ICL, ND+), Instagram e YouTube; sem mapa e sem calculadora no topo.",
+    "visaoDeIA": "Resposta em lista: Crédito do Trabalhador (35% da renda, FGTS como garantia, Carteira de Trabalho Digital) e Acredita/linhas para pequenos negócios; termina perguntando se a pessoa é CLT ou MEI. Cita gov.br (2x), Agência Gov e Facebook (2x). | 03/12/2026: resposta em lista com as condições do Reforma Casa Brasil (R$ 10 mil a R$ 50 mil, 0,99% a.m., 36 a 72 meses, renda até R$ 13 mil, 90%/10%, imóvel urbano) e como pedir. Cita Caixa (2x), gov.br (2x) e Facebook.",
+    "concorrentes": "gov.br (Fazenda), Caixa, YouTube, CNN e portais: fortes no topo; o restante é blog. | 03/12/2026: notícias de 2025 com condições antigas (1,17% a.m., até R$ 100 mil): desatualizadas; nenhuma página oficial nos orgânicos."
   },
   "serpImpact": [
     {
@@ -188,6 +282,26 @@
     {
       "dado": "Visão de IA: lista por público",
       "efeito": "O artigo já abre com a tabela 'qual programa serve para quem'."
+    },
+    {
+      "dado": "Pauta: 'empréstimo do governo reforma de casa' e 'motorista de aplicativo' (outras pesquisas de 18/11)",
+      "efeito": "Duas seções novas (Reforma Casa Brasil e Move Brasil), linhas na tabela e item no resumo."
+    },
+    {
+      "dado": "Visão de IA com as condições do Reforma Casa Brasil",
+      "efeito": "Tabela com as condições do FAQ do Ministério das Cidades (26/06/2026), no mesmo formato direto, e o passo a passo da carta de serviço do gov.br."
+    },
+    {
+      "dado": "PAA 'Como vai funcionar...', 'Como se inscrever...', 'Qual banco libera...' e autocompletar 'como funciona'",
+      "efeito": "FAQs de como funciona, qual banco (Caixa) e motorista de aplicativo."
+    },
+    {
+      "dado": "Orgânicos com condições antigas (1,17% a.m., até R$ 100 mil)",
+      "efeito": "Não entraram; vale o FAQ oficial atualizado."
+    },
+    {
+      "dado": "Leitura da tramitação: MP 1.359/2026 revogada pela Lei 15.503/2026",
+      "efeito": "Base legal do Move Brasil citada pela lei, com aviso para conferir as condições vigentes."
     }
   ],
   "revisionLog": [
@@ -198,6 +312,16 @@
         "Banco do Povo Paulista pela carta de serviços do Estado (valores, juros, prazo, garantia, etapas, liberação) e FAQ do governo de SP."
       ],
       "tituloDescricao": "sem mudança"
+    },
+    {
+      "data": "2026-12-03",
+      "tipo": "revisão com pesquisa (rotina diária, parte 2 da pauta)",
+      "mudancas": [
+        "Seção Reforma Casa Brasil (FAQ do Ministério das Cidades e carta de serviço do gov.br)",
+        "Seção Move Brasil (MDIC e Lei 15.503/2026)",
+        "Duas linhas na tabela, item no resumo e três FAQs"
+      ],
+      "tituloDescricao": "proposta enviada (descrição não cita os dois programas novos)"
     }
   ]
 }

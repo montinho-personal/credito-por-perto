@@ -29,7 +29,7 @@ Sem outros temas novos: os itens abertos das ondas 1 a 7 e da trilha local já v
 | ~~"Quem recebe BPC pode fazer empréstimo de R$ 20 mil?"~~ | ~~`consignado-para-quem-recebe-bpc`~~ — feito em 18/11/2026 | Revisão do aposentado INSS, 16/11/2026 |
 | ~~"Como conseguir R$ 500 urgentemente?" e "Como conseguir 10.000 reais urgentemente?"~~ | ~~`dinheiro-urgente`~~ — feito em 18/11/2026 | Revisões de 16/11/2026 |
 | ~~BPC com representante legal ("empréstimo bpc loas representante legal"). Só com a regra do INSS lida (instrução normativa vigente)~~ Feito em 03/12/2026 (IN 138 consolidada e Código Civil, art. 1.691; lacuna declarada para tutor e curador) | `consignado-para-quem-recebe-bpc` | Revisão do BPC, 18/11/2026 |
-| "Empréstimo do governo reforma de casa" e "empréstimo do governo para motorista de aplicativo" (outras pesquisas). Só com página oficial do programa lida | `emprestimo-do-governo` | Rotina de 18/11/2026 |
+| ~~"Empréstimo do governo reforma de casa" e "empréstimo do governo para motorista de aplicativo" (outras pesquisas). Só com página oficial do programa lida~~ Feito em 03/12/2026 (Reforma Casa Brasil e Move Brasil) | `emprestimo-do-governo` | Rotina de 18/11/2026 |
 | "Quais bancos foram fechados pelo Banco Central?" (instituição em liquidação: o que acontece com quem tem empréstimo). Só com a página oficial do BC sobre regimes especiais lida | `como-consultar-se-instituicao-e-autorizada` | Revisão de 18/11/2026 |
 | "Depósito antecipado para empréstimo: lei e jurisprudência" (autocompletar). Só com norma ou decisão oficial lida que trate da cobrança antecipada | `deposito-antecipado-e-golpe` | Revisão de 19/11/2026 |
 | "Empréstimo com garantia de imóvel financiado" (autocompletar e outras pesquisas). Só com a alienação fiduciária superveniente (Lei 9.514, art. 22, § 3º, incluído pela Lei 14.711/2023) lida com cuidado e, se possível, orientação oficial | `emprestimo-com-garantia` | Revisão de 20/11/2026 |
@@ -41,6 +41,7 @@ Sem outros temas novos: os itens abertos das ondas 1 a 7 e da trilha local já v
 | "CDC com interveniência" e amortização no CDC (autocompletar) | `cdc-credito-direto-ao-consumidor` (só com fonte oficial) | Criação do artigo, 17/11/2026 |
 | ~~Cartão de benefício do servidor estadual (Decreto 66.622/2022, alterado pelo 69.418/2025): limite de uso~~ | ~~`consignado-servidor-estadual-sp`~~ — feito em 18/11/2026 | Criação do artigo, 17/11/2026 |
 | Taxas médias do mês (antiga "página viva", item 20 da pauta de agosto; "taxa media de juros emprestimo" 10/mês). Só com rotina mensal de atualização | `como-consultar-taxa-media-do-bc` | `docs/pauta-seo.md`, onda 3 |
+| "Empréstimo do governo para construção" (autocompletar de 03/12/2026). Só com a regra oficial do Minha Casa, Minha Vida para construção em terreno próprio lida | `minha-casa-minha-vida` | Revisão de `emprestimo-do-governo`, 03/12/2026 |
 | Refinanciamento do consignado no BPC ("refinanciamento de empréstimo consignado bpc loas", autocompletar). Só com regra do INSS lida sobre refinanciamento e os dois momentos da Lei 10.820, art. 6º, § 9º | `consignado-para-quem-recebe-bpc` | Revisão do BPC, 03/12/2026 |
 
 ### Atualizações com data marcada

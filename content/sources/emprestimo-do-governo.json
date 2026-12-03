@@ -138,6 +138,42 @@
       "sourceLocation": "https://servicos.sp.gov.br/fcarta/7113B9A5-BF37-4CB9-A48F-4DD7CF4ED8F3",
       "sourceType": "official",
       "accessedAt": "2026-11-18"
+    },
+    {
+      "claimId": "reforma-casa-brasil-condicoes",
+      "claimText": "Reforma Casa Brasil: renda familiar até R$ 13.000; R$ 10.000 a R$ 50.000; 0,99% a.m. em faixa única; 36 a 72 meses; parcela até 25% da renda bruta; débito em conta Caixa, sem boleto nem FGTS; 90% na contratação e 10% após comprovação com fotos; sem escritura; área urbana; fora de área de risco; análise de crédito; um contrato por CPF; idade + prazo até 80 anos; multa se a obra não for comprovada.",
+      "sourceOrganization": "Ministério das Cidades",
+      "sourceTitle": "Reforma Casa Brasil — Perguntas Frequentes (atualizado em 26/06/2026)",
+      "sourceLocation": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/reforma-casa-brasil/faq-2013-programa-reforma-casa-brasil",
+      "sourceType": "official",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "claimId": "reforma-casa-brasil-como-pedir",
+      "claimText": "Simulação no site da Caixa; contratação pelo app da Caixa; renda de mais de uma pessoa vai para agência com documentos de todos; serviço gratuito; telefones 0800 104 4120 e 4003 4120; recursos do Fundo Social (Portaria MCID 1.177/2025; Lei 14.620/2023).",
+      "sourceOrganization": "gov.br",
+      "sourceTitle": "Obter recurso do Programa Reforma Casa Brasil para reforma de moradias",
+      "sourceLocation": "https://www.gov.br/pt-br/servicos/obter-recurso-do-programa-reforma-casa-brasil-para-reforma-de-moradias",
+      "sourceType": "official",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "claimId": "move-brasil-condicoes",
+      "claimText": "Move Brasil Táxi e Aplicativos: operação pelo BNDES via instituições credenciadas; até 0,99% a.m. (homens) e 0,91% a.m. (mulheres) definidos pelo CMN; até 72 meses, carência até 6 meses; carro novo até R$ 150 mil, flex, híbrido flex, elétrico ou etanol, de montadora do Mover; motorista de app com 12 meses de cadastro e 100 corridas na mesma plataforma, taxista registrado e ativo; cadastro em gov.br/movebrasil com resposta em até 5 dias úteis.",
+      "sourceOrganization": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços",
+      "sourceTitle": "Com R$ 30 bi, Move Brasil inicia operação de linha de crédito para taxistas e motoristas de aplicativo",
+      "sourceLocation": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/junho/com-r-30-bi-move-brasil-inicia-operacao-de-linha-de-credito-para-taxistas-e-motoristas-de-aplicativo",
+      "sourceType": "official",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "claimId": "lei-15503-base-legal",
+      "claimText": "Lei nº 15.503, de 14/9/2026 (conversão da MP 1.366/2026), destina recursos a linhas de financiamento de veículos novos para transporte escolar, motoristas de aplicativo, taxistas e cooperativas de táxi; a MP 1.359/2026 foi revogada na íntegra por essa lei (Congresso Nacional).",
+      "sourceOrganization": "Presidência da República",
+      "sourceTitle": "Lei nº 15.503, de 14 de setembro de 2026",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-03"
     }
   ]
 }
