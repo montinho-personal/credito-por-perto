@@ -25,10 +25,10 @@ Sem outros temas novos: os itens abertos das ondas 1 a 7 e da trilha local já v
 
 | Tema | Artigo | Origem |
 | --- | --- | --- |
-| O que acontece com o consignado quando o aposentado morre ("consignado em caso de morte" 10/mês; "emprestimo consignado morte do titular" 10; "emprestimo consignado aposentado falecido" 10). Só com fonte oficial (lei, INSS ou STJ) | `divida-de-pessoa-falecida` (hoje não trata de consignado) | Revisão do aposentado INSS, 16/11/2026 |
+| O que acontece com o consignado quando o aposentado morre ("consignado em caso de morte" 10/mês; "emprestimo consignado morte do titular" 10; "emprestimo consignado aposentado falecido" 10). Só com fonte oficial (lei, INSS ou STJ). Em 03/12/2026 a fonte não fechou: as notícias e o Informativo 627 do STJ (REsp 1.498.200, 2018; notícia de 31/1/2019) ficam atrás de um desafio da Cloudflare e não abrem desta máquina; a Lei 1.046/1950, art. 16, sozinha engana (o STJ a considera revogada). Tentar de novo quando o site do STJ abrir | `divida-de-pessoa-falecida` (hoje não trata de consignado) | Revisão do aposentado INSS, 16/11/2026 |
 | ~~"Quem recebe BPC pode fazer empréstimo de R$ 20 mil?"~~ | ~~`consignado-para-quem-recebe-bpc`~~ — feito em 18/11/2026 | Revisão do aposentado INSS, 16/11/2026 |
 | ~~"Como conseguir R$ 500 urgentemente?" e "Como conseguir 10.000 reais urgentemente?"~~ | ~~`dinheiro-urgente`~~ — feito em 18/11/2026 | Revisões de 16/11/2026 |
-| BPC com representante legal ("empréstimo bpc loas representante legal"). Só com a regra do INSS lida (instrução normativa vigente) | `consignado-para-quem-recebe-bpc` | Revisão do BPC, 18/11/2026 |
+| ~~BPC com representante legal ("empréstimo bpc loas representante legal"). Só com a regra do INSS lida (instrução normativa vigente)~~ Feito em 03/12/2026 (IN 138 consolidada e Código Civil, art. 1.691; lacuna declarada para tutor e curador) | `consignado-para-quem-recebe-bpc` | Revisão do BPC, 18/11/2026 |
 | "Empréstimo do governo reforma de casa" e "empréstimo do governo para motorista de aplicativo" (outras pesquisas). Só com página oficial do programa lida | `emprestimo-do-governo` | Rotina de 18/11/2026 |
 | "Quais bancos foram fechados pelo Banco Central?" (instituição em liquidação: o que acontece com quem tem empréstimo). Só com a página oficial do BC sobre regimes especiais lida | `como-consultar-se-instituicao-e-autorizada` | Revisão de 18/11/2026 |
 | "Depósito antecipado para empréstimo: lei e jurisprudência" (autocompletar). Só com norma ou decisão oficial lida que trate da cobrança antecipada | `deposito-antecipado-e-golpe` | Revisão de 19/11/2026 |
@@ -41,6 +41,7 @@ Sem outros temas novos: os itens abertos das ondas 1 a 7 e da trilha local já v
 | "CDC com interveniência" e amortização no CDC (autocompletar) | `cdc-credito-direto-ao-consumidor` (só com fonte oficial) | Criação do artigo, 17/11/2026 |
 | ~~Cartão de benefício do servidor estadual (Decreto 66.622/2022, alterado pelo 69.418/2025): limite de uso~~ | ~~`consignado-servidor-estadual-sp`~~ — feito em 18/11/2026 | Criação do artigo, 17/11/2026 |
 | Taxas médias do mês (antiga "página viva", item 20 da pauta de agosto; "taxa media de juros emprestimo" 10/mês). Só com rotina mensal de atualização | `como-consultar-taxa-media-do-bc` | `docs/pauta-seo.md`, onda 3 |
+| Refinanciamento do consignado no BPC ("refinanciamento de empréstimo consignado bpc loas", autocompletar). Só com regra do INSS lida sobre refinanciamento e os dois momentos da Lei 10.820, art. 6º, § 9º | `consignado-para-quem-recebe-bpc` | Revisão do BPC, 03/12/2026 |
 
 ### Atualizações com data marcada
 

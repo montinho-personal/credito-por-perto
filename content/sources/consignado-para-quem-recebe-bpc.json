@@ -77,7 +77,7 @@
       "sourceTitle": "Lei nº 10.820/2003 — texto atualizado",
       "sourceLocation": "https://www2.camara.leg.br/legin/fed/lei/2003/lei-10820-17-dezembro-2003-497441-normaatualizada-pl.html",
       "sourceType": "official",
-      "accessedAt": "2026-11-18"
+      "accessedAt": "2026-12-03"
     },
     {
       "claimId": "teto-108",
@@ -87,6 +87,42 @@
       "sourceLocation": "https://www.gov.br/inss/pt-br/direitos-e-deveres/pagamento-de-beneficios/consignacao-em-beneficios-do-inss-seus-direitos-e-medidas-de-seguranca",
       "sourceType": "official",
       "accessedAt": "2026-11-18"
+    },
+    {
+      "claimId": "representante-legal-revogado",
+      "claimText": "Os trechos da IN PRES/INSS 138/2022 que permitiam ao representante legal autorizar o desconto (art. 5º, § 2º) e que deixavam a critério do banco contratar em benefício pago por representante legal (art. 5º, § 7º) foram revogados pela IN PRES/INSS nº 190, de 15/7/2025.",
+      "sourceOrganization": "INSS",
+      "sourceTitle": "Instrução Normativa PRES/INSS nº 138/2022 — texto consolidado (alterada em 19/5/2026)",
+      "sourceLocation": "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/instrucao-normativa/2022/in138pres-inss-alterada19-5-2026.pdf",
+      "sourceType": "official",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "claimId": "titular-biometria-procurador",
+      "claimText": "A averbação exige que o titular autorize a operação no Meu INSS por biometria com validação de vivacidade e correspondência facial (art. 5º, IX, incluído pela IN 207/2026); o procurador não pode autorizar descontos de consignado (art. 5º, § 4º).",
+      "sourceOrganization": "INSS",
+      "sourceTitle": "Instrução Normativa PRES/INSS nº 138/2022 — texto consolidado (alterada em 19/5/2026)",
+      "sourceLocation": "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/instrucao-normativa/2022/in138pres-inss-alterada19-5-2026.pdf",
+      "sourceType": "official",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "claimId": "cc-1691-autorizacao-juiz",
+      "claimText": "Código Civil, art. 1.691: os pais não podem contrair, em nome dos filhos, obrigações que ultrapassem os limites da simples administração, salvo mediante prévia autorização do juiz; o parágrafo único lista quem pode pedir a declaração de nulidade (filhos, herdeiros, representante legal). Arts. 1.748 e 1.774: atos do tutor com autorização do juiz e aplicação à curatela.",
+      "sourceOrganization": "Câmara dos Deputados",
+      "sourceTitle": "Lei nº 10.406/2002 (Código Civil) — texto atualizado",
+      "sourceLocation": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html",
+      "sourceType": "official",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "claimId": "mp-1355-sem-eficacia",
+      "claimText": "A MP nº 1.355/2026, que alterava a Lei 10.820, teve a vigência encerrada em 31/8/2026 por perda de eficácia sem apreciação; o prazo para decreto legislativo terminou em 30/10/2026. O texto atualizado da Lei 10.820 na Câmara mostra o § 5º-A com 35% (30% + 5%) para o BPC.",
+      "sourceOrganization": "Congresso Nacional",
+      "sourceTitle": "MPV 1355/2026 — tramitação",
+      "sourceLocation": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/173846",
+      "sourceType": "official",
+      "accessedAt": "2026-12-03"
     }
   ]
 }

@@ -194,12 +194,118 @@
         }
       ],
       "mapa": []
+    },
+    {
+      "busca": "empréstimo bpc loas representante legal",
+      "data": "2026-12-03",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "empréstimo bpc loas representante legal 2026",
+        "empréstimo bpc loas representante legal voltou",
+        "empréstimo bpc loas representante legal 2025",
+        "empréstimo bpc loas representante legal foi liberado",
+        "empréstimo consignado bpc loas representante legal",
+        "emprestimo pessoal bpc loas representante legal",
+        "como fazer empréstimo bpc loas representante legal",
+        "refinanciamento de empréstimo consignado bpc loas representante legal",
+        "bpc loas representante legal pode fazer empréstimo",
+        "bpc loas pode fazer empréstimo consignado representante legal",
+        "qual banco está fazendo empréstimo para bpc loas representante legal",
+        "empréstimo pessoal para representante legal bpc loas"
+      ],
+      "pessoasTambemPerguntam": [
+        "Um representante legal pode fazer empréstimo?",
+        "O empréstimo consignado para beneficiários do BPC/LOAS voltou?",
+        "Quem ganha R$ 2000 pode pegar quanto de empréstimo?",
+        "Quem faz empréstimo BPC LOAS?"
+      ],
+      "outrasPesquisas": [],
+      "visaoDeIA": {
+        "texto": [
+          "Para benefícios do BPC/LOAS com representante legal (como pais de menores, tutores ou curadores), a contratação de empréstimo consignado depende de autorização judicial prévia quando o titular não pode contratar ou manifestar vontade por si só, e há restrições/bloqueios administrativos do INSS para representantes legais.",
+          "Como funcionam as regras atuais",
+          "Autorização judicial: Representante legal de menor de idade ou de pessoa interditada/com curador não pode contratar empréstimo consignado no BPC sozinho apenas com a assinatura ou cadastro no INSS . É exigida autorização de um juiz, comprovando a necessidade em favor do beneficiário. ; Restrições e proteção contra fraudes: O INSS aplica bloqueios e exigências de biometria/autorização para evitar descontos indevidos e fraudes em benefícios de pessoas vulneráveis. ; Margem consignável: Quando liberado dentro das normas do consignado do BPC, o desconto mensal respeita o limite da margem consignável do benefício.",
+          "O que fazer se houver empréstimo sem autorização",
+          "Consulte o Meu INSS: Baixe o extrato de empréstimos consignados e o extrato de pagamento para verificar bancos, datas e valores descontados. ; Conteste administrativamente: Registre contestação pelo Meu INSS ou pela central 135 e anote o número de protocolo. ; Busque apoio jurídico: Se o contrato foi feito em benefício de menor ou incapaz sem autorização judicial, procure a Defensoria Pública ou um advogado para pedir a suspensão dos descontos e a anulação do contrato."
+        ],
+        "fontes": [
+          {
+            "fonte": "Johnnys Guimarães Advogados",
+            "link": "https://guimaraesadv.adv.br/emprestimo-bpc-menor/"
+          },
+          {
+            "fonte": "TikTok",
+            "link": "https://www.tiktok.com/@adv.denisetriches/video/7641595809540181269"
+          },
+          {
+            "fonte": "Johnnys Guimarães Advogados",
+            "link": "https://guimaraesadv.adv.br/bpc-loas-pode-fazer-emprestimo/"
+          },
+          {
+            "fonte": "meutudo",
+            "link": "https://meutudo.com.br/emprestimo-bpc-loas/"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=ddzPrhP1IjM"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Empréstimo BPC realizado sem ordem judicial por representante legal - Banco PAN",
+          "link": "https://www.reclameaqui.com.br/banco-pan/emprestimo-bpc-realizado-sem-ordem-judicial-por-representante-legal_m7GitoblxICPqDfx/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "PAYROLL LOANS FOR LEGAL REPRESENTATIVES ARE NOW APPROVED! It's OFFICIAL! INSS, BPC/LOAS Watch Ev...",
+          "link": "https://www.youtube.com/watch?v=4iZktB2BgMk"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Empréstimo consignado está disponível para beneficiários do BPC/LOAS | G1",
+          "link": "https://g1.globo.com/sp/bauru-marilia/especial-publicitario/pegatroco/noticia/2022/11/21/emprestimo-consignado-esta-disponivel-para-beneficiarios-do-bpcloas.ghtml"
+        },
+        {
+          "posicao": 4,
+          "titulo": "REPRESENTANTE LEGAL EMPRÉSTIMO BPC LOAS BANCO PAN! MAIOR DE IDADE",
+          "link": "https://www.youtube.com/watch?v=ddzPrhP1IjM"
+        },
+        {
+          "posicao": 5,
+          "titulo": "INSS REPRESENTANTE LEGAL",
+          "link": "https://orvate.com.br/inss-representante-legal/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Sou representante legal do INSS. Posso fazer empréstimo?",
+          "link": "https://www.compesaprev.com.br/sou-representante-legal-do-inss-posso-fazer-emprestimo/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "🔴BPC LOAS: JÁ PODE FAZER EMPRÉSTIMO da MARGEM COMPLETA? E o REPRESENTANTE LEGAL vai poder fazer? Veja detalhes no video, assista ate o fim in Youtube",
+          "link": "https://www.instagram.com/reel/DfQYGrnRp0P/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Empréstimo BPC LOAS Ótima notícia! JÁ FOI PUBLICADO! QUANDO VAI LIBERAR? REPRESENTANTE LEGAL!",
+          "link": "https://www.youtube.com/watch?v=kZHzShr1eEs"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Empréstimo BPC LOAS Representante Legal: Descubra Como Funciona",
+          "link": "https://terencioadvogados.adv.br/emprestimo-bpc-loas-representante-legal-2/"
+        }
+      ],
+      "mapa": []
     }
   ],
   "serpNotes": {
-    "formato": "Texto; muitos vídeos e posts do Facebook/Instagram e páginas de correspondentes; sem mapa.",
-    "visaoDeIA": "Lista de regras: 'até 40%' (incorreto; a lei dá 35%), prazo de 84 a 96 meses, representação legal, cuidados e golpes. Cita gov.br, Prefeitura de Agudos, Instagram, Empresta, YouTube.",
-    "concorrentes": "Facebook, FDR, correspondentes e blogs: fracos."
+    "formato": "Texto; muitos vídeos e posts do Facebook/Instagram e páginas de correspondentes; sem mapa. | 03/12/2026, 'empréstimo bpc loas representante legal': texto, com muitos vídeos (YouTube, Instagram), Reclame Aqui no 1º lugar, G1 de 2022 e escritórios de advocacia; sem mapa.",
+    "visaoDeIA": "Lista de regras: 'até 40%' (incorreto; a lei dá 35%), prazo de 84 a 96 meses, representação legal, cuidados e golpes. Cita gov.br, Prefeitura de Agudos, Instagram, Empresta, YouTube. | 03/12/2026: diz que o representante legal depende de autorização judicial prévia, cita bloqueios e biometria do INSS e o caminho de contestação. Cita só escritório de advocacia (2x), TikTok, meutudo e YouTube: nenhuma fonte oficial.",
+    "concorrentes": "Facebook, FDR, correspondentes e blogs: fracos. | 03/12/2026: Reclame Aqui, vídeos, G1 antigo, blogs de advocacia: fracos."
   },
   "serpImpact": [
     {
@@ -221,6 +327,35 @@
     {
       "dado": "Bancos e 'Empréstimo loas caixa'",
       "efeito": "Ficaram de fora: marca."
+    },
+    {
+      "dado": "PAA 'Um representante legal pode fazer empréstimo?' e autocompletar 'bpc loas representante legal pode fazer empréstimo', 'como fazer'",
+      "efeito": "Seção 'Quando o BPC é recebido por representante legal' com a IN 138 consolidada (revogações da IN 190/2025, biometria do titular da IN 207/2026, procurador vedado) e o art. 1.691 do Código Civil; FAQ própria."
+    },
+    {
+      "dado": "Visão de IA: autorização judicial prévia (sem fonte oficial)",
+      "efeito": "Entrou só o que a lei diz: art. 1.691 para os pais; para tutor e curador, arts. 1.748 e 1.774 e a decisão da curatela, com a lacuna declarada."
+    },
+    {
+      "dado": "Visão de IA: contrato em nome de menor sem autorização",
+      "efeito": "Parágrafo com o pedido de nulidade do art. 1.691, parágrafo único, e link para desconto não autorizado."
+    },
+    {
+      "dado": "Leitura da IN 138 (achado): cita os §§ 5º-D e 5º-E da MP 1.355/2026",
+      "efeito": "Frase na seção da margem: a MP perdeu a eficácia em 31/8/2026 (Congresso Nacional) e a lei na Câmara mostra os 35%."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-03",
+      "tipo": "revisão com pesquisa (rotina diária, parte 2 da pauta)",
+      "mudancas": [
+        "Seção nova sobre BPC recebido por representante legal (IN 138 consolidada, IN 190/2025, IN 207/2026, Código Civil art. 1.691)",
+        "FAQ 'Representante legal pode fazer empréstimo no BPC do representado?'",
+        "Item novo no resumo",
+        "Nota sobre a perda de eficácia da MP 1.355/2026 na seção da margem"
+      ],
+      "tituloDescricao": "sem mudança"
     }
   ]
 }
