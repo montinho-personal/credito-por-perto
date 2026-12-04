@@ -138,12 +138,149 @@
         }
       ],
       "mapa": []
+    },
+    {
+      "busca": "bancos fechados pelo banco central",
+      "data": "2026-12-04",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "bancos digitais fechados pelo banco central",
+        "bancos fechados no feriado",
+        "bancos fechados no brasil",
+        "bancos fechados no carnaval"
+      ],
+      "pessoasTambemPerguntam": [
+        "Quais os bancos que vão ser fechados?",
+        "Quais bancos estão em risco de quebrar?",
+        "O Banco Will vai fechar?",
+        "Quais instituições estão ligadas ao Banco Master?"
+      ],
+      "outrasPesquisas": [
+        "Nubank foi liquidado pelo Banco Central",
+        "Banco Central e Nubank",
+        "Banco Central Banco Master",
+        "Diretor Banco Central",
+        "Bancos fechando",
+        "Banco Inter vai falir",
+        "Gastos do dono do banco master",
+        "Lula Banco Master",
+        "Nubank vai falir",
+        "Nubank vai fechar Jornal Nacional",
+        "Banco master rioprevidência",
+        "Gastos Vorcaro"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "O [Início do texto destacado] Banco Central do Brasil [Fim do texto destacado] já decretou 21 liquidações extrajudiciais em 2026 (o maior número desde 2002), incluindo bancos, financeiras, cooperativas, distribuidoras e administradoras de consórcio.",
+          "Casos mais recentes e de maior repercussão",
+          "Cooperagre e Cooperativa Administradora de Consórcios Roma (12/11/2026): liquidadas por graves violações regulatórias e irregularidades estruturais. ; MW Instituição de Pagamento (29/10/2026): encerrada por violações graves às normas do Sistema de Pagamentos Brasileiro (SPB). ; Banco Pleno e Pleno DTVM (18/02/2026): ligados a ex-sócio do Banco Master; liquidados por comprometimento econômico-financeiro, falta de liquidez e infrações a normas. ; Will Financeira / Will Bank (21/01/2026): controlada pelo Banco Master, teve a liquidação decretada após insolvência e descumprimento de pagamentos com a Mastercard. ; Conglomerado Banco Master: o caso principal começou em novembro de 2025 (com Banco Master, Master de Investimento, Letsbank e corretora) e desencadeou várias outras liquidações ao longo de 2026.",
+          "O que acontece quando o BC fecha uma instituição",
+          "A liquidação extrajudicial tira a instituição do Sistema Financeiro Nacional e bloqueia os bens de controladores e ex-administradores para apuração de responsabilidades. ; Garantias: depósitos e aplicações elegíveis em bancos e financeiras associadas contam com cobertura do Fundo Garantidor de Créditos (FGC) de até R$ 250 mil por CPF/CNPJ (teto de R$ 1 milhão a cada 4 anos). Nem todo tipo de operação ou segmento tem essa mesma cobertura automática.",
+          "Para consultar comunicados oficiais, acesse a página de Regimes de resolução do Banco Central.",
+          "Você quer saber sobre alguma instituição específica ou precisa de orientação sobre como recuperar dinheiro ou investimento em uma instituição liquidada?"
+        ],
+        "fontes": [
+          {
+            "fonte": "Suno - Investimentos Inteligentes",
+            "link": "https://www.suno.com.br/noticias/banco-central-21-liquidacoes-extrajudiciais/"
+          },
+          {
+            "fonte": "Valor Econômico",
+            "link": "https://valor.globo.com/financas/noticia/2026/11/12/bc-decreta-liquidao-extrajudicial-de-mais-duas-instituies-financeiras-e-total-sobe-para-21-neste-ano.ghtml"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/detalhenoticia/21305/nota"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/detalhenoticia/21022/nota"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/detalhenoticia/21001/nota"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/detalhenoticia/20936/nota"
+          },
+          {
+            "fonte": "Metrópoles",
+            "link": "https://www.metropoles.com/brasil/banco-central-2026-e-o-ano-com-mais-liquidacoes-extrajudiciais-desde-2002"
+          },
+          {
+            "fonte": "O GLOBO",
+            "link": "https://oglobo.globo.com/economia/noticia/2026/02/18/banco-central-ja-decretou-liquidacao-de-8-instituicoes-financeiras-ligadas-ao-master.ghtml"
+          },
+          {
+            "fonte": "Agência Brasil",
+            "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/banco-central-decreta-liquidacao-extrajudicial-do-will-bank"
+          },
+          {
+            "fonte": "InfoMoney",
+            "link": "https://www.infomoney.com.br/mercados/banco-central-ja-decretou-liquidacao-de-8-instituicoes-financeiras-ligadas-ao-master/"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/estabilidadefinanceira/resolucao"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Banco Central já decretou liquidação de 8 instituições financeiras ligadas ao Master",
+          "link": "https://bpmoney.com.br/brasil/banco-central-ja-decretou-liquidacao-de-8-instituicoes-financeiras-ligadas-ao-master/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Caso Master: Banco Central fecha oito instituições e amplia cerco ao sistema financeiro",
+          "link": "https://novonoticias.com.br/caso-master-banco-central-fecha-oito-instituicoes-e-amplia-cerco-ao-sistema-financeiro/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Febraban e outras 12 entidades do setor financeiro criticam restrição ao BC",
+          "link": "https://timesbrasil.com.br/brasil/restricao-ao-banco-central-gera-criticas-de-febraban-abbc-e-abbi/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Banco Central decreta liquidação do Will Bank, banco digital do Master",
+          "link": "https://www.brasil247.com/brasil/banco-central-decreta-liquidacao-do-will-bank-banco-digital-do-master/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Após o fechamento determinado pelo Banco Central, correntistas entraram em pânico com uma dúvida crucial. Saiba mais. Siga:",
+          "link": "https://www.instagram.com/reel/DT0fNWEAFTU/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Banco Central endurece regras para bancos e autoriza exclusão de contas - SBC Noticias",
+          "link": "https://sbcnoticias.com/br/banco-central-endurece-regras-para-bancos/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Banco Central decreta liquidação do Banco Pleno e bloqueia bens de controladores",
+          "link": "https://primeirapagina.com.br/economia/banco-central-decreta-liquidacao-do-banco-pleno-e-bloqueia-bens-de-controladores/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Caso Master faz Banco Central liquidar 7 instituições financeiras em 2 meses",
+          "link": "https://revistaoeste.com/economia/master-banco-central-liquidar-sete-instituicoes-financeiras/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "BB fecha mais agências do que o previsto em plano de reestruturação - Sindicato dos Bancários e Financiários de Bauru e Região",
+          "link": "https://www.seebbauru.org.br/noticias/bb-fecha-mais-agencias-do-que-o-previsto-em-plano-de-reestruturacao/"
+        }
+      ],
+      "mapa": []
     }
   ],
   "serpNotes": {
-    "formato": "Texto e vídeo; página do BC aparece em 1º (técnica, não a consulta); Instagram e sindicato em seguida; sem mapa.",
-    "visaoDeIA": "Lista: ter CNPJ ou razão social (nome fantasia, correspondentes), acessar o site do BC, verificar status, Registrato; e sinais de golpe (cobrança antecipada, uso indevido de marca, aprovação garantida). Cita Instagram (2x), Sindicato dos Bancários de Cascavel, Blog Ailos, VEJA, Banco Central, YouTube, Empresta Capital.",
-    "concorrentes": "Instagram, sindicato, blogs de SCR e vídeos: fracos; a página do BC no topo não é a de consulta."
+    "formato": "Texto e vídeo; página do BC aparece em 1º (técnica, não a consulta); Instagram e sindicato em seguida; sem mapa. | 04/12/2026, 'bancos fechados pelo banco central': notícias (caso Master), Instagram; sem mapa nem ferramenta. Texto com lista oficial.",
+    "visaoDeIA": "Lista: ter CNPJ ou razão social (nome fantasia, correspondentes), acessar o site do BC, verificar status, Registrato; e sinais de golpe (cobrança antecipada, uso indevido de marca, aprovação garantida). Cita Instagram (2x), Sindicato dos Bancários de Cascavel, Blog Ailos, VEJA, Banco Central, YouTube, Empresta Capital. | 04/12/2026: '21 liquidações em 2026' (notícia; a lista oficial do BC dava 24 em 04/12), casos recentes em lista e o que acontece (FGC até R$ 250 mil). Cita Suno, Valor, notas do BC (4x), Metrópoles, O Globo, Agência Brasil, InfoMoney e a página de regimes de resolução do BC.",
+    "concorrentes": "Instagram, sindicato, blogs de SCR e vídeos: fracos; a página do BC no topo não é a de consulta. | 04/12/2026: portais de notícia e blogs; nenhum explica o que acontece com quem tem empréstimo."
   },
   "serpImpact": [
     {
@@ -165,6 +302,22 @@
     {
       "dado": "PAA 'S1, S2, S3 e S4'",
       "efeito": "Fora: segmentação prudencial, fora do tema do leitor de crédito."
+    },
+    {
+      "dado": "Pauta: 'Quais bancos foram fechados pelo Banco Central?' e a busca principal",
+      "efeito": "Seção 'E se a instituição foi fechada pelo Banco Central?' com a lista oficial (dados abertos, 04/12/2026) e FAQ."
+    },
+    {
+      "dado": "Visão de IA: '21 liquidações em 2026' (notícia)",
+      "efeito": "Não entrou o número da notícia; entrou a contagem da lista oficial (24 em 2026, 30 no total), com data."
+    },
+    {
+      "dado": "PAA 'O Banco Will vai fechar?' e 'Quais instituições estão ligadas ao Banco Master?'",
+      "efeito": "Will Financeira e Banco Master citados só como itens da lista oficial; vínculo societário não entrou (fonte é notícia)."
+    },
+    {
+      "dado": "Lacuna dos concorrentes: o que acontece com quem tem empréstimo",
+      "efeito": "Bloco com as respostas do BC (FAQ do Master e FAQ geral): continuar pagando, só boleto do liquidante, margem alterada; SafetyAlert de golpe."
     }
   ],
   "revisionLog": [
@@ -177,6 +330,16 @@
         "FAQ de banco digital e fintech"
       ],
       "tituloDescricao": "sem mudança"
+    },
+    {
+      "data": "2026-12-04",
+      "tipo": "revisão com pesquisa (rotina diária, parte 2 da pauta)",
+      "mudancas": [
+        "Seção sobre instituição liquidada pelo BC (página de regimes de resolução, dados abertos, FAQs do BC, Lei 6.024 art. 16)",
+        "Duas FAQs: quais bancos foram fechados; preciso continuar pagando",
+        "Alerta de golpe após liquidação"
+      ],
+      "tituloDescricao": "proposta enviada"
     }
   ]
 }

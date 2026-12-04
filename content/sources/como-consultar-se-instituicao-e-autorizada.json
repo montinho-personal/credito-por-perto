@@ -36,6 +36,51 @@
       "sourceLocation": "https://registrato.bcb.gov.br",
       "sourceType": "official",
       "accessedAt": "2026-08-25"
+    },
+    {
+      "claimId": "regimes-resolucao",
+      "claimText": "Regimes de resolução: liquidação extrajudicial (interrompe o funcionamento e retira a instituição do SFN), intervenção e RAET; os controladores perdem a gestão para liquidante, interventor ou conselho diretor nomeado pelo BC; depositantes têm a garantia do fundo garantidor nos limites do regulamento.",
+      "sourceOrganization": "Banco Central do Brasil",
+      "sourceTitle": "Regimes de resolução",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/resolucao",
+      "sourceType": "official",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "claimId": "lista-liquidacoes-2026-12-04",
+      "claimText": "API de dados abertos (Regesp2), consultada em 04/12/2026: 30 instituições em liquidação extrajudicial, 24 com início em 2026; em 04/12/2026: BMP Sociedade de Crédito Direto S.A., BMP Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda. e Conta Pronta Instituição de Pagamento Ltda.; também Banco Master S/A (18/11/2025) e Will Financeira S.A. (21/01/2026).",
+      "sourceOrganization": "Banco Central do Brasil",
+      "sourceTitle": "Instituições submetidas a regimes de resolução (dados abertos; API olinda regimes_especiais/Regimes)",
+      "sourceLocation": "https://dadosabertos.bcb.gov.br/dataset/instituicoes-submetidas-a-regimes-de-resolucao",
+      "sourceType": "official",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "claimId": "devedor-continua-pagando",
+      "claimText": "FAQ do Banco Master, perguntas 9, 10, 12, 13 e 15: obrigações dos devedores continuam e devem ser pagas como nos contratos; usar só boletos/instruções do liquidante e conferir o beneficiário; pedidos de boleto e quitação ao liquidante; BC não detém o acervo documental nem media conflito individual; margem alterada ou desconto indevido: liquidante, fonte pagadora, Procon/Defensoria/Judiciário e manifestação ao BC.",
+      "sourceOrganization": "Banco Central do Brasil",
+      "sourceTitle": "Perguntas e respostas (FAQ) — Liquidação Extrajudicial do Banco Master",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/banco-master-liquidacao",
+      "sourceType": "official",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "claimId": "cooperativa-emprestimo-pagar",
+      "claimText": "Pergunta 42 das perguntas gerais sobre liquidação extrajudicial: 'Sim. As operações de crédito deverão continuar a ser pagas nas formas contratadas.' (atualizado em 31/01/2023).",
+      "sourceOrganization": "Banco Central do Brasil",
+      "sourceTitle": "Perguntas e respostas — Liquidação Extrajudicial",
+      "sourceLocation": "https://www.bcb.gov.br/meubc/faqs/s/liquidacao-extrajudicial",
+      "sourceType": "official",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "claimId": "lei-6024-art16",
+      "claimText": "Lei 6.024/1974, art. 16: a liquidação extrajudicial é executada por liquidante nomeado pelo BC, com amplos poderes de administração e liquidação.",
+      "sourceOrganization": "Câmara dos Deputados",
+      "sourceTitle": "Lei nº 6.024/1974 — texto atualizado",
+      "sourceLocation": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6024-13-marco-1974-357534-normaatualizada-pl.html",
+      "sourceType": "official",
+      "accessedAt": "2026-12-04"
     }
   ]
 }
