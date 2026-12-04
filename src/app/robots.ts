@@ -14,7 +14,10 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/busca/", "/api/"],
+        // A /busca/ não entra aqui: ela tem noindex, e o Google só lê o noindex
+        // se puder abrir a página. Bloqueada no robots.txt, ela aparecia no
+        // Search Console como "Bloqueada pelo robots.txt" (Renato, 04/12/2026).
+        disallow: ["/api/"],
       },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,

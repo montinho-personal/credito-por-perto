@@ -29,7 +29,7 @@ qualquer marcação sem correspondência com o conteúdo visível.
 - `src/app/sitemap.ts` ← `getSitemapEntries()`: somente URLs canônicas,
   publicadas e indexáveis. Rascunhos, noindex, busca e guias locais não
   aprovados ficam fora (testado).
-- `src/app/robots.ts`: produção libera tudo exceto `/busca/` e `/api/`;
+- `src/app/robots.ts`: produção libera tudo exceto `/api/`. A `/busca/` fica fora do bloqueio de propósito: ela é noindex, e o Google precisa abrir a página para ler o noindex (desde 04/12/2026);
   qualquer ambiente não-produção bloqueia o site inteiro.
 
 ## Previews do Vercel
