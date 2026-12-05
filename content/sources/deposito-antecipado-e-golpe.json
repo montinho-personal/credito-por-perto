@@ -36,6 +36,33 @@
       "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
       "sourceType": "official",
       "accessedAt": "2026-11-19"
+    },
+    {
+      "claimId": "bc-faq-nao-pagar-antecipado",
+      "claimText": "BC, 'Medidas para evitar golpes envolvendo empréstimo' (atualizado em 28/03/2024): não fazer pagamento antecipado para receber empréstimos, principalmente para conta de pessoa física; contratar com instituição autorizada; desconfiar se a empresa não consultar SPC e Serasa; confirmar pelos canais oficiais.",
+      "sourceOrganization": "Banco Central do Brasil",
+      "sourceTitle": "Perguntas e respostas — Medidas para evitar golpes envolvendo empréstimo",
+      "sourceLocation": "https://www.bcb.gov.br/meubc/faqs/p/medidas-para-evitar-golpes-envolvendo-emprestimo",
+      "sourceType": "official",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "claimId": "res-cmn-4935-correspondente",
+      "claimText": "Resolução CMN 4.935/2021 (vigente): art. 11, I — vedada à instituição a cobrança de clientes atendidos pelo correspondente de tarifa, comissão ou qualquer outra remuneração, ressalvadas as tarifas da tabela; art. 14, VII — contrato deve vedar ao correspondente emitir a seu favor instrumentos de pagamento ou títulos e cobrar em seu próprio benefício, a qualquer título, valor relacionado aos produtos da instituição; art. 14, II — vedação de logomarca similar à da instituição.",
+      "sourceOrganization": "Conselho Monetário Nacional / Banco Central do Brasil",
+      "sourceTitle": "Resolução CMN nº 4.935, de 29 de julho de 2021",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4935",
+      "sourceType": "official",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "claimId": "cp-171-estelionato",
+      "claimText": "Código Penal, art. 171: obter, para si ou para outrem, vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil ou qualquer outro meio fraudulento; pena de reclusão de 1 a 5 anos e multa.",
+      "sourceOrganization": "Câmara dos Deputados",
+      "sourceTitle": "Decreto-Lei nº 2.848/1940 (Código Penal) — texto atualizado",
+      "sourceLocation": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html",
+      "sourceType": "official",
+      "accessedAt": "2026-12-05"
     }
   ]
 }

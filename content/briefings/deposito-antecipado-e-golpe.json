@@ -142,12 +142,223 @@
         }
       ],
       "mapa": []
+    },
+    {
+      "busca": "depósito antecipado para empréstimo lei",
+      "data": "2026-12-05",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [],
+      "pessoasTambemPerguntam": [
+        "Tem como pagar um empréstimo adiantado?",
+        "Quais são as novas regras para o empréstimo consignado em 2026?",
+        "Qual a Lei do empréstimo?",
+        "A Lei 1.046/50 ainda está em vigor?"
+      ],
+      "outrasPesquisas": [],
+      "visaoDeIA": {
+        "texto": [
+          "Exigir depósito antecipado ou pagamento prévio para liberar um empréstimo é fraude e prática ilegal no Brasil — instituições autorizadas não cobram valores adiantados para conceder crédito, conforme alerta o Banco Central do Brasil _wX8Ua8SvOraO8L0P597OyAM_41 .",
+          "O que dizem as regras e como funciona o golpe",
+          "Cobrança por fora é proibida: Em empréstimos legítimos, eventuais tarifas e impostos permitidos integram a operação ou são descontados conforme o contrato, nunca exigidos via Pix ou depósito prévio para \"liberar\" o dinheiro. ; Desculpas mais comuns: Golpistas costumam pedir dinheiro para \"taxa de cadastro\", \"cartório\", \"seguro\", \"fiador/avalista\", \"imposto\" ou \"primeira parcela\", muitas vezes prometendo crédito fácil para negativados. ; Risco penal: Quem exige depósito prévio prometendo crédito inexistente comete fraude (estelionato).",
+          "Como se proteger (e o que fazer se já pagou)",
+          "Nunca faça transferência antecipada: Principalmente para contas de pessoas físicas ou correspondentes desconhecidos. ; Confirme a instituição: Verifique se a empresa consta na lista de instituições autorizadas pelo Banco Central do Brasil _wX8Ua8SvOraO8L0P597OyAM_42 e fale apenas pelos canais oficiais. ; Se você já fez o pagamento: Guarde comprovantes e conversas, registre um Boletim de Ocorrência na Polícia Civil, comunique o banco por onde enviou o dinheiro e acione o Procon ou o Banco Central.",
+          "(Nota: se a sua dúvida era sobre pagar parcelas ou quitar um empréstimo antes do prazo, a lei garante desconto proporcional dos juros futuros e proíbe tarifa de liquidação antecipada para pessoa física na maioria dos contratos.)",
+          "Você recebeu alguma proposta pedindo depósito antecipado, já fez algum pagamento ou queria saber sobre quitação antecipada de um empréstimo que já existe?"
+        ],
+        "fontes": [
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/detalhenoticia/15352/nota"
+          },
+          {
+            "fonte": "www.santander.com.br",
+            "link": "https://www.santander.com.br/blog/educacao-financeira/deposito-previo-para-emprestimo-golpe/"
+          },
+          {
+            "fonte": "Consumidor Positivo",
+            "link": "https://www.consumidorpositivo.com.br/blog/banco-taxa-liberacao-emprestimo/"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://bcb.gov.br/detalhenoticia/151/noticia"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=THYK78jd2MU"
+          },
+          {
+            "fonte": "Instagram",
+            "link": "https://www.instagram.com/reel/DgObqlMBf5M/"
+          },
+          {
+            "fonte": "Jusbrasil",
+            "link": "https://www.jusbrasil.com.br/artigos/cuidado-para-nao-cair-no-golpe-do-emprestimo-com-deposito-antecipado/1525162464"
+          },
+          {
+            "fonte": "Prefeitura de Tubarão",
+            "link": "https://tubarao.sc.gov.br/noticia-719864/"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/meubc/faqs/p/medidas-para-evitar-golpes-envolvendo-emprestimo"
+          },
+          {
+            "fonte": "Facebook",
+            "link": "https://www.facebook.com/bancocentraldobrasil/videos/fique-atento-ao-golpe-do-pagamento-de-taxa-para-empr%C3%A9stimo-os-golpistas-est%C3%A3o-ca/1492477609344155/"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/meubc/faqs/p/o-que-fazer-em-caso-de-golpe-fraude-ou-um-crime"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/meubc/faqs/p/cobranca-de-tarifas-na-liquidacao-antecipada"
+          },
+          {
+            "fonte": "www.vegapay.net",
+            "link": "https://www.vegapay.net/blog/quitar-emprestimo-antes-do-prazo"
+          },
+          {
+            "fonte": "Buscador Dizer o Direito",
+            "link": "https://buscadordizerodireito.com.br/jurisprudencia?assunto=175&categoria=5&forma-exibicao=todos&palavra-chave=bens%20p%C3%BAblicos&subcategoria=51"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "É necessário fazer algum depósito antecipado para a liberação do empréstimo?",
+          "link": "https://www.placarpay.com.br/faq/e-necessario-fazer-algum-deposito-antecipado-para-a-liberacao-do-emprestimo/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "11 resultados da busca de jurisprudência",
+          "link": "https://buscadordizerodireito.com.br/jurisprudencia?palavra-chave=bens%20p%C3%BAblicos"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Quitar empréstimo antes do prazo: tem desconto? - VegaPay",
+          "link": "https://www.vegapay.net/blog/quitar-emprestimo-antes-do-prazo"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Impossibilidade de vencimento antecipado em empréstimo consignado por atraso no desconto - TJMG",
+          "link": "https://www.cognijus.com/blog/impossibilidade-de-vencimento-antecipado-em-emprestimo-consignado-por-atraso-no-desconto-tribunal-de"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Liminar suspende empréstimo consignado sem contratação",
+          "link": "https://www.jusbrasil.com.br/noticias/liminar-suspende-emprestimo-consignado-sem-contratacao/1165224929"
+        },
+        {
+          "posicao": 6,
+          "titulo": "A Cláusula de Vencimento Antecipado da Dívida no Direito Bancário",
+          "link": "https://www.jusbrasil.com.br/artigos/a-clausula-de-vencimento-antecipado-da-divida-no-direito-bancario/2929765819"
+        },
+        {
+          "posicao": 7,
+          "titulo": "https://www.in.gov.br/en/web/dou/-/medida-provisor...",
+          "link": "https://www.in.gov.br/en/web/dou/-/medida-provisoria-n-963-de-7-de-maio-de-2020-255872792"
+        },
+        {
+          "posicao": 8,
+          "titulo": "É necessário realizar algum pagamento antecipado para a liberação do empréstimo?",
+          "link": "https://www.placarpay.com.br/faq/e-necessario-realizar-algum-pagamento-antecipado-para-a-liberacao-do-emprestimo/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "⚖️ QUITAR UM EMPRÉSTIMO ANTES DO PRAZO DÁ DIREITO A DESCONTO? 💰 Sim! ...",
+          "link": "https://www.instagram.com/p/Df2CZowRfuh/"
+        }
+      ],
+      "mapa": []
+    },
+    {
+      "busca": "depósito antecipado empréstimo é crime",
+      "data": "2026-12-05",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [],
+      "pessoasTambemPerguntam": [
+        "Qual valor é considerado agiotagem?",
+        "O que acontece se pagar empréstimo adiantado?",
+        "É crime pegar dinheiro emprestado e não pagar?",
+        "Quando é que a agiotagem é crime?"
+      ],
+      "outrasPesquisas": [
+        "É preciso pagar taxa para liberar empréstimo",
+        "Na parcela empréstimo e confiável",
+        "Fui enganado e assinei um contrato de empréstimo",
+        "Empréstimo para negativado",
+        "LOAD financeira existe",
+        "Empréstimo pessoal",
+        "Na Parcela Reclame AQUI",
+        "Load financeira e confiável",
+        "Empréstimo na hora via Pix",
+        "Empréstimo parcela diária e confiável",
+        "Empréstimo para negativado liberado na hora",
+        "App na PARCELA e confiável"
+      ],
+      "visaoDeIA": {
+        "texto": [],
+        "fontes": [],
+        "nota": "veio em duas etapas; a segunda não foi pedida para poupar cota"
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Depósito antecipado para empréstimo: cuidado com o golpe",
+          "link": "https://www.serasa.com.br/credito/blog/deposito-antecipado-para-emprestimo-cuidado-com-o-golpe/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Procon alerta consumidores sobre o golpe do empréstimo com pagamento antecipado",
+          "link": "https://tubarao.sc.gov.br/noticia-719864/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Golpe do empréstimo fácil: Pedir pagamento antecipado é crime!",
+          "link": "https://www.jusbrasil.com.br/artigos/golpe-do-emprestimo-facil-pedir-pagamento-antecipado-e-crime/1175006143"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Depósito ANTECIPADO Para Liberação de EMPRÉSTIMO, é Golpe?",
+          "link": "https://www.youtube.com/watch?v=rVDZXdPwcek"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Caixa indenizará cliente por antecipar empréstimo sem solicitação",
+          "link": "https://www.migalhas.com.br/quentes/374419/caixa-indenizara-cliente-por-antecipar-emprestimo-sem-solicitacao"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Empréstimo com depósito antecipado é golpe. Não caia nessa cilada!",
+          "link": "https://blog.federalinvest.com.br/emprestimo-com-deposito-antecipado-e-golpe-nao-caia-nessa-cilada/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Siga @afonsopacileo. EMPRESTAR DINHEIRO COBRANDO JUROS É CRIME? Não ...",
+          "link": "https://www.instagram.com/reel/DgI46A-tzqg/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Depósito antecipado para empréstimo é ilegal!",
+          "link": "https://www.reclameaqui.com.br/empresa/lendico/conteudos/deposito-antecipado-para-emprestimo-e-ilegal_UvV5ueknlmetV-yy/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "O novo crime de empréstimo vedado",
+          "link": "https://olimaadvogados.adv.br/o-novo-crime-de-emprestimo-vedado/"
+        }
+      ],
+      "mapa": []
     }
   ],
   "serpNotes": {
-    "formato": "Texto e posts de cooperativas em redes sociais; página do gov.br (2022) em 3º; sem mapa.",
-    "visaoDeIA": "Abre com 'Sim, é golpe' e diz que é 'proibição legal' (não sustentado por norma citada); lista desculpas dos golpistas, contas de terceiros, sinais (aprovação sem análise, abordagem informal, juros irreais) e proteção (consultar o BC, canais oficiais, MED). Sem fontes listadas.",
-    "concorrentes": "Blog de financeira, Sicoob e cooperativas em redes sociais, gov.br de 2022: médios."
+    "formato": "Texto e posts de cooperativas em redes sociais; página do gov.br (2022) em 3º; sem mapa. | 05/12/2026, 'depósito antecipado para empréstimo lei': fraca (sem autocompletar, orgânicos sobre quitação antecipada e vencimento antecipado); secundária 'depósito antecipado empréstimo é crime': Serasa, Procon de Tubarão, Jusbrasil, YouTube, Migalhas, Reclame Aqui.",
+    "visaoDeIA": "Abre com 'Sim, é golpe' e diz que é 'proibição legal' (não sustentado por norma citada); lista desculpas dos golpistas, contas de terceiros, sinais (aprovação sem análise, abordagem informal, juros irreais) e proteção (consultar o BC, canais oficiais, MED). Sem fontes listadas. | 05/12/2026: cobrança antecipada é fraude (cita alerta do BC), lista de desculpas do golpista, estelionato, como se proteger e o que fazer se pagou; nota sobre quitação antecipada. Cita BC (5x: nota, notícia e FAQs), Santander, Consumidor Positivo, Jusbrasil, Prefeitura de Tubarão, YouTube, Instagram, Facebook do BC.",
+    "concorrentes": "Blog de financeira, Sicoob e cooperativas em redes sociais, gov.br de 2022: médios. | 05/12/2026: Serasa e Procon municipal fortes; Jusbrasil, blogs e vídeos fracos; nenhum cita a Resolução CMN 4.935."
   },
   "serpImpact": [
     {
@@ -169,6 +380,22 @@
     {
       "dado": "PAA 'novas regras do consignado', 'adiantar parcelas', 'golpe do telefone'; marcas",
       "efeito": "Fora: outras páginas existentes e marca."
+    },
+    {
+      "dado": "Pauta (autocompletar de 19/11): 'lei e jurisprudência'; PAA 'Qual a Lei do empréstimo?'",
+      "efeito": "Seção 'O que a lei e o Banco Central dizem': FAQ do BC, Res. CMN 4.935 (arts. 11, I, e 14, II e VII) e CP art. 171; jurisprudência declarada como não citada sem leitura na fonte."
+    },
+    {
+      "dado": "Visão de IA: fraude/estelionato, cita o BC",
+      "efeito": "Mesma resposta direta, com o texto da FAQ do BC e o artigo do Código Penal."
+    },
+    {
+      "dado": "PAA 'Tem como pagar um empréstimo adiantado?' e 'O que acontece se pagar empréstimo adiantado?'; nota da visão de IA sobre quitação",
+      "efeito": "FAQ separando adiantar parcela (quitação, link) de pagar antes de receber (golpe)."
+    },
+    {
+      "dado": "Outras pesquisas 'Fui enganado e assinei um contrato de empréstimo', 'É preciso pagar taxa para liberar empréstimo'",
+      "efeito": "Já cobertos (FAQ da anulação e corpo do texto); sem mudança."
     }
   ],
   "revisionLog": [
@@ -179,6 +406,15 @@
         "Conta de terceiro no roteiro",
         "FAQ do IOF antecipado",
         "FAQ de contrato assinado"
+      ],
+      "tituloDescricao": "sem mudança"
+    },
+    {
+      "data": "2026-12-05",
+      "tipo": "revisão com pesquisa (rotina diária, parte 2 da pauta)",
+      "mudancas": [
+        "Seção 'O que a lei e o Banco Central dizem' (FAQ do BC, Res. CMN 4.935/2021, CP art. 171)",
+        "FAQs: existe lei que proíbe; pagar adiantado é a mesma coisa?"
       ],
       "tituloDescricao": "sem mudança"
     }
