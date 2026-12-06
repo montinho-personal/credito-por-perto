@@ -1,0 +1,50 @@
+{
+  "articleSlug": "cartao-de-credito-com-limite-garantido",
+  "claims": [
+    {
+      "claimId": "res96-art10-limite",
+      "claimText": "Res. BCB 96/2021, art. 10 (redação da Res. BCB 365/2023): limite de crédito de conta pós-paga compatível, no mínimo, com perfil de risco, qualificação e capacidade financeira, vulnerabilidades e demais créditos; redução por iniciativa do emissor com 30 dias de aviso, salvo deterioração do perfil de risco; majoração condicionada à aquiescência do titular.",
+      "sourceOrganization": "Banco Central do Brasil",
+      "sourceTitle": "Resolução BCB nº 96, de 19/5/2021 — texto consolidado",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=96",
+      "sourceType": "official",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "claimId": "res4549-rotativo",
+      "claimText": "Res. CMN 4.549/2017, art. 1º: saldo da fatura não liquidado só pode ser financiado no rotativo até o vencimento da fatura subsequente; art. 2º: depois, parcelamento em condições mais vantajosas.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução nº 4.549, de 26/1/2017",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4549",
+      "sourceType": "official",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "claimId": "lei14690-teto",
+      "claimText": "Lei 14.690/2023, art. 28, § 1º: sem limites aprovados, o total de juros e encargos do rotativo e do parcelamento da fatura não pode exceder o valor original da dívida; regulamentação pela Res. CMN 5.112/2023.",
+      "sourceOrganization": "Presidência da República",
+      "sourceTitle": "Lei nº 14.690, de 3/10/2023",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14690.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "claimId": "res5112-regulamenta",
+      "claimText": "Res. CMN 5.112/2023 regulamenta o art. 28 da Lei 14.690/2023 para o rotativo e o parcelamento da fatura (juros e encargos financeiros).",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução CMN nº 5.112, de 21/12/2023",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5112",
+      "sourceType": "official",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "claimId": "fgc-regulamento",
+      "claimText": "Regulamento do FGC (Res. 4.222/2013, Anexo II), art. 2º, III: depósitos a prazo, com ou sem emissão de certificado, são objeto da garantia; § 3º do art. 2º: total de créditos de cada pessoa contra a mesma instituição ou conglomerado garantido até R$ 250.000,00.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução nº 4.222, de 23/5/2013 — Regulamento do FGC",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4222",
+      "sourceType": "official",
+      "accessedAt": "2026-12-06"
+    }
+  ]
+}

@@ -172,6 +172,7 @@ export const HUB_GROUPS: Record<CategoryId, readonly HubGroup[]> = {
         "reserva-de-emergencia",
         "fatura-do-cartao-como-funciona",
         "limite-do-cartao-de-credito",
+        "cartao-de-credito-com-limite-garantido",
         "anuidade-e-tarifas-do-cartao",
         "como-cancelar-cartao-de-credito",
         "pix-automatico-como-funciona-e-como-cancelar",

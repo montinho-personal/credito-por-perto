@@ -1,0 +1,209 @@
+{
+  "proposedTitle": "Cartão com limite garantido: como funciona o limite que vem do seu investimento",
+  "primaryIntent": "cartão com limite garantido",
+  "secondaryIntents": [
+    "cartão com limite garantido como funciona",
+    "o que significa cartão com limite garantido",
+    "cartão com limite garantido para negativado",
+    "cartão com limite garantido vale a pena"
+  ],
+  "targetReader": "Quem quer ou precisa de limite no cartão e encontrou ofertas de limite garantido por investimento, inclusive quem está negativado",
+  "readerSituation": "Pesquisa SerpApi de 06/12/2026 (celular, São Paulo); pedido do Renato (pauta, item 6).",
+  "centralQuestion": "Como funciona o limite garantido, o que continua sendo crédito e o que conferir antes de aplicar?",
+  "uniqueAngle": "Mecanismo sem citar marca, com as regras oficiais que valem para qualquer limite (Res. BCB 96, Res. CMN 4.549, Lei 14.690) e a garantia do FGC conforme a aplicação; checklist do contrato",
+  "originalContribution": [
+    "Checklist do contrato (aplicação, proporção, resgate, uso da garantia)",
+    "Separação entre o que muda (forma de obter o limite) e o que não muda (análise, rotativo, teto)"
+  ],
+  "primarySources": [
+    "Banco Central (Res. BCB 96)",
+    "CMN (Res. 4.549, 5.112, 4.222)",
+    "Lei 14.690/2023"
+  ],
+  "supportingSources": [],
+  "contentArchetype": "guide",
+  "proposedStructure": [],
+  "uniqueExamples": [],
+  "proposedVisuals": [
+    "QuickSummary",
+    "ChecklistBox",
+    "SafetyAlert",
+    "WhatCanChange"
+  ],
+  "publicationDecision": "create",
+  "pagesThatMayCompete": [
+    "/emprestimos/cartao-de-credito-para-negativado/",
+    "/organizacao-financeira/limite-do-cartao-de-credito/"
+  ],
+  "informationThatMustNotBeRepeated": [
+    "Regras gerais de limite (link para limite-do-cartao-de-credito)",
+    "Plano do rotativo (link para como-sair-do-rotativo)",
+    "Caminhos para negativado e golpe do cartão aprovado (link)"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "cartão com limite garantido",
+      "data": "2026-12-06",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "cartão com limite garantido para negativado",
+        "cartao com limite garantido como funciona",
+        "cartao com limite garantido revolut",
+        "cartão com limite garantido cdb",
+        "cartao com limite garantido nubank",
+        "cartao com limite garantido picpay",
+        "cartao com limite garantido itau",
+        "cartao com limite garantido santander",
+        "cartao com limite garantido pagbank",
+        "cartao com limite garantido mercado pago",
+        "cartao com limite garantido extra",
+        "cartao com limite garantido c6",
+        "cartao com limite garantido inter",
+        "cartão com limite garantido vale a pena",
+        "cartao com limite garantido xp"
+      ],
+      "pessoasTambemPerguntam": [
+        "O que significa cartão com limite garantido?",
+        "Como conseguir um cartão de crédito com limite de R$ 5000?",
+        "Como conseguir um cartão de crédito com limite de R$ 1000?",
+        "Qual o melhor banco para usar limite garantido?"
+      ],
+      "outrasPesquisas": [
+        "Melhor cartão com limite garantido",
+        "Santander tem cartão com limite garantido",
+        "Cartão com limite garantido para negativado",
+        "Limite Garantido Itaú vale a pena",
+        "Limite Garantido com limite extra",
+        "Limite Garantido Itaú",
+        "Bancos com limite Garantido",
+        "Nubank limite Garantido como funciona",
+        "Nubank limite Garantido vale a pena",
+        "Limite Garantido Nubank",
+        "Limite Garantido em dobro",
+        "Como aumentar o limite do cartão Nubank sem limite Garantido"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "Um cartão de crédito com limite garantido transforma o dinheiro que você guarda ou investe no banco em limite para compras, geralmente na proporção de 1 para 1, enquanto o valor continua rendendo.",
+          "Como funciona",
+          "Você define o limite: Ao reservar um valor em CDB, caixinha/cofrinho ou título aceito pelo banco, esse montante vira limite no cartão. ; Rendimento mantido: Enquanto o dinheiro fica aplicado como garantia, ele segue rendendo conforme as regras da aplicação (como CDI ou Tesouro Direto). ; Resgate e atraso: Você pode resgatar a parte livre do valor (sem compras ativas/comprometidas), mas, se atrasar a fatura, o banco usa a garantia para cobrir o débito.",
+          "Principais opções no mercado",
+          "Itaú (Limite Garantido): Cada R$ 1 guardado nos Cofrinhos do SuperApp vira limite no cartão e continua rendendo, com liberação imediata. ; Nubank (Nu Limite Garantido): Permite usar Caixinhas ou Tesouro Direto (como Tesouro Selic, IPCA+ e Prefixado) como garantia para ampliar o limite. ; C6 Bank (CDB Limite Garantido): Aplica a partir de R$ 100 (podendo chegar a R$ 200 mil) em CDB e converte na hora em limite no cartão. ; PagBank: Oferece cartão sem anuidade e sem análise de crédito com limite garantido por saldo em conta ou CDB até R$ 300 mil. ; BTG Pactual: Disponibiliza modalidade de limite garantido em cartões como Gold, Platinum, Black e TAP a partir de valores mínimos de investimento (como R$ 3 mil no Gold e R$ 5 mil no Black/TAP), sujeito a elegibilidade e análise. ; Bmg (Cartão Limite Certo): Gera limite a partir de investimentos no Cofrinho Bmg (CDB 100% CDI) de R$ 100 a R$ 50.000, com liberação no mesmo dia útil.",
+          "Se quiser conferir os detalhes de cada opção, veja os termos e páginas do Nu Limite Garantido, do Cartão de Crédito PagBank ou do Limite Garantido do C6 Bank.",
+          "Se você quiser afinar as opções, me diga:",
+          "Como você pretende usar o cartão (construir limite, parcelar compras, viajar ou concentrar gastos) ; Qual banco ou app você já usa no dia a dia ; Quanto você pensa em reservar inicialmente como garantia",
+          "Com isso, eu te ajudo a comparar as melhores alternativas para o seu perfil."
+        ],
+        "fontes": [
+          {
+            "fonte": "Itau",
+            "link": "https://www.itau.com.br/relacoes-com-investidores/noticias/itau-anuncia-limite-garantido-funcionalidade-que-aumenta-o-limite-do-cartao-de-credito-enquanto-o-dinheiro-rende/"
+          },
+          {
+            "fonte": "Nubank",
+            "link": "https://nubank.com.br/contratos/termos-e-condicoes-limite-garantido"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=N31XZh9edr0"
+          },
+          {
+            "fonte": "Instagram",
+            "link": "https://www.instagram.com/p/DTi4SmvAVa3/"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=27&v=V4Iq4tesY0I"
+          },
+          {
+            "fonte": "C6 Bank",
+            "link": "https://www.c6bank.com.br/blog/o-que-e-limite-garantido"
+          },
+          {
+            "fonte": "PagBank",
+            "link": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito"
+          },
+          {
+            "fonte": "BTG Content",
+            "link": "https://content.btgpactual.com/blog/financas-banking/como-funciona-o-cartao-de-credito-com-limite-garantido"
+          },
+          {
+            "fonte": "Banco Bmg",
+            "link": "https://www.bancobmg.com.br/conta-digital/cartao-limite-certo/"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Itaú anuncia Limite Garantido, funcionalidade que aumenta o limite do cartão de crédito enquanto o dinheiro rende - Itaú Unibanco | RI",
+          "link": "https://www.itau.com.br/relacoes-com-investidores/noticias/itau-anuncia-limite-garantido-funcionalidade-que-aumenta-o-limite-do-cartao-de-credito-enquanto-o-dinheiro-rende/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Cartão de Crédito grátis e sem anuidade",
+          "link": "https://pagbank.com.br/conta-digital/cartao/cartao-de-credito"
+        },
+        {
+          "posicao": 3,
+          "titulo": "O que é o Cartão Limite Garantido? - banQi - Casas Bahia Pay",
+          "link": "https://support.banqi.com.br/hc/pt-br/articles/46944184494484-O-que-%C3%A9-o-Cart%C3%A3o-Limite-Garantido"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Cartão de Crédito com Limite Garantido: Seu Novo Aliado Financeiro - Apps on Google Play",
+          "link": "https://portal.inmet.gov.br/store/apps/details/?id=cart%C3%A3o-de-cr%C3%A9dito-com-limite-garantido"
+        },
+        {
+          "posicao": 5,
+          "titulo": "O Itaú lançou a funcionalidade Limite Garantido, que permite aos clientes aumentar ...",
+          "link": "https://www.instagram.com/p/DTi4SmvAVa3/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Limite do Cartão",
+          "link": "https://nubank.com.br/nu/cartao/limite"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Limite Garantido: libere limite no seu cartão com o C6 Bank",
+          "link": "https://www.c6bank.com.br/blog/o-que-e-limite-garantido"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Cartão Limite Certo",
+          "link": "https://www.bancobmg.com.br/conta-digital/cartao-limite-certo/"
+        }
+      ],
+      "mapa": []
+    }
+  ],
+  "serpNotes": {
+    "formato": "Páginas de produto dos emissores (Itaú RI, PagBank, Nubank, C6, Bmg, banQi) e Instagram; sem mapa. Texto explicativo sem marca é o ângulo livre. Orgânico 4 é spam de loja de apps dentro de portal.inmet.gov.br.",
+    "visaoDeIA": "Definição (limite 1:1, dinheiro segue rendendo), como funciona, resgate e atraso, lista de emissores com condições. Cita Itaú, Nubank, YouTube (2x), Instagram, C6, PagBank, BTG, Bmg; nenhuma fonte oficial.",
+    "concorrentes": "Emissores fortes no topo, mas todos falam do próprio produto; nenhuma página neutra com as regras do BC."
+  },
+  "serpImpact": [
+    {
+      "dado": "Visão de IA e PAA 'O que significa cartão com limite garantido?'",
+      "efeito": "Lead e primeira seção respondem direto o mecanismo; proporção 1:1 e 'segue rendendo' não entraram como fato (dependem de cada emissor), viraram itens do checklist do contrato."
+    },
+    {
+      "dado": "Autocompletar 'para negativado' e outras pesquisas",
+      "efeito": "Seção 'Para quem está negativado' com a Res. BCB 96 e link para a página dona dessa busca."
+    },
+    {
+      "dado": "Autocompletar 'cdb'",
+      "efeito": "Seção sobre a garantia do FGC para depósito a prazo (Res. 4.222)."
+    },
+    {
+      "dado": "Autocompletar 'vale a pena' e outras pesquisas 'vale a pena'",
+      "efeito": "FAQ sem veredito, com o que comparar."
+    },
+    {
+      "dado": "Autocompletar com 11 marcas, PAA 'Qual o melhor banco...', outras pesquisas por marca",
+      "efeito": "Não entraram: nome de marca e recomendação de emissor."
+    }
+  ]
+}

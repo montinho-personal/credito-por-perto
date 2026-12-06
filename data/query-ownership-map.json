@@ -1019,5 +1019,12 @@
       "/credito-seguro/golpe-do-pix-como-recuperar-o-dinheiro/",
       "/credito-seguro/deposito-antecipado-e-golpe/"
     ]
+  },
+  "cartão com limite garantido": {
+    "canonicalOwner": "/organizacao-financeira/cartao-de-credito-com-limite-garantido/",
+    "supportingPages": [
+      "/organizacao-financeira/limite-do-cartao-de-credito/",
+      "/emprestimos/cartao-de-credito-para-negativado/"
+    ]
   }
 }
