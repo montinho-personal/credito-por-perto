@@ -1,7 +1,11 @@
 {
   "proposedTitle": "Dívida de pessoa falecida: quem paga (e quem não é obrigado a pagar)",
   "primaryIntent": "quem paga a dívida de pessoa falecida herdeiros respondem",
-  "secondaryIntents": ["cobrança de dívida de falecido é legal", "dívida maior que a herança", "inventário e dívidas"],
+  "secondaryIntents": [
+    "cobrança de dívida de falecido é legal",
+    "dívida maior que a herança",
+    "inventário e dívidas"
+  ],
   "targetReader": "Filho, cônjuge ou familiar que recebeu cobrança logo após o falecimento e não sabe se a dívida passou a ser dele",
   "readerSituation": "O leitor está em luto, recebe ligação de cobrança com tom de responsabilidade pessoal, e não conhece a regra das forças da herança",
   "centralQuestion": "A dívida de quem morreu se transfere para a família? Até onde vai a responsabilidade de quem herda?",
@@ -33,10 +37,160 @@
     "/organizacao-financeira/fiador-ou-avalista/",
     "/juros-e-cet/seguro-prestamista/"
   ],
-  "toolIntegrations": ["sinais-de-golpe"],
+  "toolIntegrations": [
+    "sinais-de-golpe"
+  ],
   "risks": [
     "Dar orientação jurídica sobre renúncia de herança: a FAQ registra que existe e tem forma própria, e remete a orientação no inventário",
     "Afirmar que a consulta ao Registrato de falecido é livre: o texto diz que segue as regras de acesso do serviço, normalmente pela via do inventário",
     "Tom de captação: evitado — o artigo explica direitos e procedimento, sem sugerir ação judicial"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo consignado morte do titular",
+      "data": "2026-12-06",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "empréstimo consignado em caso de morte do titular",
+        "empréstimo consignado morte do devedor",
+        "emprestimo consignado morte do titular",
+        "empréstimo consignado morte do devedor stj"
+      ],
+      "pessoasTambemPerguntam": [
+        "Como fica o empréstimo consignado se a pessoa morre?",
+        "O banco pode cobrar o empréstimo consignado de um falecido?",
+        "Meu pai faleceu e deixou dívidas. O que devo fazer?",
+        "Pode descontar empréstimo de falecido?"
+      ],
+      "outrasPesquisas": [
+        "Como fica o empréstimo consignado do INSS em caso de morte",
+        "Todo empréstimo consignado tem seguro prestamista",
+        "Meu pai faleceu e tinha um empréstimo consignado",
+        "Pensão por morte desconta empréstimo consignado",
+        "Em caso de falecimento como fica o empréstimo consignado",
+        "Empréstimo consignado falecimento jurisprudência",
+        "Como saber se o empréstimo consignado tem seguro prestamista",
+        "Empréstimo consignado INSS Itaú falecimento",
+        "Empréstimo consignado morte do devedor stj",
+        "Seguro prestamista empréstimo consignado",
+        "Fazer empréstimo em nome de falecido é crime",
+        "Empréstimo consignado do Itaú tem Seguro Prestamista"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "Quando o titular de um empréstimo consignado falece, os familiares e herdeiros não precisam usar o próprio dinheiro para pagar a dívida, e o desconto automático não passa para a pensão por morte. Se houver seguro prestamista com cobertura para morte, a seguradora quita ou abate o saldo; sem seguro, a dívida permanece e é cobrada do espólio (os bens deixados), limitada ao valor da herança.",
+          "Como fica a cobrança em cada situação",
+          "Com seguro prestamista: A seguradora cobre o saldo devedor de acordo com as regras da apólice. Se a cobertura for parcial, o restante segue a regra do espólio. ; Sem seguro e com bens deixados: O banco pode cobrar o saldo dentro do inventário/espólio antes da partilha. Os herdeiros não pagam com patrimônio próprio; se a dívida for maior que os bens, o limite é o patrimônio deixado. ; Sem seguro e sem bens: Não há patrimônio para responder pela dívida, e os familiares não assumem o débito. ; Pensão por morte: A pensão é um benefício novo em nome do dependente, não faz parte da herança e não pode sofrer desconto automático de empréstimo consignado contratado pelo falecido.",
+          "O que fazer na prática",
+          "Emita a certidão de óbito no cartório e comunique o falecimento ao banco credor e ao INSS (caso seja benefício previdenciário), sem movimentar valores depositados após a data do óbito. ; Peça a cópia do contrato ao banco para verificar se há seguro prestamista ativo e qual é o saldo devedor exato. ; Leve o contrato e a certidão ao banco para acionar o seguro, se existir, ou registrar o óbito e encerrar descontos indevidos. ; Inclua no inventário (se houver bens): Se não houver seguro e existirem bens, o débito entra nas contas do espólio até o limite da herança. Se houver cobrança indevida na pensão por morte ou sobre bens pessoais, vale buscar orientação jurídica ou órgãos de defesa do consumidor.",
+          "Para mais detalhes sobre como a dívida é tratada no INSS e no espólio, veja o guia da Serasa , o conteúdo do Banco BMG e o entendimento do .",
+          "Se você quiser orientações mais direcionadas, me diga:",
+          "Se o contrato tinha seguro prestamista ou se a pessoa deixou bens para inventário ; Se o empréstimo era de aposentadoria/pensão do INSS, servidor público ou trabalhador ; Se já está ocorrendo cobrança ou desconto indevido"
+        ],
+        "fontes": [
+          {
+            "fonte": "Serasa",
+            "link": "https://www.serasa.com.br/credito/blog/como-fica-credito-consignado-inss-em-caso-de-morte/"
+          },
+          {
+            "fonte": "Banco Bmg",
+            "link": "https://www.bancobmg.com.br/blog/emprestimo/consignado-em-caso-de-falecimento-o-que-acontece-com-a-divida/"
+          },
+          {
+            "fonte": "Desmistificando o Direito",
+            "link": "https://desmistificando.com.br/emprestimo-consignado-inss/"
+          },
+          {
+            "fonte": "www.tjdft.jus.br",
+            "link": "https://www.tjdft.jus.br/consultas/jurisprudencia/jurisprudencia-em-temas/jurisprudencia-em-perguntas/direito-administrativo/servidor-publico/a-morte-do-servidor-publico-extingue-a-divida-relativa-a-emprestimo-consignado"
+          },
+          {
+            "fonte": "Agência Brasil",
+            "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/falecido-deixou-dividas-saiba-quem-deve-pagar"
+          },
+          {
+            "fonte": "Instagram",
+            "link": "https://www.instagram.com/reel/DadiZyQD5cd/"
+          },
+          {
+            "fonte": "Instagram",
+            "link": "https://www.instagram.com/reel/DTOG5MVEfPm/"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Consignado em caso de falecimento: o que acontece com a dívida?",
+          "link": "https://www.bancobmg.com.br/blog/emprestimo/consignado-em-caso-de-falecimento-o-que-acontece-com-a-divida/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Empréstimo consignado em caso de morte: como fica a dívida no INSS",
+          "link": "https://www.serasa.com.br/credito/blog/como-fica-credito-consignado-inss-em-caso-de-morte/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "A morte de servidor público extingue a dívida decorrente de empréstimo consignado?",
+          "link": "https://www.tjdft.jus.br/consultas/jurisprudencia/jurisprudencia-em-temas/jurisprudencia-em-perguntas/direito-administrativo/servidor-publico/a-morte-do-servidor-publico-extingue-a-divida-relativa-a-emprestimo-consignado"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Contrato de empréstimo consignado não se extingue com a morte do tomador do ...",
+          "link": "https://www.trf1.jus.br/trf1/noticias/contrato-de-emprestimo-consignado-nao-se-extingue-com-a-morte-do-tomador-do-emprestimo-"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Quais dívidas podem ser herdadas e quais prescrevem após a morte do titular?",
+          "link": "https://www.jusbrasil.com.br/noticias/quais-dividas-podem-ser-herdadas-e-quais-prescrevem-apos-a-morte-do-titular/240373569"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Empréstimo Consignado do INSS: O Que Pode Ser Descontado, Margem, Juros e Morte do Titular",
+          "link": "https://desmistificando.com.br/emprestimo-consignado-inss/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Se o devedor de empréstimo consignado morrer, a dívida continua existindo",
+          "link": "https://buscadordizerodireito.com.br/jurisprudencia/5848/se-o-devedor-de-emprestimo-consignado-morrer-a-divida-continua-existindo"
+        }
+      ],
+      "mapa": []
+    }
+  ],
+  "serpNotes": {
+    "formato": "06/12/2026, 'empréstimo consignado morte do titular': texto (Bmg, Serasa, TJDFT, TRF1, Jusbrasil, Dizer o Direito); sem mapa.",
+    "visaoDeIA": "Herdeiros não pagam com dinheiro próprio; desconto não passa para a pensão; seguro prestamista quita conforme apólice; sem seguro, espólio paga até o limite da herança; passo a passo. Cita Serasa, Bmg, Desmistificando, TJDFT, Agência Brasil e Instagram (2x).",
+    "concorrentes": "Bmg e Serasa no topo; TJDFT e TRF1 oficiais; nenhuma página cita as duas decisões do STJ com a regra do INSS sobre a pensão."
+  },
+  "serpImpact": [
+    {
+      "dado": "Pauta (16/11) e PAA 'Como fica o empréstimo consignado se a pessoa morre?' / autocompletar 'morte do devedor stj'",
+      "efeito": "Seção 'Empréstimo consignado: a morte não apaga a dívida' com REsp 1.498.200 e REsp 1.753.135 (notícias oficiais do STJ) e FAQ."
+    },
+    {
+      "dado": "Visão de IA e outras pesquisas 'Pensão por morte desconta empréstimo consignado'; PAA 'Pode descontar empréstimo de falecido?'",
+      "efeito": "Ponto e FAQ com a IN 138, art. 5º, § 1º (autorização não passa a pensionistas)."
+    },
+    {
+      "dado": "Visão de IA e outras pesquisas sobre seguro prestamista",
+      "efeito": "Ponto com link para seguro-prestamista; detalhes do seguro ficam na página própria."
+    },
+    {
+      "dado": "Outras pesquisas 'jurisprudência', 'stj'",
+      "efeito": "Decisões citadas com número, turma e ano; aviso implícito: são da Terceira Turma, não repetitivo (não afirmado como tese vinculante)."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-06",
+      "tipo": "revisão com pesquisa (rotina diária, parte 2 da pauta)",
+      "mudancas": [
+        "Seção sobre consignado na morte do titular (STJ, REsp 1.498.200 e 1.753.135; IN 138, art. 5º, § 1º)",
+        "Duas FAQs: como fica o consignado; pensão por morte e desconto"
+      ],
+      "tituloDescricao": "sem mudança"
+    }
   ]
 }

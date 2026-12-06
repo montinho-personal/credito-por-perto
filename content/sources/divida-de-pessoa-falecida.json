@@ -60,6 +60,33 @@
       "sourceType": "official",
       "accessedAt": "2026-08-29",
       "notes": "Sustenta a orientação de registrar cobrança que insinue responsabilidade pessoal que a lei não impõe."
+    },
+    {
+      "claimId": "stj-resp-1498200",
+      "claimText": "STJ, Terceira Turma, REsp 1.498.200 (notícia de 10/07/2018): a morte do consignante não extingue a dívida; art. 16 da Lei 1.046/50 não está mais em vigor; pagamento pelo espólio ou, após a partilha, pelos herdeiros, nos limites da herança (art. 1.997 do CC).",
+      "sourceOrganization": "Superior Tribunal de Justiça",
+      "sourceTitle": "Morte de consignante não extingue dívida oriunda de crédito consignado",
+      "sourceLocation": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2018/2018-07-10_09-12_Morte-de-consignante-nao-extingue-divida-oriunda-de-credito-consignado.aspx",
+      "sourceType": "official",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "claimId": "stj-resp-1753135",
+      "claimText": "STJ, Terceira Turma, REsp 1.753.135 (notícia de 31/01/2019): Lei 10.820/03 (CLT e RGPS) não trata da extinção pela morte; Lei 1.046/50 tacitamente revogada pela Lei 8.112/90; espólio ou herdeiros no limite do transmitido; impenhorabilidade do imóvel herdado não afasta a responsabilidade pessoal dos herdeiros dentro dos limites legais.",
+      "sourceOrganization": "Superior Tribunal de Justiça",
+      "sourceTitle": "Morte de consignante não extingue dívida, e espólio deve ser usado no pagamento",
+      "sourceLocation": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2019/2019-01-31_06-50_Morte-de-consignante-nao-extingue-divida-e-espolio-deve-ser-usado-no-pagamento.aspx",
+      "sourceType": "official",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "claimId": "in138-art5-p1-sucessao",
+      "claimText": "IN PRES/INSS 138/2022, art. 5º, § 1º: a autorização do desconto valerá enquanto subscrita pelo titular do benefício, não persistindo, por sucessão, em relação aos pensionistas e dependentes.",
+      "sourceOrganization": "INSS",
+      "sourceTitle": "Instrução Normativa PRES/INSS nº 138/2022 — texto consolidado (alterada em 19/5/2026)",
+      "sourceLocation": "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/instrucao-normativa/2022/in138pres-inss-alterada19-5-2026.pdf",
+      "sourceType": "official",
+      "accessedAt": "2026-12-06"
     }
   ]
 }
