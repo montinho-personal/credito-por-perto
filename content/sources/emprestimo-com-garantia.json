@@ -36,6 +36,24 @@
       "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l9514.htm",
       "sourceType": "official",
       "accessedAt": "2026-11-20"
+    },
+    {
+      "claimId": "l9514-art22-p3-superveniente",
+      "claimText": "Lei 9.514/1997, art. 22 (Lei 14.711/2023): § 3º alienação fiduciária da propriedade superveniente registrável desde a celebração, eficaz a partir do cancelamento da propriedade fiduciária anterior; § 4º prioridade das anteriores; § 6º inadimplemento de qualquer obrigação garantida faculta ao credor declarar vencidas as demais de que for titular garantidas pelo mesmo imóvel; §§ 7º e 8º aplicação ao § 3º e cláusula obrigatória.",
+      "sourceOrganization": "Presidência da República",
+      "sourceTitle": "Lei nº 9.514, de 20/11/1997 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l9514.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "claimId": "l13476-extensao",
+      "claimText": "Lei 13.476/2017 (Lei 14.711/2023): art. 9º-A extensão da alienação fiduciária com o credor titular, desde que inexista obrigação com credor diverso garantida pelo mesmo imóvel; art. 9º-B averbação e conteúdo do título (valor, juros e encargos, prazo, cláusula de vencimento antecipado); art. 9º-C liquidação antecipada de uma operação não obriga a liquidar as demais.",
+      "sourceOrganization": "Presidência da República",
+      "sourceTitle": "Lei nº 13.476, de 28/8/2017 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13476.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-07"
     }
   ]
 }

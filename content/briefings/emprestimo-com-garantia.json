@@ -192,12 +192,147 @@
         }
       ],
       "mapa": []
+    },
+    {
+      "busca": "empréstimo com garantia de imóvel financiado",
+      "data": "2026-12-07",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "empréstimo com garantia de imóvel financiado caixa",
+        "empréstimo com garantia de imóvel financiado para negativado",
+        "empréstimo com garantia de imóvel financiado santander",
+        "emprestimo com garantia de imovel financiado itau",
+        "empréstimo com garantia de imóvel financiado bradesco",
+        "empréstimo com garantia de imóvel financiado existe",
+        "emprestimo com garantia de imovel ainda financiado",
+        "emprestimo pessoal com garantia de imovel financiado",
+        "simular empréstimo com garantia de imóvel financiado"
+      ],
+      "pessoasTambemPerguntam": [
+        "Qual banco aceita imóvel como garantia de empréstimo?",
+        "Quanto fica R$ 400.000 financiado pela Caixa?",
+        "Vale a pena pegar um empréstimo com garantia de imóvel?",
+        "Qual é o empréstimo com garantia de imóvel mais barato?"
+      ],
+      "outrasPesquisas": [
+        "Empréstimo com garantia de imóvel financiado Caixa",
+        "Qual banco faz empréstimo com garantia de imóvel financiado",
+        "Empréstimo com garantia de imóvel rápido",
+        "Empréstimo com garantia de imóvel",
+        "Empréstimo com garantia de imóvel Caixa simulação",
+        "Empréstimo com garantia de imóvel para negativado",
+        "Empréstimo com garantia de imóvel Nubank",
+        "Empréstimo com garantia de imóvel online",
+        "Empréstimo com garantia de imóvel Bradesco",
+        "Empréstimo com garantia de imóvel como funciona",
+        "Empréstimo com garantia de imóvel Sicoob",
+        "Qual o melhor banco para empréstimo com garantia de imóvel"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "Sim, é possível fazer um empréstimo com garantia de imóvel (home equity) mesmo com o imóvel ainda financiado.",
+          "Em geral, os bancos liberam até 55% ou 60% do valor de avaliação do imóvel, descontando o que ainda falta pagar do financiamento atual — ou usam a modalidade de alienação fiduciária estendida (prevista na Lei nº 14.711/2023) para usar a margem livre do bem sem precisar liquidar o contrato anterior.",
+          "Como funciona na prática",
+          "Cálculo do limite: O banco avalia o imóvel, aplica o percentual máximo permitido (geralmente até 60%) e abate o saldo devedor do financiamento vigente (ou avalia a parcela já quitada, dependendo da regra da instituição). ; Quitação ou extensão: Em alguns casos, o novo crédito quita o financiamento antigo e libera a diferença; em outros, faz-se garantia estendida no mesmo banco. ; Prazos e juros: Os prazos costumam ir até 240 meses (ou até 360 meses em linhas específicas), com juros bem menores que crédito pessoal ou cartão, mas sujeitos a tarifas de avaliação, cartório e IOF. ; Risco: Você continua morando ou alugando o imóvel, mas o atraso prolongado pode levar à execução da garantia.",
+          "Exemplos de condições no mercado",
+          "Itaú: Aceita imóvel financiado, até 60% do valor do imóvel, mínimo de R$ 30 mil e prazo de até 240 meses. ; CAIXA: Aceita imóveis financiados pela própria CAIXA, até 60% da avaliação, juros a partir de 1,32% ao mês e prazo de até 240 meses (ou até 360 meses na Alienação Estendida). ; Banco do Brasil: Oferece EGI (até 55% em residenciais, prazo até 238 meses) e opção de Garantia Estendida sem liquidar a operação original no BB. ; Creditas: Exige pelo menos 50% do imóvel quitado em financiamentos, de R$ 50 mil a R$ 3 milhões, até 240 meses e juros a partir de 1,09% ao mês + IPCA.",
+          "Se quiser simular melhor as suas chances, me diga:",
+          "Quanto vale o imóvel hoje (estimativa) e quanto falta pagar do financiamento? ; Qual o valor que você precisa e para qual finalidade (quitar dívidas, reformar, capital de giro)? ; Em qual banco está o financiamento atual?"
+        ],
+        "fontes": [
+          {
+            "fonte": "Itau",
+            "link": "https://www.itau.com.br/emprestimos-financiamentos/credito-garantia-imovel"
+          },
+          {
+            "fonte": "Banco do Brasil",
+            "link": "https://www.bb.com.br/site/pra-voce/emprestimo/emprestimo-pessoal/emprestimo-com-garantia/emprestimo-com-garantia-de-imovel/"
+          },
+          {
+            "fonte": "Facebook",
+            "link": "https://www.facebook.com/bancocentraldobrasil/videos/d%C3%A1-para-usar-um-im%C3%B3vel-financiado-ainda-n%C3%A3o-quitado-como-garantia-de-um-novo-fin/3261355394012816/"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=71&v=J5CNj-6RYNw"
+          },
+          {
+            "fonte": "Creditas",
+            "link": "https://www.creditas.com/emprestimo/garantia-imovel"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=4_6S9l9jTSs"
+          },
+          {
+            "fonte": "CAIXA Notícias",
+            "link": "https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2025/07-JULHO/CAIXA-traz-novidades-na-contratacao-de-emprestimo-com-garantia-de-imovel-.aspx"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=IoZ5oTaXgJo"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=49&v=rszAmND7oEo"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Empréstimo BB com garantia de imóvel 100% digital",
+          "link": "https://www.bb.com.br/site/pra-voce/emprestimo/emprestimo-pessoal/emprestimo-com-garantia/emprestimo-com-garantia-de-imovel/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Empréstimo com Garantia de Imóvel 100% Digital | Porto Bank",
+          "link": "https://www.portoseguro.com.br/emprestimo-com-garantia-de-imovel"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Empréstimo com Garantia de Imóvel: Simule Grátis na ...",
+          "link": "https://www.creditas.com/emprestimo/garantia-imovel"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Crédito com Garantia de Imóvel | Itaú",
+          "link": "https://www.itau.com.br/emprestimos-financiamentos/credito-garantia-imovel"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Empréstimo Com Garantia de Imóvel",
+          "link": "https://c6imobiliario.com.br/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Home Equity | Empréstimo sem ter que vender seu imóvel",
+          "link": "https://inter.co/empresas/emprestimos/home-equity/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "CAIXA traz novidades na contratação de empréstimo com garantia de imóvel",
+          "link": "https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2025/07-JULHO/CAIXA-traz-novidades-na-contratacao-de-emprestimo-com-garantia-de-imovel-.aspx"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Empréstimo com Garantia de Imóvel",
+          "link": "https://www.alfa.com.br/lp/cashme"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Crédito com Garantia de Imóvel Santander",
+          "link": "https://www.santander.com.br/emprestimos/credito/com-garantia-de-imovel/"
+        }
+      ],
+      "mapa": []
     }
   ],
   "serpNotes": {
-    "formato": "Texto, Facebook e vídeo; sem mapa. Imóvel domina a busca; veículo é decisão de arquitetura pendente (pauta).",
-    "visaoDeIA": "Definição (home equity, continua morando, alienação fiduciária), características com números de bancos (até 60% da avaliação, mínimos de R$ 30 a 70 mil, até 240 meses), passo a passo (simulação, avaliação e análise jurídica, assinatura e registro em cartório) e riscos. Cita YouTube, Santander, Banco Inter, Instagram e outros.",
-    "concorrentes": "Facebook, correspondentes e blogs; uma reportagem sobre risco. Fracos a médios."
+    "formato": "Texto, Facebook e vídeo; sem mapa. Imóvel domina a busca; veículo é decisão de arquitetura pendente (pauta). | 07/12/2026, 'empréstimo com garantia de imóvel financiado': páginas de produto de bancos e fintechs (BB, Porto, Creditas, Itaú, C6, Inter, Caixa Notícias, Alfa, Santander); sem mapa.",
+    "visaoDeIA": "Definição (home equity, continua morando, alienação fiduciária), características com números de bancos (até 60% da avaliação, mínimos de R$ 30 a 70 mil, até 240 meses), passo a passo (simulação, avaliação e análise jurídica, assinatura e registro em cartório) e riscos. Cita YouTube, Santander, Banco Inter, Instagram e outros. | 07/12/2026: 'sim, é possível'; até 55-60% da avaliação descontando o saldo; alienação estendida (Lei 14.711); exemplos por banco. Cita Itaú, BB, vídeo do BC no Facebook, Creditas, Caixa Notícias e YouTube (4x); nenhuma lei citada diretamente.",
+    "concorrentes": "Facebook, correspondentes e blogs; uma reportagem sobre risco. Fracos a médios. | 07/12/2026: só bancos falando do próprio produto; nenhuma página explica os dois caminhos da lei e o risco do vencimento antecipado."
   },
   "serpImpact": [
     {
@@ -227,6 +362,22 @@
     {
       "dado": "Autocompletar com bancos e PAA 'melhor banco'",
       "efeito": "Fora: marca e promessa."
+    },
+    {
+      "dado": "Pauta (20/11) e autocompletar 'existe', 'ainda financiado'",
+      "efeito": "Seção 'Imóvel ainda financiado' com tabela dos dois caminhos (Lei 13.476 art. 9º-A a 9º-C; Lei 9.514 art. 22 §§ 3º, 4º, 6º a 8º) e FAQ."
+    },
+    {
+      "dado": "Visão de IA: alienação estendida e limite de 55-60%",
+      "efeito": "A extensão entrou pela lei; o percentual não entrou (é política de cada banco), declarado como 'depende da análise'."
+    },
+    {
+      "dado": "Lacuna dos concorrentes: risco de duas dívidas no mesmo imóvel",
+      "efeito": "WarningBox do vencimento antecipado de todas as dívidas."
+    },
+    {
+      "dado": "Autocompletar e outras pesquisas com nomes de banco; PAA 'Qual banco aceita...', 'mais barato'",
+      "efeito": "Não entraram: marca e recomendação."
     }
   ],
   "revisionLog": [
@@ -236,6 +387,16 @@
       "mudancas": [
         "Passo a passo com registro e posse (Lei 9.514, art. 23)",
         "FAQs: vale a pena, não pagar, IPTU e condomínio"
+      ],
+      "tituloDescricao": "sem mudança"
+    },
+    {
+      "data": "2026-12-07",
+      "tipo": "revisão com pesquisa (rotina diária, parte 2 da pauta)",
+      "mudancas": [
+        "Seção 'Imóvel ainda financiado: dá para usar como garantia?' (Lei 13.476 arts. 9º-A a 9º-C; Lei 9.514 art. 22 §§ 3º, 4º, 6º a 8º)",
+        "Aviso do vencimento antecipado",
+        "FAQ do imóvel financiado"
       ],
       "tituloDescricao": "sem mudança"
     }
