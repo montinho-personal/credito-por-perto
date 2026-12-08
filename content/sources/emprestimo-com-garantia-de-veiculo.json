@@ -1,0 +1,32 @@
+{
+  "articleSlug": "emprestimo-com-garantia-de-veiculo",
+  "claims": [
+    {
+      "claimId": "cc-1361",
+      "claimText": "Código Civil, art. 1.361: propriedade fiduciária de coisa móvel infungível; § 1º constitui-se com o registro do contrato, em se tratando de veículos, na repartição competente para o licenciamento, com anotação no certificado de registro; § 2º desdobramento da posse, devedor possuidor direto.",
+      "sourceOrganization": "Câmara dos Deputados",
+      "sourceTitle": "Lei nº 10.406/2002 (Código Civil) — texto atualizado",
+      "sourceLocation": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html",
+      "sourceType": "official",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "claimId": "dl911-art2-3",
+      "claimText": "Decreto-Lei 911/1969: art. 2º venda do bem com aplicação do preço no crédito e despesas e entrega do saldo ao devedor, com prestação de contas; art. 3º busca e apreensão liminar comprovada a mora; § 1º cinco dias após a liminar consolida-se a propriedade; § 2º nesse prazo o devedor pode pagar a integralidade da dívida pendente e ter o bem restituído.",
+      "sourceOrganization": "Presidência da República",
+      "sourceTitle": "Decreto-Lei nº 911, de 1º/10/1969 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del0911.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "claimId": "dl911-8b-8e",
+      "claimText": "Decreto-Lei 911/1969 (Lei 14.711/2023): art. 8º-B consolidação extrajudicial no cartório de títulos e documentos, só com previsão expressa em cláusula em destaque; notificação para pagar em 20 dias ou apresentar documentos de cobrança indevida; art. 8º-C busca e apreensão extrajudicial; art. 8º-E alternativa perante órgãos executivos de trânsito (com remissão às ADIs 7600, 7601 e 7608 no texto do Planalto).",
+      "sourceOrganization": "Presidência da República",
+      "sourceTitle": "Decreto-Lei nº 911, de 1º/10/1969 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del0911.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-08"
+    }
+  ]
+}

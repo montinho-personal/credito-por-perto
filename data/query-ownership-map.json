@@ -1026,5 +1026,12 @@
       "/organizacao-financeira/limite-do-cartao-de-credito/",
       "/emprestimos/cartao-de-credito-para-negativado/"
     ]
+  },
+  "empréstimo com garantia de veículo": {
+    "canonicalOwner": "/emprestimos/emprestimo-com-garantia-de-veiculo/",
+    "supportingPages": [
+      "/emprestimos/emprestimo-com-garantia/",
+      "/emprestimos/financiamento-de-veiculo/"
+    ]
   }
 }

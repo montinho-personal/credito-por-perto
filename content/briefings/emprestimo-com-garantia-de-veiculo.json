@@ -1,0 +1,221 @@
+{
+  "proposedTitle": "Empréstimo com garantia de veículo: como funciona e o que acontece se atrasar",
+  "primaryIntent": "empréstimo com garantia de veículo",
+  "secondaryIntents": [
+    "empréstimo com garantia de veículo como funciona",
+    "empréstimo com garantia de veículo para negativado",
+    "empréstimo com garantia de veículo financiado",
+    "empréstimo com garantia de veículo com mais de 20 anos",
+    "é vantajoso fazer empréstimo com garantia de veículo"
+  ],
+  "targetReader": "Quem tem carro ou moto e avalia usá-lo como garantia para conseguir crédito",
+  "readerSituation": "Pesquisa SerpApi de 08/12/2026 (celular, São Paulo); decisão de arquitetura aprovada pelo Renato em 08/12/2026 ('Pode criar os 3 próximos artigos').",
+  "centralQuestion": "Como funciona o empréstimo com garantia de veículo e o que acontece se a dívida atrasar?",
+  "uniqueAngle": "Sem marcas: a garantia pela lei (CC art. 1.361), os dois ritos de cobrança (judicial e extrajudicial da Lei 14.711) com prazos, e o checklist do contrato",
+  "originalContribution": [
+    "Tabela judicial x extrajudicial com prazos de 5 e 20 dias",
+    "Alerta da cláusula de cobrança em cartório"
+  ],
+  "primarySources": [
+    "Código Civil art. 1.361",
+    "Decreto-Lei 911/1969 (arts. 2º, 3º, 8º-B a 8º-E)"
+  ],
+  "supportingSources": [],
+  "contentArchetype": "guide",
+  "proposedStructure": [],
+  "uniqueExamples": [],
+  "proposedVisuals": [
+    "QuickSummary",
+    "ChecklistBox",
+    "WarningBox",
+    "SafetyAlert",
+    "WhatCanChange"
+  ],
+  "publicationDecision": "create",
+  "pagesThatMayCompete": [
+    "/emprestimos/emprestimo-com-garantia/",
+    "/emprestimos/financiamento-de-veiculo/"
+  ],
+  "informationThatMustNotBeRepeated": [
+    "Passo a passo do atraso no financiamento (link)",
+    "Regra geral do crédito com garantia e imóvel (link)"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo com garantia de veículo",
+      "data": "2026-12-08",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "empréstimo com garantia de veículo para negativado",
+        "empréstimo com garantia de veículo nubank",
+        "empréstimo com garantia de veículo com mais de 20 anos",
+        "empréstimo com garantia de veículo caixa",
+        "empréstimo com garantia de veículo santander",
+        "empréstimo com garantia de veículo não quitado",
+        "empréstimo com garantia de veículo financiado",
+        "empréstimo com garantia de veículo moto",
+        "empréstimo com garantia de veículo como funciona",
+        "empréstimo com garantia de veículo bradesco",
+        "empréstimo com garantia de veículo para negativado santander",
+        "empréstimo com garantia de veículo itaú",
+        "empréstimo com garantia de veículo sicoob",
+        "empréstimo com garantia de veículo bv",
+        "empréstimo com garantia de veículo para negativado caixa econômica"
+      ],
+      "pessoasTambemPerguntam": [
+        "Qual banco libera empréstimo com carro como garantia?",
+        "Quanto fica R$ 30.000 financiado em 48 meses?",
+        "É vantajoso fazer um empréstimo com garantia de veículo?",
+        "É possível fazer empréstimo com garantia de veículo com o nome sujo?"
+      ],
+      "outrasPesquisas": [
+        "Empréstimo com garantia de veículo online",
+        "Empréstimo com garantia de veículo para negativado",
+        "Empréstimo com garantia de veículo Nubank",
+        "Empréstimo com garantia de veículo Santander",
+        "Empréstimo com garantia de veículo com mais de 20 anos",
+        "Empréstimo com garantia de veículo Bradesco",
+        "Simulador de empréstimo com garantia de veículo",
+        "Empréstimo com garantia de veículo Itaú",
+        "PAN empréstimo com garantia de veículo",
+        "Empréstimo com garantia de veículo como funciona",
+        "Empréstimo com garantia de veículo financiado",
+        "Empréstimo com garantia de veículo Caixa"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "O empréstimo com garantia de veículo (ou refinanciamento de veículo) usa o seu carro quitado e regularizado como garantia para conseguir juros menores, prazos mais longos e limites maiores que no crédito pessoal. Você continua dirigindo o carro normalmente durante o contrato, mas ele fica alienado ao banco até a quitação e pode ir a busca e apreensão em caso de calote.",
+          "Como funciona na prática",
+          "Uso do veículo: o carro segue com você no dia a dia, mas não pode ser vendido livremente enquanto houver alienação fiduciária. ; Requisitos comuns: veículo no seu nome, quitado (ou com saldo a ser quitado na operação, conforme a instituição), sem restrições e dentro do limite de idade exigido (costuma variar de 10 a 20 anos). ; Vantagens: taxas bem abaixo de cartão rotativo e cheque especial, parcelas fixas e prazos que costumam chegar a 60 ou 72 meses. ; Atenção: avalie o CET (Custo Efetivo Total) — que inclui juros, IOF e tarifas — e lembre-se do risco de perder o veículo se não conseguir pagar.",
+          "Condições de referência no mercado",
+          "Se quiser, me diga:",
+          "O valor aproximado do veículo e o ano de fabricação ; Quanto você precisa pegar e em quantas parcelas pretende pagar ; O objetivo do crédito (como trocar dívidas caras ou reformar)",
+          "Com isso, posso ajudar a comparar cenários e ver se essa modalidade faz sentido para o seu orçamento."
+        ],
+        "fontes": [
+          {
+            "fonte": "Banco Pan",
+            "link": "https://www.bancopan.com.br/produtos/emprestimo/emprestimo-com-garantia/"
+          },
+          {
+            "fonte": "Safra Financeira",
+            "link": "https://www.safrafinanceira.com.br/emprestimo-garantia-veiculo/"
+          },
+          {
+            "fonte": "www.santanderfinanciamentos.com.br",
+            "link": "https://www.santanderfinanciamentos.com.br/emprestimo-com-garantia-de-veiculo/"
+          },
+          {
+            "fonte": "banco BV",
+            "link": "https://www.bv.com.br/emprestimos/emprestimo-com-garantia-de-veiculo"
+          },
+          {
+            "fonte": "Zapay",
+            "link": "https://www.usezapay.com.br/emprestimo-evg"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=10&v=V4qIBDMJo-w"
+          },
+          {
+            "fonte": "Banco do Brasil",
+            "link": "https://www.bb.com.br/site/pra-voce/emprestimo/emprestimo-pessoal/emprestimo-com-garantia/emprestimo-com-garantia-de-veiculo/"
+          },
+          {
+            "fonte": "Creditas",
+            "link": "https://www.creditas.com/emprestimo/garantia-veiculo"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Empréstimo com Garantia de Veículo | Simule Agora Mesmo",
+          "link": "https://www.bancopan.com.br/produtos/emprestimo/emprestimo-com-garantia/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Empréstimo com Garantia de Veículo a partir de 1,49% ao mês",
+          "link": "https://www.creditas.com/emprestimo/garantia-veiculo"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Empréstimo com garantia de veículo",
+          "link": "https://www.portoseguro.com.br/contrate/emprestimo-com-garantia-de-veiculo"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Empréstimo com Garantia de Veículo BV",
+          "link": "https://www.bv.com.br/emprestimos/emprestimo-com-garantia-de-veiculo"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Empréstimo com garantia de veículo",
+          "link": "https://www.safrafinanceira.com.br/emprestimo-garantia-veiculo/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Empréstimo com Garantia de Veículo | Simule Online - Santander Financiamentos",
+          "link": "https://www.santanderfinanciamentos.com.br/emprestimo-com-garantia-de-veiculo/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Empréstimo BB com garantia de veículo",
+          "link": "https://www.bb.com.br/site/pra-voce/emprestimo/emprestimo-pessoal/emprestimo-com-garantia/emprestimo-com-garantia-de-veiculo/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Empréstimo com garantia de veículo: Simule Grátis no Serasa Crédito",
+          "link": "https://www.serasa.com.br/credito/emprestimos/emprestimo-garantia-veiculo/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Empréstimo com garantia de veículo - Bext",
+          "link": "https://bext.vc/emprestimo-com-garantia-de-veiculo"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Empréstimo com Garantia de Veículo Online",
+          "link": "https://www.usezapay.com.br/emprestimo-evg"
+        }
+      ],
+      "mapa": []
+    }
+  ],
+  "serpNotes": {
+    "formato": "Páginas de produto de bancos e fintechs (Pan, Creditas, Porto, BV, Safra, Santander, BB, Serasa Crédito, Bext, Zapay); sem mapa. Página neutra com a lei é o ângulo livre.",
+    "visaoDeIA": "Definição (refinanciamento, carro quitado como garantia), uso do carro, requisitos comuns (idade 10 a 20 anos), vantagens, CET e risco. Cita Pan, Safra, Santander, BV, Zapay, YouTube, BB e Creditas; nenhuma fonte oficial.",
+    "concorrentes": "Só empresas falando do próprio produto; ninguém explica o rito da Lei 14.711 no veículo."
+  },
+  "serpImpact": [
+    {
+      "dado": "Visão de IA e autocompletar 'como funciona'",
+      "efeito": "Lead e seção 'Como funciona' com o CC art. 1.361; requisitos de mercado (idade, percentual) declarados como decisão de cada instituição."
+    },
+    {
+      "dado": "Autocompletar 'não quitado' e 'financiado'",
+      "efeito": "Seção 'Carro quitado ou ainda financiado', sem afirmar o que cada banco aceita."
+    },
+    {
+      "dado": "Lacuna: o que acontece se atrasar",
+      "efeito": "Tabela judicial x extrajudicial (DL 911, arts. 3º e 8º-B) e aviso da cláusula; ADIs declaradas."
+    },
+    {
+      "dado": "Autocompletar 'para negativado', 'com mais de 20 anos'; PAA 'nome sujo', 'vantajoso'",
+      "efeito": "FAQs sem promessa nem veredito."
+    },
+    {
+      "dado": "Autocompletar 'moto'",
+      "efeito": "Coberto no texto (carro ou moto)."
+    },
+    {
+      "dado": "Autocompletar e outras pesquisas por marca (Nubank, Caixa, Santander, Bradesco, Itaú, Sicoob, BV, PAN); PAA 'Qual banco libera...'",
+      "efeito": "Não entraram: marca e recomendação."
+    },
+    {
+      "dado": "PAA 'Quanto fica R$ 30.000 financiado em 48 meses?'; outras pesquisas 'simulador'",
+      "efeito": "ToolCallout do comparador de propostas; simulação própria não entrou (depende da taxa de cada proposta)."
+    }
+  ]
+}
