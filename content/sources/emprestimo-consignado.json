@@ -37,6 +37,42 @@
       "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
       "sourceType": "official",
       "accessedAt": "2026-08-05"
+    },
+    {
+      "claimId": "stf-adi-7759",
+      "claimText": "ADI 7759 (sessão virtual encerrada em 28/08/2026; notícia de 01/09/2026): por unanimidade, mantida a competência do INSS, ouvido o CNPS, para fixar o teto de juros do consignado de aposentados, pensionistas e titulares de BPC (art. 6º da Lei 10.820/2003).",
+      "sourceOrganization": "Supremo Tribunal Federal",
+      "sourceTitle": "STF mantém competência do INSS para fixar teto de juros do crédito consignado",
+      "sourceLocation": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-competencia-do-inss-para-fixar-teto-de-juros-do-credito-consignado/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "claimId": "stf-adpf-1005",
+      "claimText": "ADPFs 1005, 1006 e 1097 (23/04/2026): por unanimidade, CMN deve avaliar anualmente os parâmetros do mínimo existencial; por maioria, parcelas do consignado não podem comprometer o mínimo existencial, inconstitucional a exclusão do consignado do cálculo (vencidos Cármen Lúcia, Fux, Dino e Zanin nesse ponto).",
+      "sourceOrganization": "Supremo Tribunal Federal",
+      "sourceTitle": "Governo federal deve revisar anualmente valor do mínimo existencial em negociações de superendividamento",
+      "sourceLocation": "https://noticias.stf.jus.br/postsnoticias/governo-federal-deve-revisar-anualmente-valor-do-minimo-existencial-em-negociacoes-de-superendividamento/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "claimId": "stf-adi-7900",
+      "claimText": "ADI 7900 e ADPF 1306 (sessão virtual encerrada em 28/04/2026; notícia de 05/05/2026): por unanimidade, inconstitucionais as normas de Mato Grosso que suspenderam por 120 dias contratos de consignado de servidores; competência privativa da União sobre contratos de crédito e política de crédito.",
+      "sourceOrganization": "Supremo Tribunal Federal",
+      "sourceTitle": "STF julga inconstitucional suspensão de contratos de crédito consignado de servidores de Mato Grosso",
+      "sourceLocation": "https://noticias.stf.jus.br/postsnoticias/stf-julga-inconstitucional-suspensao-de-contratos-de-credito-consignado-de-servidores-de-mato-grosso/",
+      "sourceType": "official",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "claimId": "stf-adi-7223",
+      "claimText": "ADI 7223 (notícia de 12/09/2023): por unanimidade, improcedente o pedido contra a Lei 14.431/2022, que ampliou a margem consignável e estendeu o consignado a beneficiários do BPC e de programas de transferência de renda.",
+      "sourceOrganization": "Supremo Tribunal Federal",
+      "sourceTitle": "Acesso de beneficiários de programas sociais a empréstimos consignados é constitucional, decide STF",
+      "sourceLocation": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=513913&ori=1",
+      "sourceType": "official",
+      "accessedAt": "2026-12-08"
     }
   ]
 }

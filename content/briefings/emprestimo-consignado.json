@@ -49,5 +49,130 @@
     "Golpes genéricos de empréstimo (ficam no guia de golpes)"
   ],
   "publicationDecision": "create",
-  "notes": "Próxima revisão (SerpApi 16/11/2026, busca \"juros consignado inss\"): PAA \"O que o STF decidiu sobre os consignados?\" — só entra com a decisão localizada no portal do STF."
+  "notes": "Próxima revisão (SerpApi 16/11/2026, busca \"juros consignado inss\"): PAA \"O que o STF decidiu sobre os consignados?\" — só entra com a decisão localizada no portal do STF.",
+  "serpEvidence": [
+    {
+      "busca": "o que o stf decidiu sobre os consignados",
+      "data": "2026-12-08",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [],
+      "pessoasTambemPerguntam": [
+        "O que vai mudar nos consignados?",
+        "Como cancelar o desconto Credcesta?",
+        "Como ficou a decisão do STF sobre o FGTS?",
+        "Como se livrar de empréstimo consignado no cartão de crédito?"
+      ],
+      "outrasPesquisas": [
+        "Lei do superendividamento",
+        "Lei do superendividamento funciona"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "O STF tomou decisões importantes sobre crédito consignado em 2026: incluiu os empréstimos consignados no cálculo do mínimo existencial em casos de superendividamento (abril de 2026), manteve o poder do INSS de fixar teto de juros (agosto de 2026) e proibiu estados de suspenderem contratos por conta própria (maio de 2026).",
+          "Principais decisões do STF em 2026",
+          "Consignado no cálculo do mínimo existencial (ADPFs 1.005, 1.006 e 1.097 — abril de 2026): O plenário considerou inconstitucional excluir o crédito consignado da avaliação de superendividamento. As parcelas descontadas passam a contar na análise do comprometimento da renda e da preservação do mínimo existencial (hoje fixado em R$ 600, com revisão técnica anual pelo Conselho Monetário Nacional). Isso não gera suspensão automática de parcelas, mas ajuda a demonstrar superendividamento em renegociações e ações. ; Teto de juros do INSS (ADI 7.759 — agosto de 2026): Por unanimidade, o STF manteve a validade da regra que permite ao INSS, ouvido o Conselho Nacional de Previdência Social (CNPS), definir o limite de juros do consignado para aposentados, pensionistas e beneficiários do BPC. ; Suspensão estadual de contratos (ADI 7.900 e ADPF 1.306 — maio de 2026): A Corte derrubou lei de Mato Grosso que suspendia por 120 dias contratos de consignado e outras operações de servidores estaduais, por invadir a competência da União sobre política de crédito e contratos.",
+          "Você quer entender melhor como isso afeta renegociação de dívidas e superendividamento, teto de juros do INSS ou contratos de servidores públicos? Se quiser, me diga qual é o seu caso."
+        ],
+        "fontes": [
+          {
+            "fonte": "stf noticias",
+            "link": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-competencia-do-inss-para-fixar-teto-de-juros-do-credito-consignado/"
+          },
+          {
+            "fonte": "Migalhas",
+            "link": "https://www.migalhas.com.br/depeso/461512/o-fim-do-consignado-blindado-o-stf-e-o-endividamento-do-idoso"
+          },
+          {
+            "fonte": "Portal da Indústria",
+            "link": "https://conexaotrabalho.portaldaindustria.com.br/noticias/detalhe/previdencia/ageral/stf-valida-regra-que-permite-ao-inss-fixar-teto-de-juros-para-emprestimo-consignado/"
+          },
+          {
+            "fonte": "stf noticias",
+            "link": "https://noticias.stf.jus.br/postsnoticias/stf-julga-inconstitucional-suspensao-de-contratos-de-credito-consignado-de-servidores-de-mato-grosso/"
+          },
+          {
+            "fonte": "O Veredito",
+            "link": "https://overedito.com.br/justica/superendividamento-emprestimos-consignados-devem-entrar-no-calculo-do-minimo-existencial-decide-stf/"
+          },
+          {
+            "fonte": "Facebook",
+            "link": "https://www.facebook.com/g1/videos/empr%C3%A9stimo-consignado-o-supremo-tribunal-federal-stf-concluiu-nesta-quinta-feira/1657966205408620/"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "🚨 STF DECIDE: EMPRÉSTIMOS CONSIGNADOS DEVEM SER CONSIDERADOS NA LEI ...",
+          "link": "https://www.facebook.com/vstadvogados/videos/stf-decide-empr%C3%A9stimos-consignados-devem-ser-considerados-na-lei-do-superendivid/1478446293616388/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "CRÉDITO SEM RESTRIÇÃO: STF forma maioria para liberar empréstimo consignado a beneficiários de programas sociais",
+          "link": "https://jurinews.com.br/brasil/stf-forma-maioria-para-liberar-consignado-a-beneficiarios-de-programas-sociais"
+        },
+        {
+          "posicao": 3,
+          "titulo": "STF manda revisar anualmente valor mínimo protegido contra dívidas",
+          "link": "https://acritica.net/justica/stf-determina-revisao-anual-do-minimo-existencial-e-inclui-consignado-na-regra/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "AGORA É OFICIAL! STF DECIDE SOBRE SUSPENSÃO DOS CONSIGNADOS POR 120 DIAS",
+          "link": "https://www.youtube.com/watch?v=IISg9G7OZHw"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Consignado: bancos vão ao STF contra a competência do INSS para fixar teto de juros dos empréstimos",
+          "link": "https://www.estadao.com.br/economia/abbc-stf-inss-consignado/?srsltid=AY6E960xclPfkMFa_kjuJKxaaC7yiRl2BMY59q9Ob55M86ja-y6k9SiP"
+        },
+        {
+          "posicao": 6,
+          "titulo": "STF torna válido crédito consignado para beneficiários de programas sociais",
+          "link": "https://www.youtube.com/shorts/bxri2NQJrYc"
+        },
+        {
+          "posicao": 7,
+          "titulo": "STF autoriza, por unanimidade, empréstimo consignado a beneficiários de programas sociais - PontoPoder",
+          "link": "https://diariodonordeste.verdesmares.com.br/pontopoder/stf-autoriza-por-unanimidade-emprestimo-consignado-a-beneficiarios-de-programas-sociais-1.3416363"
+        }
+      ],
+      "mapa": []
+    }
+  ],
+  "serpNotes": {
+    "formato": "08/12/2026, 'o que o stf decidiu sobre os consignados': vídeos (Facebook, YouTube), portais de notícia (Jurinews, A Crítica, Estadão, Diário do Nordeste); sem mapa.",
+    "visaoDeIA": "08/12/2026: lista das decisões de 2026 (mínimo existencial, teto do INSS, Mato Grosso). Cita STF notícias (2x), Migalhas, Portal da Indústria, O Veredito e vídeo do g1.",
+    "concorrentes": "08/12/2026: notícias soltas por decisão; nenhuma página reúne as decisões com o efeito para quem tem consignado."
+  },
+  "serpImpact": [
+    {
+      "dado": "Pauta (PAA de 16/11) e busca de 08/12",
+      "efeito": "Seção 'O que o STF decidiu sobre o consignado' com tabela das quatro decisões (notícias oficiais do STF) e efeitos práticos; FAQ."
+    },
+    {
+      "dado": "Visão de IA com as três decisões de 2026",
+      "efeito": "Mesma resposta direta, com número da ação, data e votação de cada uma, e a ADI 7223 de 2023."
+    },
+    {
+      "dado": "Outras pesquisas 'Lei do superendividamento'",
+      "efeito": "Link para a página da lei no ponto do mínimo existencial."
+    },
+    {
+      "dado": "PAA 'Como se livrar de empréstimo consignado no cartão de crédito?'",
+      "efeito": "Já coberto por rmc-rcc-como-cancelar; sem mudança aqui."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-08",
+      "tipo": "revisão com pesquisa (rotina diária, parte 2 da pauta)",
+      "mudancas": [
+        "Seção 'O que o STF decidiu sobre o consignado' (ADPFs 1005/1006/1097, ADI 7900/ADPF 1306, ADI 7759, ADI 7223)",
+        "FAQ 'O que o STF decidiu sobre os consignados?'"
+      ],
+      "tituloDescricao": "sem mudança"
+    }
+  ]
 }
