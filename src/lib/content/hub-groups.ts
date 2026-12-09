@@ -178,6 +178,7 @@ export const HUB_GROUPS: Record<CategoryId, readonly HubGroup[]> = {
         "como-cancelar-cartao-de-credito",
         "pix-automatico-como-funciona-e-como-cancelar",
         "carne-e-crediario-de-loja",
+        "compre-agora-pague-depois",
         "tarifas-bancarias-gratuitas",
         "como-encerrar-conta-no-banco",
         "portabilidade-de-salario",

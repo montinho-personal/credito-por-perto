@@ -1033,5 +1033,12 @@
       "/emprestimos/emprestimo-com-garantia/",
       "/emprestimos/financiamento-de-veiculo/"
     ]
+  },
+  "compre agora pague depois": {
+    "canonicalOwner": "/organizacao-financeira/compre-agora-pague-depois/",
+    "supportingPages": [
+      "/organizacao-financeira/carne-e-crediario-de-loja/",
+      "/juros-e-cet/parcelado-sem-juros-vale-a-pena/"
+    ]
   }
 }

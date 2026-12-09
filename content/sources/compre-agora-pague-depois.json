@@ -1,0 +1,68 @@
+{
+  "articleSlug": "compre-agora-pague-depois",
+  "claims": [
+    {
+      "claimId": "cdc-52",
+      "claimText": "CDC, art. 52: no fornecimento que envolva outorga de crédito, informar previamente preço em moeda corrente, juros de mora e taxa efetiva anual, acréscimos, número e periodicidade das prestações e soma total com e sem financiamento; § 1º multa de mora até 2% da prestação; § 2º liquidação antecipada com redução proporcional dos juros e acréscimos.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 8.078/1990 (Código de Defesa do Consumidor) — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09"
+    },
+    {
+      "claimId": "cdc-54b",
+      "claimText": "CDC, art. 54-B (Lei 14.181/2021): no fornecimento de crédito e na venda a prazo, fornecedor ou intermediário informa na oferta CET e seus elementos, taxa efetiva mensal, juros de mora e encargos de atraso, montante das prestações e validade mínima de 2 dias, nome e endereço (inclusive eletrônico) do fornecedor, direito à liquidação antecipada não onerosa; § 1º informações clara e resumidamente no contrato, fatura ou instrumento apartado.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 8.078/1990 (Código de Defesa do Consumidor) — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09"
+    },
+    {
+      "claimId": "cdc-54c-54d",
+      "claimText": "CDC, art. 54-C, II: vedado indicar que a operação de crédito poderá ser concluída sem consulta a serviços de proteção ao crédito ou sem avaliação da situação financeira do consumidor; art. 54-D, II: avaliar de forma responsável as condições de crédito; III: informar a identidade do agente financiador e entregar cópia do contrato de crédito.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 8.078/1990 (Código de Defesa do Consumidor) — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09"
+    },
+    {
+      "claimId": "cdc-54f-49",
+      "claimText": "CDC, art. 54-F: são conexos o contrato de fornecimento e o de crédito quando o fornecedor do crédito recorre aos serviços do fornecedor ou oferece o crédito no local da atividade do fornecedor; § 1º arrependimento resolve o contrato conexo; § 2º rescisão contra o fornecedor do crédito em caso de inexecução; § 4º invalidade do principal atinge o crédito. Art. 49: desistência em 7 dias da assinatura ou recebimento quando a contratação ocorre fora do estabelecimento.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 8.078/1990 (Código de Defesa do Consumidor) — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09"
+    },
+    {
+      "claimId": "cdc-43",
+      "claimText": "CDC, art. 43, § 1º: informações negativas não podem ultrapassar cinco anos; § 2º: abertura de cadastro não solicitada deve ser comunicada por escrito ao consumidor.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 8.078/1990 (Código de Defesa do Consumidor) — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09"
+    },
+    {
+      "claimId": "res-4881",
+      "claimText": "Res. CMN 4.881/2020, art. 1º: CET informado por instituições financeiras e arrendadoras na oferta ou contratação de crédito com pessoas naturais; art. 3º: abrange juros, tarifas, tributos, seguros e outras despesas; parágrafo único do art. 4º: expresso em taxa percentual anual.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução CMN nº 4.881, de 23/12/2020",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4881",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09"
+    },
+    {
+      "claimId": "lacuna-bc-bnpl",
+      "claimText": "Lacuna declarada: não foi encontrada norma ou orientação do BC/CMN que trate do 'compre agora, pague depois' pelo nome (pesquisa de 08/12/2026, conferida em 09/12/2026); o mais próximo é o Voto 183/2023–BCB sobre parcelado sem juros em instrumento pós-pago, que não trata de BNPL.",
+      "sourceOrganization": "Banco Central do Brasil",
+      "sourceTitle": "Busca de normativos do Banco Central",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/buscanormas",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09"
+    }
+  ]
+}

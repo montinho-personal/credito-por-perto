@@ -52,5 +52,136 @@
     "Regras do FGTS na compra (link)",
     "Conta da parcela (link ao simulador)"
   ],
-  "publicationDecision": "create"
+  "publicationDecision": "create",
+  "serpEvidence": [
+    {
+      "busca": "minha casa minha vida construção terreno próprio",
+      "data": "2026-12-09",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "minha casa minha vida construção em terreno próprio",
+        "minha casa minha vida construção e terreno",
+        "minha casa minha vida construção simulação",
+        "minha casa minha vida construção rural",
+        "minha casa minha vida construção como funciona",
+        "minha casa minha vida construção caixa",
+        "minha casa minha vida para construção",
+        "minha casa minha vida rio construção summit 2025",
+        "emprestimo minha casa minha vida construção",
+        "minha casa minha vida financia construção",
+        "programa minha casa minha vida construção",
+        "regras minha casa minha vida construção",
+        "projeto minha casa minha vida construção",
+        "faixas minha casa minha vida construção",
+        "minha casa minha vida modalidade construção"
+      ],
+      "autocompletarBusca": "minha casa minha vida construção",
+      "pessoasTambemPerguntam": [
+        "Qual o valor mínimo para a Caixa financiar um terreno?",
+        "Como funciona o projeto Minha Casa Minha Vida 2026?",
+        "Como a Caixa libera o dinheiro para construção?",
+        "Quanto fica R$ 300.000 financiado pela Caixa?"
+      ],
+      "outrasPesquisas": [],
+      "visaoDeIA": {
+        "texto": "Sim, dá para financiar construção em terreno próprio pelo MCMV (Caixa), respeitando o teto da faixa; lista de faixas com tetos de imóvel; exigências do terreno (matrícula, titularidade, infraestrutura) e da obra (projeto aprovado, ART/RRT, cronograma, PCI); liberação por medição de etapas.",
+        "fontes": [
+          "Construtora Projecta",
+          "Direcional Engenharia",
+          "Facebook",
+          "G1",
+          "Gerando Valor Imobiliária",
+          "HM Engenharia",
+          "Instagram",
+          "LARYA",
+          "MRV",
+          "O Antagonista",
+          "Otech Engenharia",
+          "Reddit",
+          "Torresul Imobiliária",
+          "YouTube",
+          "luvaconstroi.com.br",
+          "redeuno.com.br",
+          "www.gov.br"
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "As 3 linhas de crédito mais contratadas na Caixa pra construir patrimônio. Primeira: aquisição de terreno e construção. ",
+          "endereco": "https://www.facebook.com/100064105211984/videos/as-3-linhas-de-cr%C3%A9dito-mais-contratadas-na-caixa-pra-construir-patrim%C3%B4nio-primei/1323854199735634/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Financiamento Habitacional da Caixa Econômica Federal Você pode financiar",
+          "endereco": "https://www.instagram.com/reel/DYFL-i7q8b5/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Entenda como construir no financiamento Minha Casa Minha Vida",
+          "endereco": "https://www.construtoraprojecta.com.br/entenda-como-funciona-construir-atraves-do-programa-minha-casa-minha-vida/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "HOW TO BUILD A HOUSE WITH CAIXA IN 2025? | Step-by-step guide to land and construction financing",
+          "endereco": "https://www.youtube.com/watch?v=D3AGo_4XW_c"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Sim, é possível financiar o terreno e a construção juntos! Esse modelo facilita o início da ...",
+          "endereco": "https://www.instagram.com/p/DSMxJrzAXq3/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Financiamento de Construção via Minha casa Minha vida : r/primeiroimovel",
+          "endereco": "https://www.reddit.com/r/primeiroimovel/comments/1v5089i/financiamento_de_constru%C3%A7%C3%A3o_via_minha_casa_minha/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Se você já tem o terreno, não precisa de dinheiro pra construir. O próprio terreno vira a garantia. Você desenvolve o pr",
+          "endereco": "https://www.facebook.com/100064105211984/videos/se-voc%C3%AA-j%C3%A1-tem-o-terreno-n%C3%A3o-precisa-de-dinheiro-pra-construir-o-pr%C3%B3prio-terreno/1031489122690804/"
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Texto: topo com Facebook, Instagram (2), YouTube, Reddit e uma construtora; sem calculadora e sem mapa. Vídeo no topo: o texto sozinho pode ter dificuldade, mas os resultados são fracos.",
+    "visaoDeIA": "Resposta longa: 'sim' direto, faixas com teto do imóvel, exigências do terreno e da obra em lista, liberação por medição. Cita Larya, Construtora Projecta, Luva, MRV, Direcional, HM Engenharia, imobiliárias, G1, O Antagonista, Facebook, Instagram, YouTube, Reddit e uma página do gov.br (MCMV-FGTS).",
+    "concorrentes": "Fracos: redes sociais (Facebook, Instagram), Reddit, YouTube e blogs de construtora. Busca com prioridade."
+  },
+  "serpImpact": [
+    {
+      "dado": "Pauta (autocompletar de 03/12 'empréstimo do governo para construção') e autocompletar 'construção em terreno próprio', 'construção e terreno', 'para construção', 'financia construção', 'regras', 'como funciona', 'modalidade construção', 'empréstimo minha casa minha vida construção'",
+      "efeito": "Seção 'Construção em terreno próprio pelo programa' (gov.br MCMV-FGTS de 28/10/2026 e Lei 14.620, art. 4º) e duas FAQs."
+    },
+    {
+      "dado": "Visão de IA: tetos do imóvel por faixa",
+      "efeito": "Tabela com os limites da página do Ministério; a lacuna sobre o terreno dentro do teto ficou declarada."
+    },
+    {
+      "dado": "Visão de IA e PAA: documentos do terreno, projeto, PCI, 'Como a Caixa libera o dinheiro para construção?'",
+      "efeito": "Ficaram de fora como regra: sem fonte oficial lida (páginas da Caixa deram 403). O texto diz que são exigências do banco."
+    },
+    {
+      "dado": "PAA: valor mínimo para a Caixa financiar terreno; quanto fica R$ 300 mil financiado",
+      "efeito": "Fora: sem fonte oficial (o primeiro) e conta individual (o segundo, coberto pelo simulador já linkado)."
+    },
+    {
+      "dado": "Autocompletar: rural, simulação, caixa, faixas, rio construção summit",
+      "efeito": "Rural: o texto já manda conferir o limite rural com a fonte; simulação já está no simulador; marca e evento ficaram de fora."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-09",
+      "tipo": "revisão com pesquisa (parte 2 da pauta; revisão perdida recuperada a pedido do Renato)",
+      "mudancas": [
+        "Seção 'Construção em terreno próprio pelo programa' com tabela de regras (gov.br MCMV-FGTS, 28/10/2026) e Lei 14.620, art. 4º, III, V, VI e § 8º",
+        "Lacuna declarada: terreno no teto, documentos e liberação por etapa são do banco",
+        "Duas FAQs: construir em terreno próprio; empréstimo do governo para construir"
+      ],
+      "tituloDescricao": "sem mudança"
+    }
+  ]
 }

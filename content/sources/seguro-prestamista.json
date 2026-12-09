@@ -8,16 +8,16 @@
       "sourceTitle": "Lei nº 8.078/1990 (Código de Defesa do Consumidor), art. 39, I",
       "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
       "sourceType": "official",
-      "accessedAt": "2026-08-24"
+      "accessedAt": "2026-12-09"
     },
     {
       "claimId": "seguro-entra-no-cet",
-      "claimText": "Quando contratado junto com a operação, o seguro compõe o Custo Efetivo Total (CET), que a instituição é obrigada a informar antes da contratação.",
-      "sourceOrganization": "Banco Central do Brasil",
-      "sourceTitle": "Custo Efetivo Total — regulamentação",
-      "sourceLocation": "https://www.bcb.gov.br",
+      "claimText": "Resolução CMN 4.881/2020: o cálculo do CET abrange os seguros vinculados à operação (art. 3º); antes da contratação, a instituição informa o CET e apresenta o demonstrativo de cálculo com o valor em reais de cada componente (art. 7º, § 1º).",
+      "sourceOrganization": "Conselho Monetário Nacional / Banco Central do Brasil",
+      "sourceTitle": "Resolução CMN nº 4.881, de 23 de dezembro de 2020, arts. 3º e 7º",
+      "sourceLocation": "https://www.bcb.gov.br/content/estabilidadefinanceira/especialnor/Resolu%C3%A7%C3%A3o4881.pdf",
       "sourceType": "official",
-      "accessedAt": "2026-08-24"
+      "accessedAt": "2026-12-09"
     },
     {
       "claimId": "susep-regula",
@@ -28,6 +28,26 @@
       "sourceType": "official",
       "accessedAt": "2026-08-24",
       "notes": "O artigo não afirma percentuais de devolução nem prazos de cancelamento — remete à apólice e à Susep."
+    },
+    {
+      "claimId": "susep-prestamista-regras",
+      "claimText": "Susep: o seguro prestamista não é obrigatório; o primeiro beneficiário é sempre o credor, até o limite da dívida, com pagamento direto a ele, e o saldo remanescente vai ao segundo beneficiário indicado ou ao segurado; a apólice ou o certificado individual especifica início e fim de vigência, que não pode superar o prazo da obrigação; na renegociação deve haver endosso; na quitação antecipada, o prêmio pago antecipadamente referente ao período a decorrer deve ser devolvido.",
+      "sourceOrganization": "Superintendência de Seguros Privados (Susep)",
+      "sourceTitle": "Seguro Prestamista — Meu Futuro Seguro (publicado em 14/09/2022, modificado em 19/12/2022)",
+      "sourceLocation": "https://www.gov.br/susep/pt-br/assuntos/meu-futuro-seguro/seguros-previdencia-e-capitalizacao/seguros/seguro-prestamista",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09",
+      "notes": "As páginas lidas da Susep (inclusive a do Sistema de Registro de Operações) não descrevem serviço público de consulta de apólice por CPF; o artigo declara a lacuna."
+    },
+    {
+      "claimId": "in138-seguro-consignado",
+      "claimText": "IN PRES/INSS nº 138/2022 (texto consolidado, alterações até 19/5/2026): é vedada a inclusão do prêmio do seguro prestamista nos descontos do empréstimo pessoal consignado (art. 12, V); no cartão de crédito consignado e no cartão consignado de benefício é obrigatória a oferta de seguro de vida e auxílio-funeral de no mínimo R$ 2.000,00 cada (art. 16, I), como bônus sem custo para o beneficiário (art. 16, § 5º); o seguro contra roubo, perda ou extravio do cartão é opcional, com prêmio anual de até R$ 3,90, sem desconto no benefício (art. 15, § 2º).",
+      "sourceOrganization": "INSS",
+      "sourceTitle": "Instrução Normativa PRES/INSS nº 138/2022 — texto consolidado (alterada em 19/5/2026)",
+      "sourceLocation": "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/instrucao-normativa/2022/in138pres-inss-alterada19-5-2026.pdf",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09",
+      "notes": "Para consignado CLT e de servidor, nenhuma regra específica sobre seguro foi lida; o artigo declara a lacuna e aplica só as regras gerais."
     }
   ]
 }

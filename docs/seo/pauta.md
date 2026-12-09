@@ -13,7 +13,7 @@ Montada em 16/11/2026 a partir de `docs/pauta-seo.md` (ondas 1 a 7, trilha local
 | ~~2~~ | ~~CDC — crédito direto ao consumidor: o que é, como funciona no financiamento e o que conferir~~ — publicado em 17/11/2026: `cdc-credito-direto-ao-consumidor` | "cdc financiamento" 720; "credito direto ao consumidor" 260 | Nenhuma página explica a modalidade; ela aparece em contratos de veículo e de loja | Banco Central (modalidades e estatísticas de crédito), CDC |
 | ~~3~~ | ~~Como cancelar um empréstimo: arrependimento de 7 dias e o consignado não reconhecido~~ — publicado em 20/11/2026: `como-cancelar-emprestimo` | "como cancelar emprestimo" 140; "cancelar emprestimo" 110 | Hoje só há uma FAQ em `emprestimo-na-hora`; o INSS tem serviço próprio de exclusão de consignado | CDC (art. 49), gov.br/INSS ("Solicitar Exclusão de Empréstimo Consignado") |
 | ~~4~~ | ~~Golpe do boleto falso: como conferir antes de pagar e o que fazer depois~~ — publicado em 20/11/2026: `golpe-do-boleto-falso` | "boleto falso" 390; "golpe do boleto" 210 | Cluster de golpes sem página de boleto; só uma menção em `portabilidade-de-credito` | Banco Central, Procon, gov.br (conferir na pesquisa) |
-| 5 | Compre agora, pague depois (BNPL): é crédito? (08/12/2026: sem regra ou orientação específica do BC; o mais próximo é o Voto 183/2023–BCB sobre parcelado sem juros em instrumento pós-pago) | "compre agora pague depois" 480 | Modalidade sem página; risco de canibalizar `parcelado-sem-juros-vale-a-pena` e `carne-e-crediario-de-loja` (definir a fronteira antes) | Só se houver regra ou orientação oficial do BC; sem fonte, não entra |
+| ~~5~~ | ~~Compre agora, pague depois (BNPL): é crédito?~~ — publicado em 09/12/2026: `compre-agora-pague-depois`, pelas regras gerais do CDC e da Lei 14.181 (pedido do Renato em 09/12/2026), com a lacuna de norma específica do BC declarada | "compre agora pague depois" 480 | Fronteira com crediário, parcelado no cartão, CDC e Pix parcelado em tabela na própria página | CDC (arts. 43, 49, 52, 54-B a 54-F), Res. CMN 4.881/2020 |
 | ~~6~~ | ~~Cartão de crédito com limite garantido: como funciona o cartão com investimento como garantia~~ — publicado em 06/12/2026: `cartao-de-credito-com-limite-garantido` | "cartao com limite garantido" 390; "cartao de credito com limite garantido" 70 | Sem página; conversa com `cartao-de-credito-para-negativado` (fronteira a definir) | Banco Central (Res. BCB 96), contrato da emissora |
 | 7 | Como declarar empréstimo e financiamento no imposto de renda (Trends de 08/12/2026: picos em meados de março, na abertura da declaração, e no fim de maio, perto do prazo; escrever em fevereiro de 2027, com o Perguntas e Respostas do IRPF 2027 da Receita) | Autocompletar de 17/11/2026: "credito direto ao consumidor como declarar", "credito direto ao consumidor imposto de renda" (volume a medir no Planejador) | O site não cobre a declaração de dívidas no IR; tema sazonal (consultar o Google Trends antes, pela regra do CLAUDE.md) | Receita Federal (perguntas e respostas do IRPF) |
 
@@ -41,15 +41,19 @@ Sem outros temas novos: os itens abertos das ondas 1 a 7 e da trilha local já v
 | ~~"CDC com interveniência" e amortização no CDC (autocompletar)~~ Feito em 09/12/2026 (SCR do BC e Res. CMN 3.516) | `cdc-credito-direto-ao-consumidor` (só com fonte oficial) | Criação do artigo, 17/11/2026 |
 | ~~Cartão de benefício do servidor estadual (Decreto 66.622/2022, alterado pelo 69.418/2025): limite de uso~~ | ~~`consignado-servidor-estadual-sp`~~ — feito em 18/11/2026 | Criação do artigo, 17/11/2026 |
 | Taxas médias do mês (antiga "página viva", item 20 da pauta de agosto; "taxa media de juros emprestimo" 10/mês). Só com rotina mensal de atualização | `como-consultar-taxa-media-do-bc` | `docs/pauta-seo.md`, onda 3 |
-| "Empréstimo do governo para construção" (autocompletar de 03/12/2026). Só com a regra oficial do Minha Casa, Minha Vida para construção em terreno próprio lida | `minha-casa-minha-vida` | Revisão de `emprestimo-do-governo`, 03/12/2026 |
-| "Todo empréstimo consignado tem seguro prestamista?" e "Como saber se o consignado tem seguro prestamista" (outras pesquisas de 06/12/2026). Só com regra oficial lida (CMN/BC sobre venda casada de seguro, INSS) | `seguro-prestamista` | Revisão de `divida-de-pessoa-falecida`, 06/12/2026 |
-| Refinanciamento do consignado no BPC ("refinanciamento de empréstimo consignado bpc loas", autocompletar). Só com regra do INSS lida sobre refinanciamento e os dois momentos da Lei 10.820, art. 6º, § 9º | `consignado-para-quem-recebe-bpc` | Revisão do BPC, 03/12/2026 |
+| ~~"Empréstimo do governo para construção"~~ — feito em 09/12/2026 (página MCMV-FGTS do Ministério das Cidades e Lei 14.620, art. 4º) | `minha-casa-minha-vida` | Revisão de `emprestimo-do-governo`, 03/12/2026 |
+| ~~"Todo empréstimo consignado tem seguro prestamista?" e "Como saber se o consignado tem seguro prestamista"~~ — feito em 09/12/2026 (IN 138, Susep, Res. CMN 4.881) | `seguro-prestamista` | Revisão de `divida-de-pessoa-falecida`, 06/12/2026 |
+| ~~Refinanciamento do consignado no BPC~~ — feito em 09/12/2026 (IN 138 consolidada com a IN 213/2026; lacunas declaradas: mínimo de parcelas e os 5 dias úteis da Lei 10.820, art. 6º, § 9º) | `consignado-para-quem-recebe-bpc` | Revisão do BPC, 03/12/2026 |
+| Seguro no consignado CLT e no de servidor ("consignado clt tem seguro prestamista", autocompletar de 09/12/2026). Só com regra oficial lida (Lei 14.431/2022, normas do Crédito do Trabalhador) | `emprestimo-consignado` | Revisão de `seguro-prestamista`, 09/12/2026 |
+| "Refinanciamento com troco" e "simulação" (outras pesquisas de 09/12/2026) | `refinanciamento-de-consignado` | Revisão do BPC, 09/12/2026 |
+| Liberação do dinheiro por etapa e documentos da obra na construção pelo MCMV. Só com normativo oficial acessível (FGTS ou Caixa como operador) | `minha-casa-minha-vida` | Revisão de 09/12/2026 |
 
 ### Atualizações com data marcada
 
 - ~~**A partir de 24/11/2026:** conferir se a MP nº 1.393/2026 (Desenrola 3.0) foi votada até 23/11 e atualizar `feirao-limpa-nome` e `como-negociar-dividas`.~~ Feito em 24/11/2026: MP prorrogada até 4/3/2027.
 - **A partir de 05/03/2027:** conferir se a MP nº 1.393/2026 virou lei ou perdeu a eficácia (prazo final 4/3/2027) e atualizar `feirao-limpa-nome` e `como-negociar-dividas`. Antes disso, se a Agência Senado noticiar votação na comissão mista (relatório previsto para o início de dezembro de 2026), conferir o texto aprovado.
 - ~~**A partir de 28/11/2026:** atualizar `sp-tiete` (título e abertura) depois do recesso do Procon de 9 a 27/11.~~ Feito em 28/11/2026 (corpo e abertura; título e descrição foram como proposta).
+- **Rotina mensal de alerta (dezembro/2026):** a página do INSS sobre consignação (atualizada em 28/10/2026) fala em redução dos limites da margem a partir de 2027, que não aparece no texto da Lei 10.820 na Câmara. Conferir a fonte normativa antes de mexer em `consignado-para-quem-recebe-bpc`, `margem-consignavel` e `emprestimo-consignado`.
 
 ## 3. Materiais para baixar (PDF, imagem)
 
@@ -110,7 +114,7 @@ Já revisadas com SerpApi (fora da contagem):
 | 42 | 19/08/2026 | Empréstimo em Vinhedo (SP): agendamento no Procon e golpes de alta renda — `sp-vinhedo` | guia de cidade | Vinhedo (cidade da página) |
 | 43 | 24/08/2026 | Empréstimo em Campinas (SP): o 151 do Procon, os 5 postos e o Banco do Povo — `sp-campinas` | guia de cidade | Campinas (cidade da página) |
 | 44 | 24/08/2026 | Consórcio ou empréstimo: a diferença que o vendedor não explica — `consorcio-ou-emprestimo` | artigo | São Paulo |
-| 45 | 24/08/2026 | Seguro prestamista: o que é, quando ajuda e quando é venda casada — `seguro-prestamista` | artigo | São Paulo |
+| ~~45~~ | ~~24/08/2026~~ | ~~Seguro prestamista: o que é, quando ajuda e quando é venda casada — `seguro-prestamista`~~ — revisado com pesquisa em 09/12/2026 | artigo | São Paulo |
 | 46 | 25/08/2026 | Quitação antecipada: o desconto que é seu por direito (e como pedir) — `quitacao-antecipada-de-emprestimo` | artigo | São Paulo |
 | 47 | 25/08/2026 | Empréstimo em Paulínia (SP): salário de polo industrial pede filtro maior — `sp-paulinia` | guia de cidade | Paulínia (cidade da página) |
 | 48 | 25/08/2026 | Empréstimo em Valinhos (SP): o Procon do Largo e a casa que junta três portas — `sp-valinhos` | guia de cidade | Valinhos (cidade da página) |
@@ -222,3 +226,4 @@ Padrão do site: capa própria gerada por IA na identidade do portal, `public/im
 - `golpe-do-boleto-falso` (publicado em 20/11/2026 sem capa)
 - `cartao-de-credito-com-limite-garantido` (publicado em 06/12/2026 sem capa)
 - `emprestimo-com-garantia-de-veiculo` (publicado em 08/12/2026 sem capa)
+- `compre-agora-pague-depois` (publicado em 09/12/2026 sem capa)

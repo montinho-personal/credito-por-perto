@@ -101,6 +101,25 @@
       "sourceType": "official",
       "accessedAt": "2026-10-16",
       "notes": "Teto de valor do imóvel por faixa e taxa da Faixa 4 não publicados: só encontrados em notícias da Secom que exigem login em 16/10/2026."
+    },
+    {
+      "claimId": "construcao-terreno-proprio",
+      "claimText": "Na linha financiada do MCMV, o FGTS financia a construção de moradias novas em terreno próprio ou em conjunto com a aquisição do terreno, e a produção de lotes urbanizados. Não há inscrição nem processo seletivo; podem pleitear todas as pessoas nos limites de renda sem outro imóvel ou financiamento habitacional ativo, com análise de crédito aprovada por instituição habilitada. Valor máximo dos imóveis: R$ 210 mil a R$ 275 mil (renda até R$ 5.000, conforme a localização), R$ 400 mil (Faixa 3), R$ 600 mil (renda até R$ 13.000, Classe Média). Subsídio de até R$ 65 mil na Região Norte e até R$ 55 mil nas demais para renda até R$ 5.000. Prazo máximo de 35 anos. Não é necessário saldo de FGTS; quem tem pode reduzir a entrada.",
+      "sourceOrganization": "Ministério das Cidades",
+      "sourceTitle": "MCMV-FGTS (linha financiada) — página atualizada em 28/10/2026",
+      "sourceLocation": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/mcmv-fgts",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09",
+      "notes": "A página não detalha se o valor do terreno entra no limite do imóvel na construção, nem documentos do lote/obra ou liberação por etapa: lacuna declarada no texto. Páginas da Caixa (habitação/construção e MCMV urbana) retornaram 403 em 09/12/2026."
+    },
+    {
+      "claimId": "lei-linhas-construcao",
+      "claimText": "Lei nº 14.620/2023, art. 4º: linhas de atendimento incluem provisão financiada de unidades habitacionais (III), provisão de lotes urbanizados (V) e melhoria habitacional (VI); § 8º: o Programa poderá oferecer ao beneficiário a provisão de lote urbanizado e a construção da unidade imobiliária, compreendendo a aquisição financiada ou subsidiada de material de construção.",
+      "sourceOrganization": "Presidência da República",
+      "sourceTitle": "Lei nº 14.620/2023 (texto compilado)",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14620.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09"
     }
   ]
 }

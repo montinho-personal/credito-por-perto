@@ -1,0 +1,297 @@
+{
+  "proposedTitle": "Compre agora, pague depois (BNPL): é crédito? O que a lei diz e o que conferir",
+  "primaryIntent": "compre agora pague depois",
+  "secondaryIntents": [
+    "compre agora pague depois é confiável",
+    "bnpl o que é",
+    "como funciona o compre agora e pague depois",
+    "compre agora pague depois é empréstimo"
+  ],
+  "targetReader": "Quem viu a opção de parcelar sem cartão no checkout e quer saber se é crédito e o que conferir",
+  "readerSituation": "Pesquisa SerpApi de 09/12/2026 (celular, São Paulo); pedido do Renato em 09/12/2026 ('Pode fazer tudo', escrever o BNPL pelas regras gerais do CDC).",
+  "centralQuestion": "O compre agora, pague depois é crédito, e que regras valem para ele?",
+  "uniqueAngle": "Sem marcas e sem regra específica do BC (lacuna declarada): o que o CDC com a Lei 14.181 exige de quem oferece crédito no checkout, os contratos conexos (art. 54-F) e a proibição do 'sem consulta' (art. 54-C)",
+  "originalContribution": [
+    "Tabela de fronteira: crédito de terceiro x crediário x parcelado no cartão x CDC",
+    "Contratos conexos: o que acontece com as parcelas se a compra der errado"
+  ],
+  "primarySources": [
+    "CDC arts. 43, 49, 52, 54-B, 54-C, 54-D, 54-F",
+    "Res. CMN 4.881/2020"
+  ],
+  "supportingSources": [],
+  "contentArchetype": "guide",
+  "proposedStructure": [],
+  "uniqueExamples": [],
+  "proposedVisuals": [
+    "QuickSummary",
+    "WarningBox",
+    "ChecklistBox",
+    "SafetyAlert",
+    "WhatCanChange"
+  ],
+  "publicationDecision": "create",
+  "pagesThatMayCompete": [
+    "/organizacao-financeira/carne-e-crediario-de-loja/",
+    "/juros-e-cet/parcelado-sem-juros-vale-a-pena/",
+    "/emprestimos/cdc-credito-direto-ao-consumidor/"
+  ],
+  "informationThatMustNotBeRepeated": [
+    "Conta do crediário e do art. 52 em detalhe (link para carnê)",
+    "Comparação à vista x parcelado no cartão (link)",
+    "Passo a passo do arrependimento (link para como cancelar empréstimo)"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "compre agora pague depois",
+      "data": "2026-12-09",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "compre agora pague depois ifood",
+        "compre agora pague depois brasil",
+        "compre agora pague depois 99",
+        "compre agora pague depois celular",
+        "compre agora pague depois mercado livre",
+        "compre agora pague depois lojas",
+        "compre agora pague depois xbox",
+        "compre agora pague depois shopee",
+        "compre agora pague depois bnpl",
+        "compre agora pague depois rayban",
+        "compre agora pague depois amazon",
+        "compre agora e pague depois iphone",
+        "app compre agora pague depois",
+        "compre agora e pague depois é confiável",
+        "compre agora e pague depois mercado pago"
+      ],
+      "pessoasTambemPerguntam": [],
+      "outrasPesquisas": [],
+      "visaoDeIA": {
+        "texto": "Compre agora, pague depois (conhecido pela sigla em inglês BNPL, Buy Now, Pay Later) [Início do texto destacado] é um modelo de pagamento parcelado de curto prazo que permite levar ou receber o produto na hora e pagar em parcelas [Fim do texto destacado] — geralmente sem precisar de cartão de crédito. Como funciona na prática Aprovação rápida no checkout: Você escolhe a opção na loja, passa por uma análise rápida e paga uma entrada ou já divide o valor em parcelas semanais ou mensais (muitas vezes via Pix ou boleto). Intermediação da fintech: Uma empresa parceira paga o lojista à vista e assume o parcelamento com você. Juros e regras: Vários planos não têm juros quando pagos em dia, mas prazos mais longos ou atrasos podem gerar taxas, multas ou restringir novas compras. Para quem costuma fazer sentido Se você quer comprar: É útil para parcelar sem usar o limite do cartão de crédito, desde que as parcelas caibam no seu orçamento e você não acumule vários parcelamentos ao mesmo tempo. Veja mais detalhes no guia do Mercado Pago sobre compre agora, pague depois. Se você quer vender: Ajuda a reduzir desistências no carrinho, aumentar o ticket médio e alcançar clientes sem cartão de crédito. Você pode conferir como funciona para lojistas no guia de BNPL da Stripe. Você quer usar essa opção para fazer uma compra ou para oferecer na sua loja? Se quiser fazer uma compra, me diga o valor aproximado, o tipo de produto e se você prefere parcelar sem cartão de crédito.",
+        "fontes": [
+          {
+            "fonte": "Mercado Pago",
+            "link": "https://www.mercadopago.com.br/blog/compre-agora-pague-depois"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=53&v=Ng2H0RDnsrI"
+          },
+          {
+            "fonte": "Stripe",
+            "link": "https://stripe.com/br/guides/buy-now-pay-later"
+          },
+          {
+            "fonte": "BS2 Payments",
+            "link": "https://www.bs2pay.com.br/blog/bnpl-como-o-modelo-compre-agora-pague-depois-vem-ganhando-forca-no-varejo/"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=2&v=CGzh6HFC1fI"
+          },
+          {
+            "fonte": "Wikipedia",
+            "link": "https://pt.wikipedia.org/wiki/Compre_agora,_pague_depois!"
+          },
+          {
+            "fonte": "Ebury Bank",
+            "link": "https://br.ebury.com/blog/buy-now-pay-later-solucao-para-comprar-online-parcelado"
+          },
+          {
+            "fonte": "Pagaleve",
+            "link": "https://www.pagaleve.com.br/"
+          },
+          {
+            "fonte": "Shopify",
+            "link": "https://www.shopify.com/br/blog/empresas-compre-agora-pague-depois"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Buy now, pay later: entenda a nova forma de comprar",
+          "link": "https://www.wayupbrasil.com/blog/buy-now-pay-later-entenda-nova-forma-de-comprar/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "\"Compra agora, paga depois\": o que é e quais são as suas vantagens",
+          "link": "https://paynopain.com/pt-pt/blog/compra-agora-paga-depois-o-que-e-e-quais-sao-as-suas-vantagens/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Quer comprar agora e pagar depois? Na Big Lojas, você tem essa liberdade com o nosso Big cred! Sem burocracia, é só trazer um documento com foto, passar pela análise e pronto",
+          "link": "https://www.instagram.com/reel/DICFXwFA8i0/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "4 Benefícios do Buy Now, Pay Later B2B - CashU",
+          "link": "https://cashu.com.br/blog-4-beneficios-do-buy-now-pay-later-b2b/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Como e por que o Buy Now, Pay Later pode ajudar a vender mais na Black Friday? - Zoop",
+          "link": "https://www.zoop.com.br/blog/pagamento/buy-now-pay-later"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Compre agora, pague depois: como funciona e quais os riscos - oFinancista",
+          "link": "https://ofinancista.com.br/compre-agora-pague-depois"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Compre agora e pague depois: Já ouviu falar de BNPL?",
+          "link": "https://pt.linkedin.com/pulse/compre-agora-e-pague-depois-j%C3%A1-ouviu-falar-de-bnpl-dinie"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Buy now pay later: Conheça a nova tendência financeira",
+          "link": "https://blog.accesstage.com.br/buy-now-pay-later"
+        },
+        {
+          "posicao": 9,
+          "titulo": "\"Compre agora, pague depois\", em ritmo de América Latina - The Shift",
+          "link": "https://theshift.info/hot/compre-agora-pague-depois-em-ritmo-de-america-latina/"
+        }
+      ],
+      "mapa": []
+    },
+    {
+      "busca": "compre agora e pague depois é confiável",
+      "data": "2026-12-09",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "bnpl o que é",
+        "bnpl brasil",
+        "bnpl (buy now pay later)",
+        "bnpl mercado pago",
+        "bnpl 2611",
+        "bnplanner",
+        "bnpl repayments parramatta",
+        "bnpl full form",
+        "bnpl hyderabad",
+        "bnpl ahmedabad",
+        "bnpl sp hub kolkata",
+        "bnpl ampc",
+        "bnpl account",
+        "bnpl adalah",
+        "bnpl counter nagpur"
+      ],
+      "pessoasTambemPerguntam": [
+        "Como funciona o compre agora e pague depois?",
+        "A PAGUEJA é confiável?",
+        "Qual aplicativo posso usar para comprar e pagar depois?",
+        "Qual é o site de compras mais confiável?"
+      ],
+      "outrasPesquisas": [
+        "Compre agora pague depois celular",
+        "Compre agora, pague depois Brasil",
+        "Compre agora e pague depois ifood",
+        "Compre agora e pague depois iphone",
+        "Compre agora e pague depois Shopee",
+        "Pague depois que receber",
+        "Compre agora Venda Assistida",
+        "Revender produtos para pagar depois",
+        "Pague Depois 99",
+        "Como funciona o Keeta pague depois",
+        "BNPL Mercado Pago",
+        "Empresa de pay after"
+      ],
+      "visaoDeIA": {
+        "texto": "Veio só com page_token; segunda etapa não buscada.",
+        "fontes": []
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "A Armadilha do \"Compre Agora, Pague Depois\"",
+          "link": "https://forbes.com.br/forbes-saude/2025/05/a-armadilha-do-compre-agora-pague-depois/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Compre agora, pague depois. Qual a sacada?",
+          "link": "https://pipeline.capital/compre-agora-pague-depois-qual-a-sacada/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "O que é o \"compre agora e pague depois\"? Plataformas de BNPL para empresas",
+          "link": "https://stripe.com/br/guides/buy-now-pay-later"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Como atrair clientes com soluções compre agora, pague depois",
+          "link": "https://www.mercadopago.com.br/blog/compre-agora-pague-depois"
+        },
+        {
+          "posicao": 5,
+          "titulo": "BNPL: Como o modelo “Compre agora, pague depois” vem ganhando força no varejo",
+          "link": "https://www.bs2pay.com.br/blog/bnpl-como-o-modelo-compre-agora-pague-depois-vem-ganhando-forca-no-varejo/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Compre agora e pague depois",
+          "link": "https://ingenico.com/br-pt/produtos-servicos/melhorar-o-comercio/compre-agora-e-pague-depois"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Pagdepois",
+          "link": "https://www.reclameaqui.com.br/empresa/pagdepois/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "\"O serviço \"Compre Agora, Pague Depois\" do Vanto oferece flexibilidade nas ...",
+          "link": "https://www.instagram.com/p/DDpzxQSitQ-/"
+        }
+      ],
+      "mapa": []
+    }
+  ],
+  "serpNotes": {
+    "formato": "Texto (blogs de empresas de pagamento, fintechs, Instagram, LinkedIn); vídeos na secundária; sem mapa. Nenhum órgão oficial.",
+    "visaoDeIA": "Principal: definição (modelo de parcelamento de curto prazo, sem cartão, Pix ou boleto), funcionamento em lista (aprovação no checkout, intermediação da fintech), para quem faz sentido. Cita Mercado Pago, YouTube (2), Stripe, BS2, Wikipedia, Ebury, Pagaleve, Shopify. Secundária: só page_token, não buscada.",
+    "concorrentes": "Fracos: blogs de empresas falando do próprio produto, Instagram, LinkedIn, Reclame Aqui; nenhum explica o CDC/Lei 14.181."
+  },
+  "serpImpact": [
+    {
+      "dado": "Visão de IA (definição, Pix/boleto, sem cartão)",
+      "efeito": "Lead com a definição direta e a lacuna do BC; tabela de fronteira."
+    },
+    {
+      "dado": "PAA 'Como funciona o compre agora e pague depois?'",
+      "efeito": "Seção 'Como funciona e quando é crédito' e FAQ."
+    },
+    {
+      "dado": "Autocompletar 'é confiável'; PAA 'A PAGUEJA é confiável?'",
+      "efeito": "FAQ 'é confiável?' sem marca: identidade do financiador (54-D III) e consulta ao BC."
+    },
+    {
+      "dado": "Autocompletar 'bnpl o que é', 'bnpl (buy now pay later)'",
+      "efeito": "Sigla e nome em inglês no lead."
+    },
+    {
+      "dado": "Autocompletar e outras pesquisas com marcas (iFood, 99, Mercado Livre, Shopee, Amazon, Mercado Pago, Keeta, Xbox, Ray-Ban); PAA 'Qual aplicativo posso usar...'",
+      "efeito": "Não entraram: marca e recomendação."
+    },
+    {
+      "dado": "Autocompletar 'celular', 'iphone'",
+      "efeito": "Não entraram: produto, sem regra própria."
+    },
+    {
+      "dado": "PAA 'Qual é o site de compras mais confiável?'; outras pesquisas 'Revender produtos para pagar depois', 'Venda Assistida', 'Pague depois que receber', 'Empresa de pay after'",
+      "efeito": "Não entraram: fora do tema (recomendação de loja, revenda, lado do lojista)."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-09",
+      "tipo": "criação com pesquisa (pedido do Renato: 'Pode fazer tudo')",
+      "mudancas": [
+        "Artigo novo pelas regras gerais do CDC e da Lei 14.181/2021",
+        "Lacuna declarada: sem norma específica do BC/CMN para BNPL",
+        "Tabela de fronteira com crediário, parcelado no cartão e CDC"
+      ],
+      "tituloDescricao": "novo"
+    }
+  ]
+}

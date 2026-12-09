@@ -34,7 +34,10 @@
   "uniqueExamples": [
     "Simulação dupla hipotética: mesmo empréstimo com e sem prestamista, diferença de CET sinalizada como exemplo ilustrativo"
   ],
-  "proposedVisuals": ["WarningBox (venda casada)", "ExampleBox (simulação dupla)"],
+  "proposedVisuals": [
+    "WarningBox (venda casada)",
+    "ExampleBox (simulação dupla)"
+  ],
   "pagesThatMayCompete": [
     "/juros-e-cet/o-que-e-cet/",
     "/emprestimos/emprestimo-pessoal/"
@@ -43,5 +46,166 @@
     "Componentes completos do CET (link para o guia)",
     "Roteiro geral de contratação do empréstimo pessoal (link)"
   ],
-  "publicationDecision": "create"
+  "publicationDecision": "create",
+  "serpEvidence": [
+    {
+      "busca": "consignado tem seguro prestamista",
+      "data": "2026-12-09",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "consignado inss tem seguro prestamista",
+        "todo consignado tem seguro prestamista",
+        "consignado itau tem seguro prestamista",
+        "consignado bradesco tem seguro prestamista",
+        "consignado bb tem seguro prestamista",
+        "consignado clt tem seguro prestamista",
+        "consignado nubank tem seguro prestamista",
+        "consignado santander tem seguro prestamista",
+        "cartao consignado tem seguro prestamista",
+        "c6 consignado tem seguro prestamista",
+        "consignado caixa tem seguro prestamista",
+        "todo empréstimo consignado tem seguro prestamista bradesco"
+      ],
+      "pessoasTambemPerguntam": [
+        "Como funciona o seguro prestamista no consignado?",
+        "Como saber se o consignado tem seguro prestamista?",
+        "Como receber o seguro prestamista do consignado?",
+        "O banco é obrigado a devolver o seguro prestamista?"
+      ],
+      "outrasPesquisas": [
+        "Todo empréstimo consignado tem seguro prestamista Bradesco",
+        "Seguro prestamista como resgatar",
+        "Como saber se o empréstimo consignado tem seguro prestamista",
+        "Seguro prestamista consignado",
+        "Seguro prestamista consignado INSS",
+        "Tem que pagar seguro prestamista para liberar empréstimo",
+        "Consultar seguro prestamista pelo CPF",
+        "Como receber o seguro do empréstimo consignado",
+        "Seguro prestamista consignado é obrigatório",
+        "Seguro prestamista consignado CLT",
+        "Qual o valor do seguro prestamista",
+        "Consultar seguro prestamista Banco Central"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "Nem todo empréstimo consignado tem seguro prestamista, e a contratação dele não é obrigatória. Quando existe, serve para quitar ou amortizar a dívida em casos como morte, invalidez permanente ou perda involuntária de emprego (conforme as regras do contrato).",
+          "Pontos principais que você deve saber",
+          "Não pode ser imposto: Exigir a contratação do seguro como condição para liberar o empréstimo caracteriza venda casada, o que é proibido pelo Código de Defesa do Consumidor.",
+          "Pode vir embutido ou separado: Alguns bancos oferecem o seguro opcionalmente na hora de fechar o crédito, somando o valor às parcelas ou cobrando à vista. Em outros casos, há reclamações de inclusão sem que o cliente perceba.",
+          "Atenção ao INSS: Há normas e entendimentos que vedam ou restringem a inclusão automática de seguro prestamista em consignados de aposentados e pensionistas do INSS, protegendo contra cobranças indesejadas.",
+          "Como conferir se o seu empréstimo tem o seguro",
+          "Leia o contrato e o CET: Procure por termos como seguro prestamista, proteção financeira ou seguro de crédito no contrato e no Custo Efetivo Total (CET).",
+          "Peça o detalhamento ao banco: Solicite o contrato completo, a simulação detalhada ou o demonstrativo de evolução da dívida para ver se há cobrança extra.",
+          "Consulte na SUSEP: Você pode verificar apólices vinculadas ao seu CPF nos sistemas oficiais da SUSEP.",
+          "Se você identificar um seguro que não quis contratar ou que foi imposto, pode pedir o cancelamento ao banco e, se houver cobrança indevida, exigir a devolução do valor pago. Para entender melhor como o seguro funciona em contratos, confira o guia da Serasa ou os detalhes da Icatu Seguros.",
+          "Você já contratou o empréstimo e quer saber como checar ou cancelar uma cobrança, ou está avaliando contratar um agora? Se quiser, me diga também se é consignado INSS, servidor público ou CLT."
+        ],
+        "fontes": [
+          "Itau — Seguro Prestamista Consignado | Itaú Seguros — https://www.itau.com.br/seguros/prestamista/consignado",
+          "Blog Icatu — Todo empréstimo consignado tem seguro prestamista? - Blog Icatu — https://blog.icatuseguros.com.br/minha-vida/seguro-de-vida/todo-emprestimo-consignado-tem-seguro-prestamista/",
+          "MAG Seguros — Todo empréstimo consignado tem seguro prestamista? Entenda! — https://blog.mag.com.br/todo-emprestimo-consignado-tem-seguro-prestamista/",
+          "Jusbrasil — INSS veda inclusão de seguro prestamista em empréstimo — https://www.jusbrasil.com.br/artigos/inss-veda-inclusao-de-seguro-prestamista-em-emprestimo/4692420121",
+          "Instagram — 🚨 SEU CONSIGNADO PODE TER UM SEGURO QUE VOCÊ NEM SABE ... — https://www.instagram.com/reel/Df7WGiVxLTm/",
+          "TikTok — Empréstimo Consignado: Como Saber se Tem Seguro Prestamista? — https://www.tiktok.com/@larissabrandao.adv/video/7660313390836911381",
+          "www.gov.br — Seguro Prestamista - GOV.BR — https://www.gov.br/susep/pt-br/assuntos/meu-futuro-seguro/seguros-previdencia-e-capitalizacao/seguros/seguro-prestamista",
+          "Serasa — Empréstimo com seguro prestamista: o que é e como funciona - Serasa — https://www.serasa.com.br/credito/blog/emprestimo-com-seguro-prestamista/",
+          "Instagram — Você contratou um empréstimo e percebeu que veio agregado um ... — https://www.instagram.com/reel/DPWWsLKDiGS/",
+          "Instagram — ⚠️ VOCÊ SABIA QUE MUITOS BANCOS ESTÃO EMBUTINDO UM ... — https://www.instagram.com/reel/DVjHldwDo2W/",
+          "Instagram — Antes de assinar qualquer empréstimo, confira se existe um ... — https://www.instagram.com/reel/DY4mzddRECK/"
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Todo empréstimo consignado tem seguro prestamista?",
+          "endereco": "https://blog.icatuseguros.com.br/minha-vida/seguro-de-vida/todo-emprestimo-consignado-tem-seguro-prestamista/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Seguro Prestamista Consignado",
+          "endereco": "https://www.itau.com.br/seguros/prestamista/consignado"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Seguro Prestamista Consignado",
+          "endereco": "https://www.banpara.b.br/produtos/seguros/seguro-prestamista-consignado/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Seguro Prestamista - Portal Gov.br",
+          "endereco": "https://www.gov.br/susep/pt-br/assuntos/meu-futuro-seguro/seguros-previdencia-e-capitalizacao/seguros/seguro-prestamista"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Seguro Prestamista Bradesco",
+          "endereco": "https://www.bradescoseguros.com.br/clientes/produtos/seguro-de-vida/seguro-prestamista"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Seguro Prestamista Mercantil: Proteja o Futuro da sua Família",
+          "endereco": "https://bancomercantil.com.br/seguros/seguro-prestamista"
+        },
+        {
+          "posicao": 7,
+          "titulo": "INSS veda inclusão de seguro prestamista em empréstimo",
+          "endereco": "https://www.jusbrasil.com.br/artigos/inss-veda-inclusao-de-seguro-prestamista-em-emprestimo/4692420121"
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Texto: blogs de seguradora, páginas de produto de bancos, Susep (4º) e Jusbrasil; sem calculadora, vídeo no topo ou mapa.",
+    "visaoDeIA": "Parágrafo curto (nem todo consignado tem; não é obrigatório) seguido de duas listas: pontos principais (venda casada, embutido ou separado, INSS restringe) e como conferir (contrato e CET, detalhamento, 'consulte na SUSEP'). Cita Itaú, Icatu, MAG, Jusbrasil, Susep, Serasa e 5 vídeos de Instagram/TikTok. Não cita a IN 138 pelo número.",
+    "concorrentes": "Blogs de seguradoras (Icatu), páginas de produto (Itaú, Banpará, Bradesco, Mercantil), Susep e Jusbrasil (artigo de opinião). Só a Susep é fonte oficial; nenhum resultado traz o artigo da IN 138. Busca com prioridade.",
+    "secundaria": "Não feita: a principal veio completa (autocompletar, 4 perguntas, 12 outras pesquisas, visão de IA com fontes)."
+  },
+  "serpImpact": [
+    {
+      "dado": "Pauta e autocompletar 'todo consignado tem seguro prestamista', 'consignado inss tem seguro prestamista'; visão de IA 'Atenção ao INSS'",
+      "efeito": "Seção 'Todo consignado tem seguro prestamista?' com tabela da IN 138 (art. 12, V; art. 16, I e § 5º; art. 15, § 2º) e FAQ."
+    },
+    {
+      "dado": "PAA 'Como saber se o consignado tem seguro prestamista?' e outras pesquisas 'consultar seguro prestamista pelo CPF', 'consultar seguro prestamista Banco Central'",
+      "efeito": "Seção 'Como saber' com o demonstrativo do CET (Res. CMN 4.881, arts. 3º e 7º) e a apólice ou certificado (Susep). A consulta pelo CPF ficou de fora como fato: nenhuma página oficial lida descreve o serviço; a lacuna está declarada."
+    },
+    {
+      "dado": "PAA 'Como receber o seguro prestamista do consignado?' e outras pesquisas 'como receber o seguro do empréstimo consignado', 'seguro prestamista como resgatar'",
+      "efeito": "Parágrafo sobre o credor como primeiro beneficiário e FAQ, pela página da Susep."
+    },
+    {
+      "dado": "PAA 'O banco é obrigado a devolver o seguro prestamista?'",
+      "efeito": "FAQ sobre quitação antecipada (devolução do prêmio do período a decorrer, Susep) e renegociação (endosso)."
+    },
+    {
+      "dado": "Autocompletar 'cartao consignado tem seguro prestamista'",
+      "efeito": "Linhas da tabela sobre cartão consignado (seguro de vida e auxílio-funeral obrigatórios e sem custo; seguro do cartão até R$ 3,90 por ano)."
+    },
+    {
+      "dado": "Autocompletar e outras pesquisas com nomes de banco (Itaú, Bradesco, BB, Nubank, Santander, C6, Caixa)",
+      "efeito": "Ficaram de fora: marca."
+    },
+    {
+      "dado": "Autocompletar 'consignado clt tem seguro prestamista' e outras pesquisas 'seguro prestamista consignado CLT'",
+      "efeito": "Entrou só como lacuna declarada: nenhuma regra específica lida para CLT e servidor; valem as regras gerais."
+    },
+    {
+      "dado": "Outras pesquisas 'qual o valor do seguro prestamista'",
+      "efeito": "Ficou de fora como número: o preço depende da apólice; o texto mantém o teste das duas simulações."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-09",
+      "tipo": "revisão com pesquisa (recuperação das rotinas de 29/11 a 01/12, parte 2 da pauta)",
+      "mudancas": [
+        "Seção 'Todo consignado tem seguro prestamista?' com tabela da IN PRES/INSS 138",
+        "Seção 'Como saber se o seu consignado tem seguro prestamista' (CET e apólice)",
+        "Credor como primeiro beneficiário e saldo remanescente (Susep)",
+        "CET com a Res. CMN 4.881 (arts. 3º e 7º) no lugar da fonte genérica",
+        "Três FAQs: todo consignado tem?, como receber, quitação antecipada"
+      ],
+      "tituloDescricao": "sem mudança"
+    }
+  ]
 }

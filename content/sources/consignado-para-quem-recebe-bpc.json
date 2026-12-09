@@ -123,6 +123,34 @@
       "sourceLocation": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/173846",
       "sourceType": "official",
       "accessedAt": "2026-12-03"
+    },
+    {
+      "claimId": "refinanciamento-in138",
+      "claimText": "IN 138/2022 consolidada: art. 3º, XVII define repactuação/refinanciamento como renegociação pelo beneficiário do empréstimo pessoal em novos prazos, taxas e/ou novos valores; art. 14 permite o refinanciamento com a instituição contratada desde que atenda às normas do BCB, do CMN e do INSS, e o parágrafo único diz que a repactuação é de livre negociação, observados os limites da IN e do CDC, especialmente a manutenção do mínimo existencial; art. 18, II, b e VII: número de contrato único para cada contratação, refinanciamento ou portabilidade e informação à Dataprev do saldo devedor original pago no refinanciamento; art. 8º, § 3º: bloqueio não é aceito enquanto não concluído o processamento de refinanciamento ou portabilidade; art. 5º, § 12: limite global do BPC no momento da averbação. A IN não fixa número mínimo de parcelas pagas para refinanciar.",
+      "sourceOrganization": "INSS",
+      "sourceTitle": "Instrução Normativa PRES/INSS nº 138/2022 — texto consolidado (inclui alterações até a IN 213, de 17/8/2026)",
+      "sourceLocation": "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/instrucao-normativa/2022/in138pres-inss-alterada19-5-2026.pdf",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09"
+    },
+    {
+      "claimId": "dois-momentos-refin-lacuna",
+      "claimText": "Lei 10.820, art. 6º, § 9º (incluído pela Lei 14.601/2023): as operações de empréstimos, financiamentos e arrendamentos mercantis do § 5º-A (BPC) devem ser realizadas em 2 momentos, com intervalo mínimo de 5 dias úteis entre a proposta e a celebração do contrato. Nem a lei nem a IN 138 (art. 5º, § 15) dizem expressamente se o intervalo se aplica ao refinanciamento; lacuna declarada no texto.",
+      "sourceOrganization": "Câmara dos Deputados",
+      "sourceTitle": "Lei nº 10.820/2003 — texto atualizado",
+      "sourceLocation": "https://www2.camara.leg.br/legin/fed/lei/2003/lei-10820-17-dezembro-2003-497441-normaatualizada-pl.html",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09",
+      "notes": "O texto compilado do Planalto (planalto.gov.br/ccivil_03/leis/2003/l10.820.htm), consultado em 09/12/2026, termina o art. 6º no § 8º e não mostra o § 9º; a Câmara mostra."
+    },
+    {
+      "claimId": "pagina-inss-reducao-2027",
+      "claimText": "A página do INSS 'Consignação em benefícios do INSS: conheça seus direitos e saiba como se proteger' (atualizada em 28/10/2026) diz que a legislação prevê redução gradual dos limites a partir de 2027 (BPC de 35% para 30%, cartões até zero). O texto atualizado da Lei 10.820 na Câmara, conferido em 09/12/2026, não traz essa redução.",
+      "sourceOrganization": "INSS",
+      "sourceTitle": "Consignação em benefícios do INSS: conheça seus direitos e saiba como se proteger",
+      "sourceLocation": "https://www.gov.br/inss/pt-br/direitos-e-deveres/pagamento-de-beneficios/consignacao-em-beneficios-do-inss-seus-direitos-e-medidas-de-seguranca",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09"
     }
   ]
 }

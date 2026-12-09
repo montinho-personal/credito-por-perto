@@ -47,9 +47,7 @@
     "lei-do-superendividamento",
     "dinheiro-urgente"
   ],
-  "toolIntegrations": [
-    "margem-consignavel"
-  ],
+  "toolIntegrations": ["margem-consignavel"],
   "antiCannibalization": "emprestimo-para-aposentado-inss continua dono do consignado de aposentados e pensionistas do RGPS; cartao-de-credito-consignado continua dono do produto de cartão e rmc-rcc-como-cancelar do cancelamento da reserva de margem; desconto-nao-autorizado-inss continua dono da contestação de desconto no INSS; margem-consignavel continua dono do cálculo da margem. Esta página é dona apenas do benefício assistencial — BPC/LOAS — e do mecanismo de bloqueio e desbloqueio como proteção.",
   "risks": [
     "Não afirmar que o empréstimo consignado causa cessação do BPC: os requisitos de manutenção do benefício são próprios e independem de crédito",
@@ -300,12 +298,106 @@
         }
       ],
       "mapa": []
+    },
+    {
+      "busca": "refinanciamento de empréstimo consignado bpc loas",
+      "data": "2026-12-09",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "refinanciamento de empréstimo consignado bpc loas representante legal",
+        "refinanciamento de empréstimo consignado bpc loas 2025",
+        "refinanciamento de empréstimo consignado bpc loas banco pan",
+        "refinanciamento de empréstimo consignado bpc loas c6",
+        "refinanciamento de consignado bpc loas",
+        "refinanciamento de empréstimo consignado bpc",
+        "refinanciamento de empréstimo bpc loas"
+      ],
+      "pessoasTambemPerguntam": [
+        "Quem recebe BPC Loas pode fazer refinanciamento?",
+        "Quantas parcelas pagas posso refinanciar meu consignado?",
+        "Por que o INSS não está liberando refinanciamento?",
+        "Como refinanciar empréstimo Loas?"
+      ],
+      "outrasPesquisas": [
+        "Agibank refinanciamento consignado",
+        "Refinanciamento de empréstimo consignado simulação",
+        "Refinanciamento de empréstimo consignado com troco",
+        "Refinanciamento Agibank",
+        "Refinanciamento consignado Agibank quanto tempo demora",
+        "Refinanciamento consignado CLT",
+        "Agibank refinanciamento de empréstimo Pessoal",
+        "Refinanciamento Agibank cai na hora",
+        "Refinanciamento com troco",
+        "Como funciona o refinanciamento do Agibank",
+        "Refinanciamento Agibank - Reclame AQUI",
+        "Refinanciamento consignado INSS"
+      ],
+      "visaoDeIA": {
+        "texto": "Diz que sim, quem recebe BPC pode refinanciar, dependendo da política do banco, do desbloqueio e das regras do INSS; explica refin com e sem 'troco'; regras: titularidade (representante legal com restrições), parcelas pagas (diz que a maioria dos bancos exige 15% a 30%), benefício desbloqueado e biometria no Meu INSS, política do banco; atenção a portabilidade x refin, CET e golpes.",
+        "fontes": [
+          "Empresta Bem Melhor",
+          "Banco Bmg",
+          "YouTube",
+          "Konsi",
+          "YouTube",
+          "www.agilitmais.com.br",
+          "www.gov.br",
+          "YouTube",
+          "www.gov.br",
+          "meutudo",
+          "G1",
+          "Reclame AQUI"
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Refinanciamento INSS | Empréstimo Consignado",
+          "endereco": "https://emprestimo.se/refinanciamento/inss"
+        },
+        {
+          "posicao": 2,
+          "titulo": "BPC e LOAS: Entenda porque crédito consignado está impedido!",
+          "endereco": "https://www.carreracarneiro.com.br/medida-provisoria-impede-credito-consignado-bcp-e-loas/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Tem dúvidas sobre o refinanciamento do seu Crédito Consignado? Reunimos as ...",
+          "endereco": "https://www.facebook.com/Agibank/videos/tem-d%C3%BAvidas-sobre-o-refinanciamento-do-seu-cr%C3%A9dito-consignado-reunimos-as-princi/968028901675571/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Refinanciamento de empréstimo BPC Loas com alteração indevida do valor e juros abusivos no Banco Pan",
+          "endereco": "https://www.reclameaqui.com.br/banco-pan/refinanciamento-de-emprestimo-bpc-loas-com-alteracao-indevida-do-valor-e-juros-abusivos-no-banco-pan_wft8bu-mjHY07mrf/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Refinanciamento e Portabilidade de Consignados #siape #bpc #inss #margemconsignado #federal",
+          "endereco": "https://www.youtube.com/watch?v=P7J_UdRF52g"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Já pensou em reorganizar suas finanças com mais fôlego no orçamento? No vídeo, mostramos o passo a passo de como fazer o refinanciamento do crédito consignado, uma alternativa para ajus",
+          "endereco": "https://www.facebook.com/cooperemb/videos/-j%C3%A1-pensou-em-reorganizar-suas-finan%C3%A7as-com-mais-f%C3%B4lego-no-or%C3%A7amentono-v%C3%ADdeo-mos/1190536996530951/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Sabia que é possível refinanciar um empréstimo consignado?",
+          "endereco": "https://www.administradores.com.br/artigos/sabia-que-e-possivel-refinanciar-um-emprestimo-consignado"
+        },
+        {
+          "posicao": 8,
+          "titulo": "PLANTÃO GK CRÉDITO TV Atenção, aposentados e pensionistas! A portabilidade e o ...",
+          "endereco": "https://www.instagram.com/reel/DXVa9A7Oysf/"
+        }
+      ]
     }
   ],
   "serpNotes": {
-    "formato": "Texto; muitos vídeos e posts do Facebook/Instagram e páginas de correspondentes; sem mapa. | 03/12/2026, 'empréstimo bpc loas representante legal': texto, com muitos vídeos (YouTube, Instagram), Reclame Aqui no 1º lugar, G1 de 2022 e escritórios de advocacia; sem mapa.",
-    "visaoDeIA": "Lista de regras: 'até 40%' (incorreto; a lei dá 35%), prazo de 84 a 96 meses, representação legal, cuidados e golpes. Cita gov.br, Prefeitura de Agudos, Instagram, Empresta, YouTube. | 03/12/2026: diz que o representante legal depende de autorização judicial prévia, cita bloqueios e biometria do INSS e o caminho de contestação. Cita só escritório de advocacia (2x), TikTok, meutudo e YouTube: nenhuma fonte oficial.",
-    "concorrentes": "Facebook, FDR, correspondentes e blogs: fracos. | 03/12/2026: Reclame Aqui, vídeos, G1 antigo, blogs de advocacia: fracos."
+    "formato": "Texto; muitos vídeos e posts do Facebook/Instagram e páginas de correspondentes; sem mapa. | 03/12/2026, 'empréstimo bpc loas representante legal': texto, com muitos vídeos (YouTube, Instagram), Reclame Aqui no 1º lugar, G1 de 2022 e escritórios de advocacia; sem mapa. | 09/12/2026, 'refinanciamento de empréstimo consignado bpc loas': texto, com vídeos (Facebook, YouTube, Instagram) e Reclame Aqui entre os primeiros; sem mapa.",
+    "visaoDeIA": "Lista de regras: 'até 40%' (incorreto; a lei dá 35%), prazo de 84 a 96 meses, representação legal, cuidados e golpes. Cita gov.br, Prefeitura de Agudos, Instagram, Empresta, YouTube. | 03/12/2026: diz que o representante legal depende de autorização judicial prévia, cita bloqueios e biometria do INSS e o caminho de contestação. Cita só escritório de advocacia (2x), TikTok, meutudo e YouTube: nenhuma fonte oficial. | 09/12/2026: resposta longa em lista (como funciona, regras, pontos de atenção); diz que bancos exigem 15% a 30% das parcelas pagas (regra de banco, sem fonte oficial). Cita Empresta, Bmg, Konsi, Agilitmais, meutudo, YouTube (3x), Reclame Aqui, G1 e gov.br (2x: PDF do passo a passo de confirmação e áudio do BPC).",
+    "concorrentes": "Facebook, FDR, correspondentes e blogs: fracos. | 03/12/2026: Reclame Aqui, vídeos, G1 antigo, blogs de advocacia: fracos. | 09/12/2026: emprestimo.se, escritório de advocacia (texto sobre MP), Facebook (2x), Reclame Aqui, YouTube, administradores.com.br, Instagram: fracos."
   },
   "serpImpact": [
     {
@@ -343,6 +435,34 @@
     {
       "dado": "Leitura da IN 138 (achado): cita os §§ 5º-D e 5º-E da MP 1.355/2026",
       "efeito": "Frase na seção da margem: a MP perdeu a eficácia em 31/8/2026 (Congresso Nacional) e a lei na Câmara mostra os 35%."
+    },
+    {
+      "dado": "Autocompletar 'refinanciamento de empréstimo consignado bpc loas' (pauta, parte 2) e PAA 'Quem recebe BPC Loas pode fazer refinanciamento?' / 'Como refinanciar empréstimo Loas?'",
+      "efeito": "Seção nova 'Refinanciamento do consignado no BPC' com tabela da IN 138 (arts. 3º XVII, 14, 18, 8º § 3º, 5º § 12) e FAQ."
+    },
+    {
+      "dado": "PAA 'Quantas parcelas pagas posso refinanciar meu consignado?' e visão de IA (15% a 30%)",
+      "efeito": "Entrou como lacuna: a IN não fixa mínimo; percentual de banco não entrou (sem fonte oficial). FAQ própria."
+    },
+    {
+      "dado": "Autocompletar '... representante legal'",
+      "efeito": "FAQ: mesma regra da contratação (IN 190/2025 e IN 207/2026), sem regra específica para refin."
+    },
+    {
+      "dado": "Visão de IA: benefício precisa estar desbloqueado",
+      "efeito": "Não entrou como regra: a IN não diz, em artigo próprio, se o refin exige desbloqueio; entrou só o art. 8º, § 3º (bloqueio não aceito durante o processamento)."
+    },
+    {
+      "dado": "PAA 'Por que o INSS não está liberando refinanciamento?'",
+      "efeito": "Ficou de fora: não há fonte oficial sobre suspensão de refinanciamento; a página do INSS consultada não fala nisso."
+    },
+    {
+      "dado": "Outras pesquisas e autocompletar com bancos (Agibank, Pan, C6), 'com troco', 'simulação', 'CLT'",
+      "efeito": "Ficaram de fora: marca; 'troco' remete ao artigo refinanciamento-de-consignado; CLT é outro público."
+    },
+    {
+      "dado": "Leitura da página do INSS sobre consignação (atualizada em 28/10/2026)",
+      "efeito": "Nota na seção da margem: a página fala em redução a partir de 2027 que não aparece no texto da lei na Câmara."
     }
   ],
   "revisionLog": [
@@ -354,6 +474,16 @@
         "FAQ 'Representante legal pode fazer empréstimo no BPC do representado?'",
         "Item novo no resumo",
         "Nota sobre a perda de eficácia da MP 1.355/2026 na seção da margem"
+      ],
+      "tituloDescricao": "sem mudança"
+    },
+    {
+      "data": "2026-12-09",
+      "tipo": "revisão com pesquisa (recuperação de revisão perdida, parte 2 da pauta)",
+      "mudancas": [
+        "Seção nova 'Refinanciamento do consignado no BPC' (IN 138 consolidada, arts. 3º XVII, 14, 18, 8º § 3º e 5º § 12), com lacunas declaradas (parcelas pagas; intervalo de 5 dias úteis no refin)",
+        "3 FAQs: refinanciar no BPC; parcelas pagas; representante legal no refin",
+        "Nota na seção da margem sobre a página do INSS de 28/10/2026 (redução a partir de 2027)"
       ],
       "tituloDescricao": "sem mudança"
     }
