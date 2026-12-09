@@ -282,12 +282,208 @@
         }
       ],
       "mapa": []
+    },
+    {
+      "busca": "cdc com interveniência",
+      "data": "2026-12-09",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "cdc intervenção de terceiros",
+        "cdc intermediação",
+        "cdc interpretado"
+      ],
+      "pessoasTambemPerguntam": [
+        "O que diz o art. 35 do CDC?",
+        "O que diz o art. 17 do CDC?",
+        "O que diz o art. 39 V do CDC?",
+        "O que diz o art. 20 do CDC?"
+      ],
+      "outrasPesquisas": [
+        "CDC planalto",
+        "CDC consumidor",
+        "CDC pdf",
+        "Art 25 CDC",
+        "Artigo 14 CDC",
+        "Art 20 cdc",
+        "Art 3º do cdc",
+        "Cdc compilado",
+        "46 CDC",
+        "Artigo 51 CDC",
+        "Art 26 CDC",
+        "Artigo 35 CDC"
+      ],
+      "visaoDeIA": {
+        "texto": [],
+        "fontes": [],
+        "nota": "veio em duas etapas e não foi pedida: o Google leu CDC como Código de Defesa do Consumidor"
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "L8078compilado - Planalto",
+          "link": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Código de Defesa do Consumidor | LEI Nº 8.078, DE 11 DE SETEMBRO DE 1990",
+          "link": "https://www.jusbrasil.com.br/legislacao/91585/codigo-de-defesa-do-consumidor-lei-8078-90"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Código de Proteção e Defesa do Consumidor - Portal Gov.br",
+          "link": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/Anexos/cdc-portugues-2013.pdf"
+        },
+        {
+          "posicao": 4,
+          "titulo": "CDC - Home - ProEEC - Pró-reitora de Extensão, Esporte e Cultura - Unicamp",
+          "link": "https://www.proec.unicamp.br/centro-de-convencoes/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Destinations | Travelers' Health",
+          "link": "https://wwwnc.cdc.gov/travel/destinations/list"
+        },
+        {
+          "posicao": 6,
+          "titulo": "CDC na visão do TJDFT — Tribunal de Justiça do Distrito Federal e dos Territórios",
+          "link": "https://www.tjdft.jus.br/consultas/jurisprudencia/jurisprudencia-em-temas/cdc-na-visao-do-tjdft-1"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Página Inicial — Planalto",
+          "link": "http://www.planalto.gov.br/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Travelers' Health",
+          "link": "https://wwwnc.cdc.gov/travel"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Current CDC Research Opportunities",
+          "link": "https://orise.orau.gov/cdc/current-research-opportunities.html"
+        }
+      ],
+      "mapa": []
+    },
+    {
+      "busca": "crédito direto ao consumidor com interveniência",
+      "data": "2026-12-09",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "crédito direto ao consumidor com interveniência cdci",
+        "credito direto ao consumidor com interveniencia",
+        "credito direto ao consumidor com interveniência",
+        "crédito direto ao consumidor riscos"
+      ],
+      "pessoasTambemPerguntam": [
+        "Quanto tempo demora para o CDC cair na conta?",
+        "O que acontece se não pagar empréstimo CDC?",
+        "O CDC é o mesmo que crédito consignado?",
+        "A CDC é confiável?"
+      ],
+      "outrasPesquisas": [
+        "O que é CDC Banco do Brasil",
+        "CDC automático especial",
+        "Cdc i de quem e o risco",
+        "CDC automático ou CDC automático especial",
+        "CDC Salário",
+        "Cdc emprestimo o que é",
+        "CDC automático especial Caixa como funciona",
+        "Empréstimo cdc é consignado",
+        "Pagamento empréstimo CDC Banco do Brasil",
+        "Pagamento empréstimo CDC",
+        "Crédito direto empréstimo",
+        "Crédito automático CDC Banco do Brasil"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "O Crédito Direto ao Consumidor com Interveniência (CDCI) é uma modalidade de financiamento em que um banco financia a compra de produtos ou serviços pelo cliente final, mas uma empresa parceira (a interveniente) participa da operação — geralmente assumindo responsabilidade, risco de crédito ou o repasse/liquidação das parcelas junto à instituição financeira.",
+          "Como funciona na prática",
+          "Cliente final (comprador): Compra um bem ou serviço parcelado, com taxas e prazos definidos na operação. ; Empresa interveniente: Vendedora, fabricante ou parceira comercial do banco. Pode receber à vista (antecipando caixa) ou intermediar a operação, assumindo o risco de inadimplência ou a responsabilidade de liquidar as parcelas com o banco a depender do arranjo. ; Instituição financeira: Concede o crédito e estrutura as condições de prazo e juros.",
+          "Principais vantagens",
+          "Para a empresa interveniente: Ajuda a alavancar vendas a prazo, melhora o fluxo de caixa (quando há antecipação) e dá mais controle sobre a política comercial. ; Para o comprador: Permite parcelar a compra sem usar o limite do cartão de crédito e, muitas vezes, acessar condições ou taxas melhores negociadas pela empresa parceira.",
+          "Bancos corporativos e de varejo costumam estruturar esse produto sob medida, como o CDCI do Banco Bradesco e o CDC-I do Citi Corporate Brasil. Se quiser entender como ele se difere do CDC comum, você pode ver a explicação do CDC no Blog Santander.",
+          "Você está analisando essa operação do ponto de vista de empresa vendedora/interveniente, de comprador ou para estudo/prova? Se quiser, posso detalhar os riscos e responsabilidades de cada parte."
+        ],
+        "fontes": [
+          {
+            "fonte": "Citi Brasil",
+            "link": "https://corporateportal.brazil.citibank.com/corporate/solucoes_cred_cdc.html"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=692&v=Zg-PnxLbAWY&vl=pt-BR"
+          },
+          {
+            "fonte": "Banco Bradesco",
+            "link": "https://banco.bradesco/html/corporate/solucoes-integradas/emprestimo-e-financiamento/financiamento-de-vendas/cdci.shtm"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=thwBa4N4T9A"
+          },
+          {
+            "fonte": "eosfin.com.br",
+            "link": "https://eosfin.com.br/blog/credito-direto-ao-consumidor"
+          },
+          {
+            "fonte": "www.santander.com.br",
+            "link": "https://www.santander.com.br/blog/para-voce/credito-direto-ao-consumidor/"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Citi Corporate Brasil | Crédito",
+          "link": "https://corporateportal.brazil.citibank.com/corporate/solucoes_cred_cdc.html"
+        },
+        {
+          "posicao": 2,
+          "titulo": "CDCI | Financiamento de Vendas | Crédito",
+          "link": "https://banco.bradesco/html/corporate/solucoes-integradas/emprestimo-e-financiamento/financiamento-de-vendas/cdci.shtm"
+        },
+        {
+          "posicao": 3,
+          "titulo": "O que é o Crédito Direto ao Consumidor com Interveniência (C",
+          "link": "https://www.meuguru.com/guru-ia/pergunta/estudos-gerais/o-que-e-o-credito-direto-ao-consumidor-com-inter-YaIWYgkLn"
+        },
+        {
+          "posicao": 4,
+          "titulo": "O que é crédito direto ao consumidor (CDC)? - Blog Santander",
+          "link": "https://www.santander.com.br/blog/para-voce/credito-direto-ao-consumidor/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Empréstimo / Financiamento: CDC - Credito Direto ao Consumidor - IGF",
+          "link": "http://www.igf.com.br/aprende/dicas/dicasResp.aspx?dica_Id=3022"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Resumo FBB-300",
+          "link": "https://harioncamargo.com/pdf/apostila_fbb300_porHarionCamargo.pdf"
+        },
+        {
+          "posicao": 7,
+          "titulo": "como funciona o CDC - Crédito direto ao consumidor",
+          "link": "https://blog.ailos.coop.br/educacao-financeira/financiamento-cdc"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Crédito direto ao consumidor: como funciona e quando usar | Eos do Brasil",
+          "link": "https://eosfin.com.br/blog/credito-direto-ao-consumidor"
+        }
+      ],
+      "mapa": []
     }
   ],
   "serpNotes": {
-    "formato": "Texto: os primeiros resultados são blogs e redes sociais; sem calculadora nem vídeo no topo; sem mapa.",
-    "visaoDeIA": "Lista com definição, como funciona (bem no nome do comprador, parcelas fixas, CDC automático, antecipação com redução de juros), vantagens e cuidados (IOF, CET). Cita Grafeno, Yubb, Crecerto, UOL (2011), Santander, Serasa, Banrisul, Cresol, YouTube e Instagram.",
-    "concorrentes": "Grafeno, Iure, UOL 2011, Crecerto, Instagram, Yubb, LinkedIn, Jusbrasil, Brainly, Facebook: fracos (redes sociais, fórum, página antiga). Busca com prioridade."
+    "formato": "Texto: os primeiros resultados são blogs e redes sociais; sem calculadora nem vídeo no topo; sem mapa. | 09/12/2026: 'cdc com interveniência' devolveu o Código de Defesa do Consumidor (Planalto, Jusbrasil, gov.br); a secundária 'crédito direto ao consumidor com interveniência' trouxe páginas corporativas (Citi, Bradesco), apostila, blogs de banco e cooperativa.",
+    "visaoDeIA": "Lista com definição, como funciona (bem no nome do comprador, parcelas fixas, CDC automático, antecipação com redução de juros), vantagens e cuidados (IOF, CET). Cita Grafeno, Yubb, Crecerto, UOL (2011), Santander, Serasa, Banrisul, Cresol, YouTube e Instagram. | 09/12/2026 (secundária): CDCI como financiamento em que empresa parceira participa e assume risco ou repasse; vantagens para a empresa e o comprador. Cita Citi, Bradesco, Santander, Eos, YouTube (2x); nenhuma fonte oficial.",
+    "concorrentes": "Grafeno, Iure, UOL 2011, Crecerto, Instagram, Yubb, LinkedIn, Jusbrasil, Brainly, Facebook: fracos (redes sociais, fórum, página antiga). Busca com prioridade. | 09/12/2026: páginas corporativas para empresas; nada voltado ao comprador nem com a definição do BC."
   },
   "serpImpact": [
     {
@@ -305,6 +501,38 @@
     {
       "dado": "Autocompletar: imposto de renda, interveniência, bancos",
       "efeito": "Ficaram de fora: sem fonte oficial lida ou marca."
+    },
+    {
+      "dado": "Pauta (autocompletar de 17/11) e autocompletar 'cdci', 'cdc i de quem é o risco'",
+      "efeito": "Subseção 'CDC com interveniência (CDCI)' com a definição do SCR do Banco Central e o que conferir; FAQ."
+    },
+    {
+      "dado": "Visão de IA: interveniente assume risco ou repasse (fonte corporativa)",
+      "efeito": "Não entrou como fato; o texto fica na definição oficial e orienta a conferir no contrato quem é o credor."
+    },
+    {
+      "dado": "Pauta: amortização no CDC",
+      "efeito": "Bloco com a Res. CMN 3.516 (sem tarifa de liquidação antecipada; cálculo do valor presente; cláusula específica) e FAQ."
+    },
+    {
+      "dado": "PAA 'O CDC é o mesmo que crédito consignado?' e outras pesquisas 'Empréstimo cdc é consignado'",
+      "efeito": "FAQ com a diferença e link para o consignado."
+    },
+    {
+      "dado": "Outras pesquisas por marca (Banco do Brasil, Caixa, CDC automático) e PAA 'Quanto tempo demora para cair'",
+      "efeito": "Não entraram: marca e produto específico."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-09",
+      "tipo": "revisão com pesquisa (rotina diária, parte 2 da pauta)",
+      "mudancas": [
+        "Subseção CDC com interveniência (SCR do BC)",
+        "Bloco da Res. CMN 3.516 na quitação antecipada",
+        "Três FAQs: CDCI, CDC x consignado, tarifa de quitação"
+      ],
+      "tituloDescricao": "sem mudança"
     }
   ]
 }

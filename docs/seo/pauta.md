@@ -38,7 +38,7 @@ Sem outros temas novos: os itens abertos das ondas 1 a 7 e da trilha local já v
 | ~~CLT: "o que mudou", "número máximo de parcelas", "valor máximo de parcela"~~ | ~~`credito-do-trabalhador`~~ — feito em 18/11/2026 | Revisão do servidor público, 16/11/2026 |
 | ~~"Como posso obter um empréstimo do governo do estado de São Paulo?"~~ | ~~`emprestimo-do-governo`~~ — feito em 18/11/2026 | Revisão do servidor público, 16/11/2026 |
 | ~~Multa e juros por atraso ("multa por atraso de pagamento" 390; "juros por atraso" 90)~~ | ~~`o-que-acontece-ao-atrasar-parcela`~~ — feito em 18/11/2026 | Planejador, 17/11/2026 |
-| "CDC com interveniência" e amortização no CDC (autocompletar) | `cdc-credito-direto-ao-consumidor` (só com fonte oficial) | Criação do artigo, 17/11/2026 |
+| ~~"CDC com interveniência" e amortização no CDC (autocompletar)~~ Feito em 09/12/2026 (SCR do BC e Res. CMN 3.516) | `cdc-credito-direto-ao-consumidor` (só com fonte oficial) | Criação do artigo, 17/11/2026 |
 | ~~Cartão de benefício do servidor estadual (Decreto 66.622/2022, alterado pelo 69.418/2025): limite de uso~~ | ~~`consignado-servidor-estadual-sp`~~ — feito em 18/11/2026 | Criação do artigo, 17/11/2026 |
 | Taxas médias do mês (antiga "página viva", item 20 da pauta de agosto; "taxa media de juros emprestimo" 10/mês). Só com rotina mensal de atualização | `como-consultar-taxa-media-do-bc` | `docs/pauta-seo.md`, onda 3 |
 | "Empréstimo do governo para construção" (autocompletar de 03/12/2026). Só com a regra oficial do Minha Casa, Minha Vida para construção em terreno próprio lida | `minha-casa-minha-vida` | Revisão de `emprestimo-do-governo`, 03/12/2026 |

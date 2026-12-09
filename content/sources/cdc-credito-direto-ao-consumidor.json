@@ -36,6 +36,24 @@
       "sourceLocation": "https://arquivocidadao.stj.jus.br/index.php/sumula-297",
       "sourceType": "official",
       "accessedAt": "2026-11-17"
+    },
+    {
+      "claimId": "scr-interveniencia",
+      "claimText": "SCR, Documento 3040 — Instruções de Preenchimento, modalidade 07 'Financiamentos com interveniência' (0701 veículos, 0702 outros bens, 0799 outros): operações de crédito concedidas à empresa vendedora, voltadas a financiar a compra por parte de seus clientes, com interveniência; a empresa vendedora é apontada como cliente dessas operações.",
+      "sourceOrganization": "Banco Central do Brasil",
+      "sourceTitle": "SCR — Sistema de Informações de Crédito: Documento 3040, Instruções de Preenchimento",
+      "sourceLocation": "https://www.bcb.gov.br/content/estabilidadefinanceira/Leiaute_de_documentos/scrdoc3040/SCR_InstrucoesDePreenchimento_Doc3040.pdf",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09"
+    },
+    {
+      "claimId": "res-3516",
+      "claimText": "Res. CMN 3.516/2007 (vigente): art. 1º vedada tarifa por liquidação antecipada em contratos com pessoas físicas, ME e EPP firmados a partir da vigência; art. 2º valor presente para amortização ou liquidação: até 12 meses a decorrer, taxa pactuada; mais de 12 meses, spread da contratação + Selic do pedido, ou taxa pactuada se o pedido ocorrer em até 7 dias da celebração; § 1º taxa de desconto em cláusula contratual específica; art. 4º vigência na data da publicação.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução nº 3.516, de 6 de dezembro de 2007",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3516",
+      "sourceType": "official",
+      "accessedAt": "2026-12-09"
     }
   ]
 }
