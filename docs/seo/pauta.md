@@ -44,8 +44,8 @@ Sem outros temas novos: os itens abertos das ondas 1 a 7 e da trilha local já v
 | ~~"Empréstimo do governo para construção"~~ — feito em 09/12/2026 (página MCMV-FGTS do Ministério das Cidades e Lei 14.620, art. 4º) | `minha-casa-minha-vida` | Revisão de `emprestimo-do-governo`, 03/12/2026 |
 | ~~"Todo empréstimo consignado tem seguro prestamista?" e "Como saber se o consignado tem seguro prestamista"~~ — feito em 09/12/2026 (IN 138, Susep, Res. CMN 4.881) | `seguro-prestamista` | Revisão de `divida-de-pessoa-falecida`, 06/12/2026 |
 | ~~Refinanciamento do consignado no BPC~~ — feito em 09/12/2026 (IN 138 consolidada com a IN 213/2026; lacunas declaradas: mínimo de parcelas e os 5 dias úteis da Lei 10.820, art. 6º, § 9º) | `consignado-para-quem-recebe-bpc` | Revisão do BPC, 03/12/2026 |
-| Seguro no consignado CLT e no de servidor ("consignado clt tem seguro prestamista", autocompletar de 09/12/2026). Só com regra oficial lida (Lei 14.431/2022, normas do Crédito do Trabalhador) | `emprestimo-consignado` | Revisão de `seguro-prestamista`, 09/12/2026 |
-| "Refinanciamento com troco" e "simulação" (outras pesquisas de 09/12/2026) | `refinanciamento-de-consignado` | Revisão do BPC, 09/12/2026 |
+| Seguro no consignado CLT e no de servidor ("consignado clt tem seguro prestamista", autocompletar de 09/12/2026). Só com regra oficial lida (Lei 14.431/2022, normas do Crédito do Trabalhador). Em 10/12/2026: Lei 10.820, Lei 15.179 e FAQ do MTE lidos, sem regra sobre seguro; falta ler a portaria de regulamentação (a página do MTE não abriu nesta sessão). Página melhor: `credito-do-trabalhador` | `emprestimo-consignado` | Revisão de `seguro-prestamista`, 09/12/2026 |
+| ~~"Refinanciamento com troco" e "simulação"~~ — feito em 10/12/2026 (IN 138, arts. 3º, 13, 14, 18 e 35; Res. CMN 5.057) | `refinanciamento-de-consignado` | Revisão do BPC, 09/12/2026 |
 | Liberação do dinheiro por etapa e documentos da obra na construção pelo MCMV. Só com normativo oficial acessível (FGTS ou Caixa como operador) | `minha-casa-minha-vida` | Revisão de 09/12/2026 |
 
 ### Atualizações com data marcada

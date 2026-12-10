@@ -31,7 +31,11 @@
     "FAQ"
   ],
   "uniqueExamples": [],
-  "proposedVisuals": ["Tabela comparativa", "ChecklistBox", "WarningBox"],
+  "proposedVisuals": [
+    "Tabela comparativa",
+    "ChecklistBox",
+    "WarningBox"
+  ],
   "pagesThatMayCompete": [
     "/emprestimos/emprestimo-consignado/",
     "/emprestimos/portabilidade-de-credito/"
@@ -40,5 +44,180 @@
     "Mecânica geral do consignado (link ao pilar)",
     "Passo a passo da portabilidade (link ao dono da intenção)"
   ],
-  "publicationDecision": "create"
+  "publicationDecision": "create",
+  "serpEvidence": [
+    {
+      "busca": "refinanciamento de consignado com troco (autocompletar: refinanciamento de consignado)",
+      "data": "2026-12-10",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "refinanciamento de consignado inss",
+        "refinanciamento de consignado clt",
+        "refinanciamento de consignado cai no mesmo dia",
+        "refinanciamento de consignado inss cai na hora",
+        "refinanciamento de consignado cai na hora",
+        "refinanciamento de consignado bradesco",
+        "refinanciamento de consignado precisa ter margem",
+        "refinanciamento de consignado com troco",
+        "refinanciamento de consignado clt banco pan",
+        "refinanciamento de consignado agibank",
+        "refinanciamento de consignado santander",
+        "refinanciamento de consignado caixa",
+        "refinanciamento de consignado mercantil",
+        "refinanciamento de consignado pan",
+        "refinanciamento de consignado como funciona"
+      ],
+      "pessoasTambemPerguntam": [
+        "Como posso refinanciar meu empréstimo consignado?",
+        "Qual o melhor banco para fazer portabilidade de empréstimo consignado?",
+        "Tem como fazer portabilidade sem ir ao banco?",
+        "O que é um refinanciamento com troco?"
+      ],
+      "outrasPesquisas": [],
+      "visaoDeIA": {
+        "texto": "O refinanciamento de consignado com troco é a renegociação de um empréstimo consignado ativo no mesmo banco em que ele foi feito, encaixando um novo contrato que quita o saldo atual e libera um valor extra na sua conta (o \"troco\"). Como funciona na prática Quitação e novo contrato: O banco encerra o contrato antigo usando parte do valor aprovado no novo acordo e ajusta prazo, taxa ou parcela. De onde vem o troco: Geralmente surge da parte do empréstimo que você já quitou, de eventual redução de juros/reajuste de margem ou do alongamento do prazo. Exemplo simples: Se o saldo devedor restante é de R$ 9.500 e o novo contrato aprovado é de R$ 15.000, os R$ 9.500 quitam a dívida anterior e os R$ 5.500 restantes vão para a sua conta. Requisitos comuns Ter um contrato consignado ativo (INSS, servidor público ou CLT) e margem consignável disponível dentro do limite permitido. Ter pago um percentual ou número mínimo de parcelas (algumas instituições exigem a partir da 1ª parcela paga; outras pedem cerca de 15% a 30% do contrato quitado). Passar pela análise de crédito e regras do convênio ou da instituição (como desbloqueio do benefício e biometria no caso do INSS). Refinanciamento x Portabilidade Refinanciamento: Feito no mesmo banco para renegociar o contrato vigente e, se houver espaço, sacar o troco. Você pode conferir condições de refinanciamento em instituições como o Banco Bmg ou a Up.p. Portabilidade: Leva a dívida para outro banco, normalmente buscando juros menores; quando associada a troco, depende de margem disponível e condições da nova oferta. Há opções de portabilidade com troco em bancos como o Banco Mercantil. Pontos de atenção Custo total: Esticar o prazo ou pegar mais crédito aumenta o valor total pago no fim das contas e pode manter descontos em folha por mai",
+        "fontes": [
+          {
+            "fonte": "Up.p",
+            "link": "https://upp.com.br/refinanciamento/"
+          },
+          {
+            "fonte": "Banco Bmg",
+            "link": "https://www.bancobmg.com.br/blog/emprestimo/como-funciona-o-refinanciamento-do-consignado-e-quem-pode-solicitar/"
+          },
+          {
+            "fonte": "Serasa",
+            "link": "https://www.serasa.com.br/credito/blog/refinanciamento-com-troco/"
+          },
+          {
+            "fonte": "RecargaPay",
+            "link": "https://recargapay.com.br/emprestimo-pessoal/refinanciamento-consignado-clt"
+          },
+          {
+            "fonte": "Konsi",
+            "link": "https://www.konsi.com.br/servicos/refinanciamento-consignado"
+          },
+          {
+            "fonte": "Banco Mercantil do Brasil",
+            "link": "https://consignado.bancomercantil.com.br/portabilidade/"
+          },
+          {
+            "fonte": "Instagram",
+            "link": "https://www.instagram.com/reel/DeflO8ZBbrI/"
+          },
+          {
+            "fonte": "C6 Bank",
+            "link": "https://ajuda.c6bank.com.br/s/article/Como-funciona-um-refinanciamento-de-empr%C3%A9stimo-consignado-do-trabalhador"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "RELEASED: Refinancing and portability for INSS loan - Understand how to do it",
+          "link": "https://www.youtube.com/watch?v=5qjF8kT1ATA"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Portabilidade consignado CLT reduz juros: veja como funciona",
+          "link": "https://www.konsi.com.br/postagens/portabilidade-consignado-clt-reduz-juros"
+        },
+        {
+          "posicao": 3,
+          "titulo": "O que é refinanciamento de empréstimo consignado?",
+          "link": "https://blog.dinheirow.com.br/aprenda/o-que-e-refinanciamento-de-emprestimo-consignado"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Portabilidade de consignado com troco: como reduzir a parcela e ainda receber dinheiro",
+          "link": "https://www.credconfia.com.br/blog/portabilidade-consignado-com-troco"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Como Renegociar Empréstimo Consignado em 2026 - João Coelho Advocacia",
+          "link": "https://joaocoelho.adv.br/renegociar-emprestimo-consignado/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Refinanciamento de consignado: quando vale a pena (e quando a parcela menor custa mais)",
+          "link": "https://groupcconsultoria.com/blog/refinanciamento-consignado-quando-vale"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Portabilidade e Refinanciamento de Consignado com Troco | Innovare Soluções em Crédito",
+          "link": "https://www.innovarecredito.com.br/consignado/portabilidade-refinanciamento"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Refinanciamento de consignado: quando faz sentido - NS Empréstimo",
+          "link": "https://www.nsemprestimo.com.br/blog/refinanciamento-de-consignado-o-que-e-e-quando-faz-sentido"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Refinanciamento de consignado: quando vale a pena - Previtas",
+          "link": "https://previtasbrasil.com/materiais/credito/refinanciamento-consignado-quando-vale"
+        }
+      ],
+      "mapa": []
+    }
+  ],
+  "serpNotes": {
+    "formato": "Texto (blogs de fintechs, correspondentes e escritório de advocacia) e 1 vídeo no topo; sem mapa. Nenhuma fonte oficial nos orgânicos.",
+    "visaoDeIA": "Longa, em listas: definição (mesmo banco, novo contrato quita o antigo e libera troco), de onde vem o troco, requisitos comuns (15% a 30% de parcelas pagas, sem fonte oficial), refin x portabilidade, pontos de atenção (CET, prazo, arrependimento). Cita Up.p, Bmg, Serasa, RecargaPay, Konsi, Mercantil, Instagram e C6; nenhum órgão oficial.",
+    "concorrentes": "Fracos: vídeo, Konsi, dinheirow, credconfia, escritório de advocacia, consultorias; ninguém cita a IN 138 nem a Res. CMN 5.057."
+  },
+  "serpImpact": [
+    {
+      "dado": "PAA 'O que é um refinanciamento com troco?'; visão de IA (definição)",
+      "efeito": "Lead mantido (já respondia) e tabela da IN 138 (art. 3º, XVII)."
+    },
+    {
+      "dado": "PAA 'Como posso refinanciar meu empréstimo consignado?'; autocompletar 'como funciona'",
+      "efeito": "FAQ nova com o art. 14 da IN 138 e a lacuna do mínimo de parcelas."
+    },
+    {
+      "dado": "PAA 'Tem como fazer portabilidade sem ir ao banco?'",
+      "efeito": "Res. CMN 5.057, art. 7º, no texto e em FAQ nova."
+    },
+    {
+      "dado": "Visão de IA: refin x portabilidade",
+      "efeito": "Res. CMN 5.057, art. 6º, como base da diferença; tabela com 'sobre o que correm os juros novos' no lugar do 'custo típico' sem fonte."
+    },
+    {
+      "dado": "Visão de IA: 15% a 30% de parcelas pagas",
+      "efeito": "Não entrou como regra: a IN 138 não fixa mínimo (lacuna declarada)."
+    },
+    {
+      "dado": "Autocompletar 'inss', 'clt'",
+      "efeito": "INSS coberto pela tabela; CLT e servidor com link para as páginas próprias."
+    },
+    {
+      "dado": "Autocompletar 'cai no mesmo dia', 'cai na hora'",
+      "efeito": "Não entrou: sem fonte oficial sobre prazo de liberação."
+    },
+    {
+      "dado": "Autocompletar 'precisa ter margem'",
+      "efeito": "Não entrou como regra nova: não li dispositivo que trate da margem no refin especificamente; FAQ de margem existente mantida."
+    },
+    {
+      "dado": "Autocompletar com bancos (Bradesco, Pan, Agibank, Santander, Caixa, Mercantil); PAA 'melhor banco para portabilidade'",
+      "efeito": "Não entraram: marca e recomendação."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-10",
+      "tipo": "revisão com pesquisa (rotina diária, parte 2 da pauta)",
+      "mudancas": [
+        "Seção 'O que as regras do INSS dizem sobre o refin' (IN 138, arts. 3º, 13, 14, 18 e 35)",
+        "Res. CMN 5.057 (arts. 6º e 7º) na portabilidade",
+        "Tabela refin x portabilidade sem 'custo típico' sem fonte",
+        "WarningBox e FAQ de pressão com o art. 35 (180 dias e Não Me Perturbe)",
+        "Duas FAQs: como refinanciar; portabilidade sem ir ao banco",
+        "Frases opinativas sem fonte retiradas"
+      ],
+      "tituloDescricao": "sem mudança"
+    }
+  ]
 }

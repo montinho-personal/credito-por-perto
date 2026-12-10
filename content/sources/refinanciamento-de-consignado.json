@@ -8,16 +8,16 @@
       "sourceTitle": "Lei nº 10.820, de 17 de dezembro de 2003",
       "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.820.htm",
       "sourceType": "official",
-      "accessedAt": "2026-08-16"
+      "accessedAt": "2026-12-10"
     },
     {
       "claimId": "portabilidade-direito",
-      "claimText": "A portabilidade de operações de crédito é um direito do cliente regulamentado pelo CMN/Banco Central, sem cobrança pela transferência, e a instituição de origem não pode impedi-la.",
+      "claimText": "Res. CMN 5.057/2022: art. 3º a instituição credora original deve garantir a portabilidade solicitada pelo devedor; art. 6º valor e prazo na proponente não podem superar saldo devedor e prazo remanescente; art. 7º requisição enviada pela proponente, mediante solicitação do devedor, com taxa, CET, prazo, sistema de amortização e prestações.",
       "sourceOrganization": "Banco Central do Brasil",
-      "sourceTitle": "Portabilidade de crédito — regulamentação e FAQ",
-      "sourceLocation": "https://www.bcb.gov.br",
+      "sourceTitle": "Resolução CMN nº 5.057, de 15/12/2022 (texto com alterações até a Res. CMN 5.265/2025)",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5057",
       "sourceType": "official",
-      "accessedAt": "2026-08-16"
+      "accessedAt": "2026-12-10"
     },
     {
       "claimId": "taxas-medias",
@@ -26,7 +26,25 @@
       "sourceTitle": "Taxas de juros de operações de crédito",
       "sourceLocation": "https://www.bcb.gov.br/estatisticas/txjuros",
       "sourceType": "official",
-      "accessedAt": "2026-08-16"
+      "accessedAt": "2026-12-10"
+    },
+    {
+      "claimId": "in138-refin",
+      "claimText": "IN PRES/INSS 138/2022 (consolidada): art. 3º, XVII definição de repactuação/refinanciamento; art. 14 e parágrafo único refinanciamento com a instituição contratada, livre negociação dentro da IN e do CDC, mínimo existencial; art. 18, II, 'b', e VII número de contrato próprio e saldo devedor quitado informado; art. 13, § 2º portabilidade de contrato com a primeira pagadora só após 90 dias da DDB. Não fixa mínimo de parcelas pagas.",
+      "sourceOrganization": "Instituto Nacional do Seguro Social",
+      "sourceTitle": "Instrução Normativa PRES/INSS nº 138/2022 — texto consolidado (inclui IN 213/2026)",
+      "sourceLocation": "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/instrucao-normativa/2022/in138pres-inss-alterada19-5-2026.pdf",
+      "sourceType": "official",
+      "accessedAt": "2026-12-10"
+    },
+    {
+      "claimId": "in138-art35",
+      "claimText": "IN PRES/INSS 138/2022, art. 35, I: vedada oferta de consignado a partir de 30 dias do cadastro do telefone no 'Não Me Perturbe', por tempo indeterminado; II: vedado marketing ativo por qualquer meio (SMS, ligação, mensagens) antes de 180 dias da DDB; parágrafo único: assédio comercial punido nos termos do art. 36.",
+      "sourceOrganization": "Instituto Nacional do Seguro Social",
+      "sourceTitle": "Instrução Normativa PRES/INSS nº 138/2022 — texto consolidado",
+      "sourceLocation": "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/instrucao-normativa/2022/in138pres-inss-alterada19-5-2026.pdf",
+      "sourceType": "official",
+      "accessedAt": "2026-12-10"
     }
   ]
 }
