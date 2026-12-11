@@ -1,0 +1,77 @@
+{
+  "articleSlug": "alienacao-fiduciaria",
+  "claims": [
+    {
+      "claimId": "cc-1361-1362",
+      "claimText": "CC art. 1.361: propriedade fiduciária é a propriedade resolúvel de coisa móvel infungível transferida ao credor com escopo de garantia; § 1º registro no RTD ou, para veículos, na repartição de licenciamento com anotação no certificado de registro; § 2º desdobramento da posse, devedor possuidor direto. Art. 1.362: contrato contém total da dívida ou estimativa, prazo, taxa de juros se houver e descrição da coisa.",
+      "sourceOrganization": "Câmara dos Deputados",
+      "sourceTitle": "Lei nº 10.406/2002 (Código Civil) — texto atualizado",
+      "sourceLocation": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "cc-1363-1368b",
+      "claimText": "CC art. 1.363: devedor pode usar a coisa, como depositário; art. 1.364: vencida e não paga, credor vende judicial ou extrajudicialmente, paga-se e entrega o saldo; art. 1.365: nula a cláusula que permite ao credor ficar com a coisa; art. 1.366: saldo devedor remanescente continua devido; art. 1.368: terceiro que paga sub-roga-se; art. 1.368-B: direito real de aquisição do fiduciante, cessionário ou sucessor.",
+      "sourceOrganization": "Câmara dos Deputados",
+      "sourceTitle": "Lei nº 10.406/2002 (Código Civil) — texto atualizado",
+      "sourceLocation": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "cc-hipoteca-penhor",
+      "claimText": "CC art. 1.419: no penhor, anticrese e hipoteca o bem fica sujeito por vínculo real; art. 1.431: penhor se constitui pela transferência da posse ao credor, e no penhor rural, industrial, mercantil e de veículos as coisas ficam com o devedor; art. 1.473: objetos de hipoteca (imóveis etc.).",
+      "sourceOrganization": "Câmara dos Deputados",
+      "sourceTitle": "Lei nº 10.406/2002 (Código Civil) — texto atualizado",
+      "sourceLocation": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "lei9514-22-23",
+      "claimText": "Lei 9.514, art. 22: alienação fiduciária de imóvel transfere ao credor a propriedade resolúvel; art. 23: constitui-se pelo registro no Registro de Imóveis; parágrafo/§ 1º desdobramento da posse; § 2º (Lei 14.620/2023) IPTU e taxas condominiais a cargo do fiduciante.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 9.514/1997 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l9514.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "lei9514-25",
+      "claimText": "Lei 9.514, art. 25: com o pagamento resolve-se a propriedade fiduciária; § 1º termo de quitação em 30 dias da liquidação; § 1º-A multa de 0,5% ao mês ou fração sobre o valor do contrato (Lei 14.711/2023); § 2º cartório cancela o registro à vista do termo.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 9.514/1997 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l9514.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "lei9514-26-29",
+      "claimText": "Lei 9.514, art. 26: vencida e não paga a dívida, intimação pelo registro de imóveis para pagar em 15 dias e consolidação; art. 29: fiduciante transmite direitos com anuência expressa do fiduciário, adquirente assume obrigações.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 9.514/1997 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l9514.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "dl911-2-3-8b",
+      "claimText": "DL 911/1969, art. 2º: no inadimplemento, credor pode vender a coisa e entregar o saldo com prestação de contas; art. 3º: busca e apreensão liminar comprovada a mora; art. 8º-B (Lei 14.711/2023): consolidação no cartório de títulos e documentos, se houver cláusula em destaque.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Decreto-Lei nº 911/1969 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del0911.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "lacuna-baixa-veiculo",
+      "claimText": "Lacuna declarada: nas leis lidas (CC e DL 911) não há prazo para o credor pedir a retirada da anotação do veículo após a quitação, ao contrário do imóvel (Lei 9.514, art. 25).",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Decreto-Lei nº 911/1969 e Código Civil",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del0911.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    }
+  ]
+}

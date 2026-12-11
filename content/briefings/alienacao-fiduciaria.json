@@ -1,0 +1,213 @@
+{
+  "proposedTitle": "Alienação fiduciária: o que é, o que significa no documento e quando sai",
+  "primaryIntent": "alienação fiduciária",
+  "secondaryIntents": [
+    "alienação fiduciária o que significa",
+    "alienação fiduciária no documento do carro",
+    "alienação fiduciária como tirar",
+    "alienação fiduciária quando sai do documento",
+    "alienação fiduciária imóvel"
+  ],
+  "targetReader": "Quem viu 'alienação fiduciária' no documento do carro, na matrícula ou no contrato e quer entender o que significa e quando sai",
+  "readerSituation": "Pesquisa SerpApi de 11/12/2026 (celular, São Paulo); Planejador de palavras-chave: 60.500 buscas/mês; pedido do Renato em 11/12/2026 ('Pode criar próximos artigos').",
+  "centralQuestion": "O que é a alienação fiduciária, o que ela muda para quem usa o bem e quando ela acaba?",
+  "uniqueAngle": "Página conceito sem marca, só com a lei (CC, DL 911, Lei 9.514): móvel x imóvel em tabela, o que pode e não pode fazer, quando sai (30 dias e multa no imóvel; lacuna declarada no veículo) e diferença para hipoteca e penhor; ritos de atraso só por link",
+  "originalContribution": [
+    "Tabela móvel x imóvel com base legal",
+    "Tabela alienação x hipoteca x penhor",
+    "Lacuna declarada sobre prazo de baixa no veículo"
+  ],
+  "primarySources": [
+    "Código Civil arts. 1.361 a 1.368-B, 1.419, 1.431, 1.473",
+    "Lei 9.514/1997 arts. 22, 23, 25, 26, 29",
+    "Decreto-Lei 911/1969 arts. 2º, 3º, 8º-B"
+  ],
+  "supportingSources": [],
+  "contentArchetype": "guide",
+  "proposedStructure": [],
+  "uniqueExamples": [],
+  "proposedVisuals": [
+    "QuickSummary",
+    "WarningBox",
+    "ChecklistBox",
+    "WhatCanChange"
+  ],
+  "publicationDecision": "create",
+  "pagesThatMayCompete": [
+    "/emprestimos/emprestimo-com-garantia/",
+    "/emprestimos/leilao-extrajudicial-imovel-em-garantia/",
+    "/emprestimos/financiamento-de-veiculo/",
+    "/emprestimos/emprestimo-com-garantia-de-veiculo/"
+  ],
+  "informationThatMustNotBeRepeated": [
+    "Ritos de cobrança e prazos do leilão (link)",
+    "Busca e apreensão em detalhe (link)",
+    "Garantia da propriedade superveniente (link para emprestimo-com-garantia)"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "alienação fiduciária",
+      "data": "2026-12-11",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "alienação fiduciária o que significa",
+        "alienação fiduciária o que significa no documento do carro",
+        "alienação fiduciária o que é veículo",
+        "alienação fiduciária no documento do carro",
+        "alienação fiduciária imóvel",
+        "alienação fiduciária carro",
+        "alienação fiduciária fgts",
+        "alienação fiduciária espécies de contratos obrigações direito civil",
+        "alienação fiduciária superveniente",
+        "alienação fiduciária como tirar",
+        "alienação fiduciária detran",
+        "alienação fiduciária em garantia",
+        "alienação fiduciária como tirar do documento",
+        "alienação fiduciária quando sai do documento",
+        "alienação fiduciária no documento da moto"
+      ],
+      "pessoasTambemPerguntam": [
+        "Como faço para tirar a alienação fiduciária?",
+        "O que acontece se não pagar alienação fiduciária?",
+        "Quanto tempo dura uma alienação fiduciária?",
+        "É possível transferir veículo com alienação fiduciária?"
+      ],
+      "outrasPesquisas": [],
+      "visaoDeIA": {
+        "texto": "Alienação fiduciária é um tipo de garantia em que você mantém o uso de um bem (como carro ou imóvel) enquanto paga uma dívida, mas a propriedade temporária fica com o credor (geralmente um banco) até a quitação total. Como funciona no Brasil Posse x propriedade: Você fica com a posse direta (usa o bem, mora ou roda com ele), enquanto o credor detém a propriedade resolúvel como garantia. Onde é comum: Financiamentos de veículos (Decreto-Lei nº 911/1969), financiamentos imobiliários e empréstimos com garantia (Lei nº 9.514/1997 e Código Civil). Quitação: Pagou tudo, a garantia é baixada e a propriedade plena volta para o seu nome. Inadimplência: Em caso de atraso e não pagamento, o credor pode executar a garantia (retomar ou levar o bem a leilão conforme a lei e o contrato) para abater a dívida. Se sobrar valor após quitar tudo, a diferença volta para você; se faltar, o saldo residual ainda pode ser cobrado. Para entender os detalhes legais e práticos, veja o guia do Tribunal de Justiça do Distrito Federal e dos Territórios ou o texto da Lei nº 9.514/1997 no Planalto. Se você quiser ver o passo a passo ou as regras específicas, me diga: Tipo de bem (carro, imóvel ou outro) Sua situação (vai financiar, já está pagando, quitou ou está com parcelas atrasadas) Assim eu foco exatamente no que você precisa agora.",
+        "fontes": [
+          {
+            "fonte": "www.tjdft.jus.br",
+            "link": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/alienacao-fiduciaria"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=30&v=Oh7QgKqRFW8"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/meubc/faqs/p/o-que-e-alienacao-fiduciaria"
+          },
+          {
+            "fonte": "www.santander.com.br",
+            "link": "https://www.santander.com.br/blog/para-voce/alienacao-fiduciaria-o-que-e/"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=bu5rhL3c0rM"
+          },
+          {
+            "fonte": "Instagram",
+            "link": "https://www.instagram.com/reel/DLVikReyr_5/?hl=pt-br"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=18&v=C-wgEgDLIO4"
+          },
+          {
+            "fonte": "www.planalto.gov.br",
+            "link": "https://www.planalto.gov.br/ccivil_03/leis/l9514.htm"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Artigo – Migalhas - Alienação fiduciária em garantia de bens imóveis como instrumento de fomento às operações imobiliárias e economia – Por Suzana Camponez Portari Rodrigues - Irib",
+          "link": "https://www.irib.org.br/noticias-exclusivas/artigo-migalhas-alienacao-fiduciaria-em-garantia-de-bens-imoveis-como-instrumento-de-fomento-as-operacoes-imobiliarias-e-economia-por-suzana-camponez-portari-rodrigues/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "A Alienação Fiduciária como Garantia de Bens Imóveis",
+          "link": "https://www.jusbrasil.com.br/artigos/a-alienacao-fiduciaria-como-garantia-de-bens-imoveis/1633295147"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Alienação fiduciária: o que é e como funciona?",
+          "link": "https://rnvconsultoria.com.br/alienacao-fiduciaria-o-que-e-e-como-funciona/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Alienação Fiduciária: Fundamentos e Implicações Práticas",
+          "link": "https://legale.com.br/blog/alienacao-fiduciaria-fundamentos-e-implicacoes-praticas/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Alienação fiduciária: quais cuidados tomar antes de assinar?",
+          "link": "https://codecorocha.com.br/alienacao-fiduciaria/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "O Que É Alienação Fiduciária E Como Ela Funciona Na Busca e Apreensão",
+          "link": "https://e-diariooficial.com/o-que-e-alienacao-fiduciaria/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Características da alienação fiduciária de bens móveis - Guazelli Advocacia",
+          "link": "https://www.guazelliadvocacia.com.br/caracteristicas-da-alienacao-fiduciaria-de-bens-moveis/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "O que é alienação fiduciária: saiba dos riscos e vantagens - Blog do Agi",
+          "link": "https://blog.agibank.com.br/o-que-e-alienacao-fiduciaria/"
+        }
+      ],
+      "mapa": []
+    }
+  ],
+  "serpNotes": {
+    "formato": "Texto (artigos jurídicos, blogs) com bloco de vídeos; sem mapa.",
+    "visaoDeIA": "Definição em uma frase (uso fica com você, propriedade temporária com o credor), lista posse x propriedade e onde é comum (DL 911, Lei 9.514), indicação de fontes. Cita TJDFT (Direito Fácil), YouTube (3), Banco Central (FAQ), Santander, Instagram e Planalto (Lei 9.514).",
+    "concorrentes": "Fracos para o leitor comum: Irib/Migalhas e Jusbrasil (artigos técnicos), consultoria, blogs de advocacia, site de diário oficial privado e blog de banco; nenhum responde 'quando sai do documento' com a lei."
+  },
+  "serpImpact": [
+    {
+      "dado": "Visão de IA (definição em uma frase, posse x propriedade)",
+      "efeito": "Lead com a definição direta e a seção 'O que significa, na lei' (CC art. 1.361)."
+    },
+    {
+      "dado": "Autocompletar 'o que significa', 'no documento do carro', 'o que é veículo', 'carro', 'moto', 'detran'",
+      "efeito": "Tabela móvel x imóvel e FAQ do documento do carro (CC art. 1.361, § 1º)."
+    },
+    {
+      "dado": "Autocompletar 'como tirar', 'como tirar do documento', 'quando sai do documento'; PAA 'Como faço para tirar...' e 'Quanto tempo dura...'",
+      "efeito": "Seção 'Quando sai do documento' (Lei 9.514 art. 25; lacuna declarada no veículo) e duas FAQs."
+    },
+    {
+      "dado": "PAA 'O que acontece se não pagar...'",
+      "efeito": "Seção curta com CC arts. 1.364 a 1.366 e links para os ritos."
+    },
+    {
+      "dado": "PAA 'É possível transferir veículo...'",
+      "efeito": "Seção 'O que você pode e não pode fazer' e FAQ (Lei 9.514 art. 29; CC art. 1.368-B)."
+    },
+    {
+      "dado": "Autocompletar 'imóvel', 'em garantia'",
+      "efeito": "Tabela e link para financiamento imobiliário e empréstimo com garantia."
+    },
+    {
+      "dado": "Autocompletar 'superveniente'",
+      "efeito": "Link para emprestimo-com-garantia, que já explica (Lei 9.514 art. 22, § 3º)."
+    },
+    {
+      "dado": "Autocompletar 'fgts'",
+      "efeito": "FAQ com link para usar-fgts-para-comprar-imovel."
+    },
+    {
+      "dado": "Autocompletar 'espécies de contratos obrigações direito civil'",
+      "efeito": "Não entrou: busca de estudante de Direito, fora do público."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-11",
+      "tipo": "criação com pesquisa (pedido do Renato: 'Pode criar próximos artigos')",
+      "mudancas": [
+        "Artigo novo de conceito, com CC, DL 911 e Lei 9.514",
+        "Lacuna declarada: prazo de baixa da anotação no veículo"
+      ],
+      "tituloDescricao": "novo"
+    }
+  ]
+}
