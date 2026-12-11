@@ -1,0 +1,104 @@
+{
+  "articleSlug": "financiamento-imobiliario",
+  "claims": [
+    {
+      "claimId": "res4676-definicoes",
+      "claimText": "Res. CMN 4.676, art. 1º-A, XI: cota de crédito é a razão entre o valor nominal da operação (principal e despesas acessórias) e o valor de avaliação do imóvel na contratação; arts. 3º e 4º: SFH (Lei 4.380/1964) destina-se à casa própria, especialmente para menor renda; SFI (Lei 9.514/1997) financiamento imobiliário em geral.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução nº 4.676/2018 — texto consolidado (versão 17, com alterações até a Res. CMN 5.255/2025)",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4676",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "res4676-cota",
+      "claimText": "Res. CMN 4.676, art. 6º: cota de crédito até 80% no financiamento a pessoa natural para aquisição ou construção de imóvel residencial; até 90% com SAC ou Sacre (§ 1º); 60% no home equity.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução nº 4.676/2018 — texto consolidado (versão 17, com alterações até a Res. CMN 5.255/2025)",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4676",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "res4676-garantia-liberacao",
+      "claimText": "Res. CMN 4.676, art. 7º, I: garantias admitidas (alienação fiduciária do imóvel, de outro imóvel, hipoteca, cessões e caução); art. 9º: liberação dos recursos na aquisição só após constituição das garantias.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução nº 4.676/2018 — texto consolidado (versão 17, com alterações até a Res. CMN 5.255/2025)",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4676",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "res4676-analise",
+      "claimText": "Res. CMN 4.676, art. 11: considerar empréstimos prévios no SFN; avaliação do imóvel por profissional sem vínculo com a área de crédito; comprometimento de renda com outras obrigações e mínimo existencial, apurado pelo maior encargo mensal; informações da instituição, do SCR e de bancos de dados.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução nº 4.676/2018 — texto consolidado (versão 17, com alterações até a Res. CMN 5.255/2025)",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4676",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "res4676-sfh",
+      "claimText": "Res. CMN 4.676, art. 13: SFH com limite de valor de avaliação do imóvel de R$ 2.250.000,00 (redação da Res. CMN 5.255/2025) e custo efetivo máximo de 12% a.a.; § 2º exclui seguros de morte e invalidez, danos físicos e responsabilidade do construtor e as tarifas dos arts. 8º-A e 14. Res. CMN 5.255/2025 altera outras regras a partir de 1º/1/2027.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução nº 4.676/2018 — texto consolidado (versão 17, com alterações até a Res. CMN 5.255/2025)",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4676",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "res4676-custos",
+      "claimText": "Res. CMN 4.676: art. 5º, IV cobertura securitária exigida; § 1º atualização por índice de preços ou remuneração básica da poupança; art. 8º-A tarifa de avaliação limitada aos custos, com anuência e informação prévia do valor máximo; art. 14, II tarifa mensal de administração no SFH até R$ 25,00.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução nº 4.676/2018 — texto consolidado (versão 17, com alterações até a Res. CMN 5.255/2025)",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4676",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "lei9514-af",
+      "claimText": "Lei 9.514/1997: art. 22 alienação fiduciária transfere ao credor a propriedade resolúvel do imóvel com escopo de garantia; art. 25, § 1º termo de quitação em 30 dias e § 1º-A multa de 0,5% ao mês sobre o valor do contrato; art. 26, § 1º intimação pelo Registro de Imóveis para pagar em 15 dias e consolidação da propriedade.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 9.514/1997 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l9514.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "lei4380",
+      "claimText": "Lei 4.380/1964 institui o Sistema Financeiro da Habitação.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 4.380/1964",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l4380.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "res4881-cet",
+      "claimText": "Res. CMN 4.881/2020, art. 3º: CET abrange juros, tarifas, tributos, seguros e outras despesas.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução CMN nº 4.881/2020",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4881",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "res5057-portabilidade",
+      "claimText": "Res. CMN 5.057/2022, art. 6º: valor e prazo na proponente não podem superar saldo devedor e prazo remanescente.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução CMN nº 5.057/2022",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5057",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "cdc-52-2",
+      "claimText": "CDC, art. 52, § 2º: liquidação antecipada, total ou parcial, com redução proporcional dos juros e acréscimos.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 8.078/1990 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    }
+  ]
+}

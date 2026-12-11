@@ -1040,5 +1040,20 @@
       "/organizacao-financeira/carne-e-crediario-de-loja/",
       "/juros-e-cet/parcelado-sem-juros-vale-a-pena/"
     ]
+  },
+  "alienação fiduciária": {
+    "canonicalOwner": "/emprestimos/alienacao-fiduciaria/",
+    "supportingPages": [
+      "/emprestimos/emprestimo-com-garantia/",
+      "/emprestimos/leilao-extrajudicial-imovel-em-garantia/",
+      "/emprestimos/financiamento-de-veiculo/"
+    ]
+  },
+  "financiamento imobiliário": {
+    "canonicalOwner": "/emprestimos/financiamento-imobiliario/",
+    "supportingPages": [
+      "/calculadoras/financiamento-imobiliario/",
+      "/organizacao-financeira/quanto-da-renda-comprometer-financiamento-imovel/"
+    ]
   }
 }

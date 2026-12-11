@@ -1,0 +1,222 @@
+{
+  "proposedTitle": "Financiamento imobiliário: como funciona, regras do Banco Central e o que conferir",
+  "primaryIntent": "financiamento imobiliário",
+  "secondaryIntents": [
+    "financiamento imobiliário como funciona",
+    "financiamento imobiliário sem entrada",
+    "renda mínima para financiar imóvel",
+    "diferença entre SFH e SFI"
+  ],
+  "targetReader": "Quem vai comprar ou construir imóvel com financiamento e quer entender as regras antes de procurar a instituição",
+  "readerSituation": "Pesquisa SerpApi de 11/12/2026 (celular, São Paulo); pedido do Renato em 11/12/2026 ('Pode criar próximos artigos'); volume do Planejador (Supermetrics): 'financiamento imobiliário' 14.800/mês.",
+  "centralQuestion": "Como funciona o financiamento imobiliário e quais regras oficiais limitam o que a instituição pode fazer?",
+  "uniqueAngle": "Sem marcas: a Res. CMN 4.676 consolidada (cota de 80%/90%, SFH até R$ 2,25 mi e 12% a.a., análise com mínimo existencial, tarifas permitidas) e a Lei 9.514 (garantia, quitação em 30 dias)",
+  "originalContribution": [
+    "Tabela de cotas máximas por operação",
+    "Tabela SFH x SFI com fonte",
+    "Checklist do contrato"
+  ],
+  "primarySources": [
+    "Res. CMN 4.676/2018 consolidada (v17)",
+    "Lei 9.514/1997",
+    "Lei 4.380/1964"
+  ],
+  "supportingSources": [
+    "Res. CMN 4.881/2020",
+    "Res. CMN 5.057/2022",
+    "CDC art. 52"
+  ],
+  "contentArchetype": "guide",
+  "proposedStructure": [],
+  "uniqueExamples": [],
+  "proposedVisuals": [
+    "QuickSummary",
+    "WarningBox",
+    "ChecklistBox",
+    "SafetyAlert",
+    "WhatCanChange",
+    "ToolCallout"
+  ],
+  "publicationDecision": "create",
+  "pagesThatMayCompete": [
+    "/organizacao-financeira/quanto-da-renda-comprometer-financiamento-imovel/",
+    "/calculadoras/financiamento-imobiliario/",
+    "/emprestimos/usar-fgts-para-comprar-imovel/",
+    "/emprestimos/minha-casa-minha-vida/",
+    "/emprestimos/diferenca-entre-emprestimo-e-financiamento/"
+  ],
+  "informationThatMustNotBeRepeated": [
+    "Comprometimento de renda em detalhe (link)",
+    "Rito do leilão (link)",
+    "Regras do FGTS (link)",
+    "Regras do MCMV (link)",
+    "Price x SAC em detalhe (link)"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "financiamento imobiliário como funciona (autocompletar: financiamento imobiliário)",
+      "data": "2026-12-11",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "financiamento imobiliário caixa",
+        "financiamento imobiliário santander",
+        "financiamento imobiliário banco do brasil",
+        "financiamento imobiliário bradesco",
+        "financiamento imobiliário banco inter vale a pena",
+        "financiamento imobiliário itau",
+        "financiamento imobiliário caixa simulador",
+        "financiamento imobiliário simulador",
+        "financiamento imobiliário santander portal do cliente",
+        "financiamento imobiliário sem entrada",
+        "financiamento imobiliário sicredi",
+        "financiamento imobiliário caixa taxa de juros",
+        "financiamento imobiliário sicoob",
+        "financiamento imobiliário inter",
+        "financiamento imobiliário minha casa minha vida"
+      ],
+      "pessoasTambemPerguntam": [
+        "Quanto fica R$ 300.000 financiado pela Caixa?",
+        "Qual é o melhor banco para financiar imóveis?",
+        "O que a Caixa reprova no financiamento?",
+        "Qual a renda mínima para financiar um imóvel de 150 mil?"
+      ],
+      "outrasPesquisas": [],
+      "visaoDeIA": {
+        "texto": "No Brasil, o crédito imobiliário é uma linha de empréstimo de longo prazo — geralmente de 10 a 35 anos — usada para comprar, construir ou reformar imóveis, em que o próprio bem fica alienado ao banco como garantia até a quitação da dívida. Na prática, a instituição financeira paga o valor acordado ao vendedor e você devolve esse dinheiro em parcelas mensais com juros e encargos. Principais regras e exigências Entrada e limite de renda: Costuma-se exigir entrada (em geral a partir de 10% a 20% do valor do imóvel, dependendo da linha e do perfil) e que a parcela não passe de 30% da renda bruta familiar. É possível somar renda com cônjuge ou familiares. Histórico de crédito e imóvel: O banco avalia seu score, histórico de pagamentos (sem restrições graves no CPF) e a documentação/vistoria do imóvel. Sistemas mais comuns: O SFH (Sistema Financeiro da Habitação) permite uso de FGTS e tem regras mais padronizadas, enquanto o SFI (Sistema de Financiamento Imobiliário) tem condições mais flexíveis e costuma atender imóveis de maior valor ou operações específicas. Amortização (SAC x Price): Na Tabela SAC, as parcelas começam maiores e caem ao longo do tempo. Na Tabela Price, as parcelas tendem a ser mais constantes/previsíveis, com maior peso dos juros no início. Custos extras: Além dos juros e seguros obrigatórios, entram despesas como avaliação do imóvel, ITBI e registro em cartório. Passo a passo do processo Simulação e escolha: Você simula prazos, parcelas e taxas em bancos e plataformas — como o Financiamento Imobiliário Itaú ou o guia de crédito imobiliário do QuintoAndar — para comparar condições. Análise de crédito: A instituição verifica sua renda, documentos e capacidade de pagamento. Avaliação e análise jurídica: O banco vistoria o imóvel e checa a regularidade docume",
+        "fontes": [
+          {
+            "fonte": "Serasa",
+            "link": "https://www.serasa.com.br/score/blog/o-que-e-credito-imobiliario/"
+          },
+          {
+            "fonte": "Direcional Engenharia",
+            "link": "https://www.direcional.com.br/blog/financas/credito-imobiliario/"
+          },
+          {
+            "fonte": "QuintoAndar",
+            "link": "https://www.quintoandar.com.br/guias/como-comprar/credito-imobiliario/"
+          },
+          {
+            "fonte": "Cyrela",
+            "link": "https://www.cyrela.com.br/central-de-ajuda/financiamento-e-credito/o-que-e-credito-imobiliario-e-como-funciona"
+          },
+          {
+            "fonte": "Itau",
+            "link": "https://www.itau.com.br/emprestimos-financiamentos/credito-imobiliario"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=vSiKNiK4ans"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/shorts/rBRrbIjgdxY"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Financiamento imobiliário: o que você precisa saber antes de comprar um imóvel",
+          "link": "https://www.santamerica.com.br/noticias/blog-42/imobiliaria-51/financiamento-imobiliario--o-que-voce-precisa-saber-antes-de-comprar-um-imovel-615"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Como funciona um financiamento de imóvel? [Guia completo]",
+          "link": "https://sousaandrade.com.br/como-funciona-financiamento-de-imovel/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Confira como funciona O financiamento imobiliário na Caixa",
+          "link": "https://www.7lm.com.br/blog/como-funciona-financiamento-imobiliario-na-caixa"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Financiamento imobiliário: o que é e como funciona na prática",
+          "link": "https://habitec.com.br/blog/financiamento-imobiliario-o-que-e-e-como-funciona-na-pratica"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Crédito imobiliário: o que é, como funciona e para que serve",
+          "link": "https://www.embraplan.com.br/blog/credito-imobiliario-para-que-serve/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Financiamento Habitacional: O que é e como funciona?",
+          "link": "https://www.onwe.com.br/blog/financiamento-habitacional-o-que-e-e-como-funciona"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Guia do financiamento imobiliário: tudo o que você precisa saber para comprar seu imóvel",
+          "link": "https://www.credipronto.com.br/financiamento-imobiliario-guia/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "#CibracoExplica: como funciona o financiamento imobiliário?",
+          "link": "https://cibraco.com.br/blog/mercado-imobiliario/cibracoexplica-como-funciona-o-financiamento-imobiliario/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "O que é um financiamento imobiliário?",
+          "link": "https://www.infomoney.com.br/solucoes-financeiras/credito-imobiliario/financiamento-imobiliario/"
+        }
+      ],
+      "mapa": []
+    }
+  ],
+  "serpNotes": {
+    "formato": "Texto (blogs de imobiliárias, construtoras e correspondentes, InfoMoney na 9ª posição); vídeos citados na visão de IA; sem mapa.",
+    "visaoDeIA": "Definição em um parágrafo (prazo de 10 a 35 anos, imóvel alienado como garantia, banco paga o vendedor), lista de regras e exigências (entrada de 10% a 20%, parcela até 30% da renda, score), passo a passo e vídeo. Cita Serasa, Direcional, QuintoAndar, Cyrela, Itaú e YouTube (2); nenhuma fonte oficial.",
+    "concorrentes": "Fracos: imobiliárias e construtoras regionais (Santamérica, Sousa Andrade, 7LM, Habitec, Embraplan, Onwe, Cibraco), correspondente (Credipronto), InfoMoney; ninguém cita a Res. CMN 4.676."
+  },
+  "serpImpact": [
+    {
+      "dado": "Visão de IA: definição e passo a passo",
+      "efeito": "Lead com a definição direta e a fonte oficial; seção 'passo a passo' com arts. 9º e 11 da Res. 4.676 e art. 25 da Lei 9.514."
+    },
+    {
+      "dado": "Visão de IA: entrada de 10% a 20%",
+      "efeito": "Substituído pela regra oficial (cota máxima 80%/90%, art. 6º) e FAQ 'Quanto de entrada'."
+    },
+    {
+      "dado": "Visão de IA: parcela até 30% da renda",
+      "efeito": "Não entrou como regra: a resolução não fixa percentual (lacuna declarada); link para a página de comprometimento de renda."
+    },
+    {
+      "dado": "PAA 'Qual a renda mínima para financiar um imóvel de 150 mil?'",
+      "efeito": "FAQ sem número: não há renda mínima na regra; análise pelo art. 11."
+    },
+    {
+      "dado": "Autocompletar 'sem entrada'",
+      "efeito": "FAQ com o limite de 80%/90% e menção ao subsídio do MCMV."
+    },
+    {
+      "dado": "Autocompletar 'simulador', 'caixa simulador'",
+      "efeito": "ToolCallout do simulador do site."
+    },
+    {
+      "dado": "Autocompletar 'minha casa minha vida'",
+      "efeito": "Link para a página do MCMV."
+    },
+    {
+      "dado": "PAA 'Quanto fica R$ 300.000 financiado pela Caixa?'",
+      "efeito": "Não entrou: conta individual com marca; o simulador responde."
+    },
+    {
+      "dado": "PAA 'Qual é o melhor banco para financiar imóveis?', 'O que a Caixa reprova?'; autocompletar com bancos (Caixa, Santander, BB, Bradesco, Inter, Itaú, Sicredi, Sicoob) e 'taxa de juros'",
+      "efeito": "Não entraram: marca, recomendação e taxa de cada instituição."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-11",
+      "tipo": "criação com pesquisa (pedido do Renato: 'Pode criar próximos artigos')",
+      "mudancas": [
+        "Artigo novo com a Res. CMN 4.676 consolidada e a Lei 9.514",
+        "Lacuna declarada: percentual de renda não é fixado pela regra"
+      ],
+      "tituloDescricao": "novo"
+    }
+  ]
+}

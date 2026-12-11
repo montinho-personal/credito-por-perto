@@ -32,6 +32,8 @@ export const HUB_GROUPS: Record<CategoryId, readonly HubGroup[]> = {
         "emprestimo-pessoal",
         "emprestimo-consignado",
         "emprestimo-com-garantia",
+        "alienacao-fiduciaria",
+        "financiamento-imobiliario",
         "emprestimo-com-garantia-de-veiculo",
         "emprestimo-com-garantia-de-celular",
         "antecipacao-saque-aniversario-fgts",
