@@ -28,8 +28,12 @@
     "Como enviar com segurança",
     "FAQ"
   ],
-  "uniqueExamples": ["Lógica 'comprova vs movimenta'"],
-  "proposedVisuals": ["Tabela de documentos"],
+  "uniqueExamples": [
+    "Lógica 'comprova vs movimenta'"
+  ],
+  "proposedVisuals": [
+    "Tabela de documentos"
+  ],
   "pagesThatMayCompete": [
     "/credito-seguro/como-identificar-golpes-de-emprestimo/",
     "/emprestimos/emprestimo-pessoal/"
@@ -38,5 +42,179 @@
     "Roteiros completos de golpe (links)",
     "Comprovação de renda por perfil (links para autônomo/MEI)"
   ],
-  "publicationDecision": "create"
+  "publicationDecision": "create",
+  "serpEvidence": [
+    {
+      "busca": "documentos para empréstimo",
+      "data": "2026-12-11",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "documentos para empréstimo consignado caixa",
+        "documentos para empréstimo com garantia de imóvel",
+        "documentos para empréstimo consignado",
+        "documentos para empréstimo consignado bradesco",
+        "documentos para empréstimo caixa",
+        "documentos para empréstimo pessoal",
+        "documentos para empréstimo crefisa",
+        "documentos para emprestimo banco do povo",
+        "documentos para emprestimo reforma caixa",
+        "documentos para emprestimo rural",
+        "documentos para emprestimo mei",
+        "documentos para emprestimo consignado inss",
+        "documentos para emprestimo clt",
+        "documentos para emprestimo bndes",
+        "documentos para emprestimo imobiliario"
+      ],
+      "pessoasTambemPerguntam": [
+        "Qual banco libera empréstimo rápido e fácil?",
+        "O que me impede de fazer um empréstimo consignado?",
+        "O que é preciso para ser aprovado no empréstimo?",
+        "Como fazer um documento de empréstimo?"
+      ],
+      "outrasPesquisas": [],
+      "visaoDeIA": {
+        "texto": "Para fazer um empréstimo pessoal comum, você geralmente precisa de documento de identidade com foto (RG ou CNH), CPF regularizado, comprovante de residência atualizado e comprovante de renda. A lista exata muda conforme o tipo de crédito e o seu perfil: Documentos básicos (empréstimo pessoal) Identificação: RG ou CNH válida (física ou digital). CPF: em situação regular. Comprovante de residência: conta de água, luz, internet ou telefone recente (geralmente dos últimos 60 a 90 dias). Comprovante de renda: últimos holerites/contracheques, extratos bancários, declaração de Imposto de Renda ou comprovante de benefício (como INSS). Documentos extras por modalidade Com garantia de imóvel: matrícula atualizada do imóvel, capa do IPTU e, muitas vezes, certidão de estado civil (ou dados do cônjuge). Com garantia de veículo: documento do veículo (CRV/CRLV). Para empresas / MEI: cartão CNPJ, contrato social ou CCMEI, comprovante de endereço do negócio, documentos dos sócios e comprovantes de faturamento (como extratos, notas fiscais ou declaração do Simples Nacional/IR). Na maioria dos bancos e plataformas digitais, você consegue enviar fotos ou PDFs desses arquivos direto pelo aplicativo ou site. Se você quiser uma lista mais exata, me diga: Tipo de empréstimo (pessoal, consignado, com garantia ou para empresa) Seu perfil de renda (CLT, autônomo, aposentado, MEI ou sócio) Assim consigo apontar quais comprovantes costumam ser exigidos no seu caso.",
+        "fontes": [
+          {
+            "fonte": "Serasa",
+            "link": "https://www.serasa.com.br/credito/blog/emprestimo-o-que-e-como-fazer/"
+          },
+          {
+            "fonte": "Agência de Notícias da Indústria",
+            "link": "https://noticias.portaldaindustria.com.br/noticias/economia/emprestimo-bancario-quais-documentos-as-empresas-precisam-apresentar/"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=VvMvW4MuF7Y"
+          },
+          {
+            "fonte": "www.santander.com.br",
+            "link": "https://www.santander.com.br/blog/para-voce/como-fazer-um-emprestimo/"
+          },
+          {
+            "fonte": "Mercado Pago",
+            "link": "https://www.mercadopago.com.br/blog/documentos-necessarios-emprestimo-pessoal"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/shorts/RVBrOpPnZfs"
+          },
+          {
+            "fonte": "Facebook",
+            "link": "https://www.facebook.com/creditasbr/videos/como-solicitar-um-empr%C3%A9stimo-quais-documentos-s%C3%A3o-necess%C3%A1rios-vai-pedir-um-empr%C3%A9/27353777724272214/"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/shorts/PDIxu-m5rPg"
+          },
+          {
+            "fonte": "Banco Bari",
+            "link": "https://bancobari.com.br/blog/documentos-contratar-credito-garantia-imovel"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=YdaLrzdwqCQ"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/shorts/dgeuLmtB8EI"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Quais Documentos São Necessários para Financiamento?",
+          "link": "https://morata.adv.br/servicos/quais-documentos-sao-necessarios-para-financiamento/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Documentos necessários para pedir empréstimo: confira o guia completo",
+          "link": "https://plusdin.com.br/documentos-necessarios-para-pedir-emprestimo/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Quais documentos necessários para o processo de financiamento bancário (Repasse)?",
+          "link": "https://meuportal.jeronimodaveiga.com.br/hc/pt-br/articles/28004677602964-Quais-documentos-necess%C3%A1rios-para-o-processo-de-financiamento-banc%C3%A1rio-Repasse"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Quais os documentos necessários para empréstimo consignado?",
+          "link": "https://cotecompare.com.br/blog/quais-os-documentos-necessarios-para-emprestimo-consignado/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "https://intranet.iel.unicamp.br/cedae/default.php?...",
+          "link": "https://intranet.iel.unicamp.br/cedae/default.php?view=empdoc"
+        },
+        {
+          "posicao": 6,
+          "titulo": "http://www.camara.gov.br/internet/agencia/materias...",
+          "link": "http://www.camara.gov.br/internet/agencia/materias.asp?pk=74350"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Documentos para financiamento: checklist completa",
+          "link": "https://www.meuportalfinanceiro.com.br/documentos-para-financiamento-checklist/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Creditas",
+          "link": "https://app.creditas.com/emprestimo/auto/documentos/comprovante-de-identidade"
+        }
+      ],
+      "mapa": []
+    }
+  ],
+  "serpNotes": {
+    "formato": "Texto e muitos vídeos (YouTube na visão de IA); sem mapa. Orgânicos misturam financiamento imobiliário (repasse), blogs e até páginas fora do tema (Unicamp, Câmara antiga).",
+    "visaoDeIA": "Lista: identidade com foto, CPF regular, comprovante de residência (60 a 90 dias, sem fonte), comprovante de renda; extras por modalidade (imóvel, veículo, MEI). Cita Serasa, Agência da Indústria, Santander, Mercado Pago, Banco Bari, Facebook e 5 vídeos; nenhuma fonte oficial.",
+    "concorrentes": "Fracos: escritório de advocacia, Plusdin, construtora, comparador, Creditas, páginas fora do tema; ninguém explica a base da exigência (Circular 3.978)."
+  },
+  "serpImpact": [
+    {
+      "dado": "Visão de IA (lista básica)",
+      "efeito": "Seção 'Por que pedem esses documentos' com a Circular BCB 3.978 (nome, endereço, CPF e renda); prazo de 60 a 90 dias do comprovante não entrou (sem fonte)."
+    },
+    {
+      "dado": "Autocompletar 'consignado', 'consignado inss'",
+      "efeito": "Seção 'No consignado do INSS' (IN 138, art. 5º, II e IX) e FAQ."
+    },
+    {
+      "dado": "PAA 'O que é preciso para ser aprovado no empréstimo?'",
+      "efeito": "FAQ com a Circular 3.978 e link para análise de crédito."
+    },
+    {
+      "dado": "PAA 'Como fazer um documento de empréstimo?'",
+      "efeito": "FAQ com link para empréstimo entre amigos e parentes."
+    },
+    {
+      "dado": "Autocompletar 'pessoal', 'mei', 'clt', 'com garantia de imóvel', 'imobiliário'",
+      "efeito": "Já cobertos pela tabela (renda por perfil e documentos do bem) com links."
+    },
+    {
+      "dado": "PAA 'O que me impede de fazer um empréstimo consignado?'",
+      "efeito": "Não entrou aqui: é margem e regras do consignado (páginas próprias linkadas)."
+    },
+    {
+      "dado": "PAA 'Qual banco libera empréstimo rápido e fácil?'; autocompletar com Caixa, Bradesco, Crefisa, BNDES, Banco do Povo, rural, reforma Caixa",
+      "efeito": "Não entraram: marca, recomendação ou modalidade com página própria."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-11",
+      "tipo": "revisão com pesquisa (rotina diária, parte 4 da pauta)",
+      "mudancas": [
+        "Seção 'Por que pedem esses documentos' (Circular BCB 3.978, arts. 16 e 18; LGPD art. 6º)",
+        "Seção 'No consignado do INSS' (IN 138, art. 5º, II e IX)",
+        "FAQ do BC sobre golpes (28/03/2024) na lista vermelha",
+        "Frase 'nenhum funcionário pede senha' sem fonte reescrita",
+        "Três FAQs: aprovação, consignado INSS, contrato entre pessoas",
+        "Fontes genéricas (bcb.gov.br) trocadas pelos endereços dos normativos"
+      ],
+      "tituloDescricao": "sem mudança"
+    }
+  ]
 }

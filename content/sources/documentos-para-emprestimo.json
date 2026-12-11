@@ -3,21 +3,21 @@
   "claims": [
     {
       "claimId": "fraude-senha-codigo",
-      "claimText": "Instituições financeiras e o Banco Central orientam que funcionários legítimos nunca solicitam senhas, códigos de autenticação ou o cartão físico do cliente.",
+      "claimText": "FAQ do BC 'Medidas para evitar golpes envolvendo empréstimo' (atualizado em 28/03/2024): não fazer pagamento antecipado; desconfiar de ofertas que não façam as exigências comuns em outros bancos; contratar com instituição autorizada; desconfiar se a empresa não consultar SPC/Serasa; desconfiar de links e pedidos de atualização de cadastro por SMS, WhatsApp, e-mail e redes sociais.",
       "sourceOrganization": "Banco Central do Brasil",
-      "sourceTitle": "Orientações de segurança e prevenção a fraudes",
-      "sourceLocation": "https://www.bcb.gov.br",
+      "sourceTitle": "Perguntas e respostas — Medidas para evitar golpes envolvendo empréstimo",
+      "sourceLocation": "https://www.bcb.gov.br/meubc/faqs/p/medidas-para-evitar-golpes-envolvendo-emprestimo",
       "sourceType": "official",
-      "accessedAt": "2026-08-06"
+      "accessedAt": "2026-12-11"
     },
     {
       "claimId": "open-finance-dispensa",
       "claimText": "Mediante consentimento do cliente, o open finance permite compartilhar dados financeiros entre instituições, podendo substituir parte da documentação tradicional.",
       "sourceOrganization": "Banco Central do Brasil",
-      "sourceTitle": "Open Finance — compartilhamento consentido de dados",
-      "sourceLocation": "https://www.bcb.gov.br",
+      "sourceTitle": "Resolução Conjunta nº 1, de 4 de maio de 2020",
+      "sourceLocation": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/51028/Res_Conj_0001_v4_P.pdf",
       "sourceType": "official",
-      "accessedAt": "2026-08-06"
+      "accessedAt": "2026-12-11"
     },
     {
       "claimId": "registrato-conferencia",
@@ -26,7 +26,34 @@
       "sourceTitle": "Registrato",
       "sourceLocation": "https://registrato.bcb.gov.br",
       "sourceType": "official",
-      "accessedAt": "2026-08-06"
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "circ-3978-identificacao",
+      "claimText": "Circular BCB 3.978/2020, art. 16, § 2º, I: na identificação do cliente pessoa natural devem ser coletados, no mínimo, nome completo, endereço residencial e CPF, com verificação e validação; art. 18, § 1º: qualificação inclui informações para avaliar a capacidade financeira, incluindo a renda.",
+      "sourceOrganization": "Banco Central do Brasil",
+      "sourceTitle": "Circular nº 3.978, de 23/1/2020",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3978",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "lgpd-art6",
+      "claimText": "Lei 13.709/2018 (LGPD), art. 6º, I: finalidade (propósitos legítimos, específicos, explícitos e informados); III: necessidade (limitação ao mínimo necessário, dados pertinentes, proporcionais e não excessivos).",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 13.709/2018 (LGPD)",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "in138-art5-documentos",
+      "claimText": "IN PRES/INSS 138/2022 (consolidada), art. 5º, II: contrato assinado com reconhecimento biométrico, documento de identificação oficial válido e com foto, e CPF; IX (IN 207/2026): autorização do titular no Meu INSS por biometria com validação de vivacidade e correspondência facial.",
+      "sourceOrganization": "Instituto Nacional do Seguro Social",
+      "sourceTitle": "Instrução Normativa PRES/INSS nº 138/2022 — texto consolidado",
+      "sourceLocation": "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/instrucao-normativa/2022/in138pres-inss-alterada19-5-2026.pdf",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
     }
   ]
 }
