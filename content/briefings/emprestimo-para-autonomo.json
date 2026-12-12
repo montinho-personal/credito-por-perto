@@ -27,12 +27,222 @@
     "Cuidados do perfil",
     "FAQ"
   ],
-  "uniqueExamples": ["Renda pulverizada em três bancos vira renda invisível"],
-  "proposedVisuals": ["WhatCanChange"],
-  "pagesThatMayCompete": ["/emprestimos/emprestimo-para-mei/", "/emprestimos/emprestimo-pessoal/"],
+  "uniqueExamples": [
+    "Renda pulverizada em três bancos vira renda invisível"
+  ],
+  "proposedVisuals": [
+    "WhatCanChange"
+  ],
+  "pagesThatMayCompete": [
+    "/emprestimos/emprestimo-para-mei/",
+    "/emprestimos/emprestimo-pessoal/"
+  ],
   "informationThatMustNotBeRepeated": [
     "Linhas PJ e comparação PF vs PJ (ficam no guia do MEI)",
     "Explicação de modalidades (links para os guias próprios)"
   ],
-  "publicationDecision": "create"
+  "publicationDecision": "create",
+  "serpEvidence": [
+    {
+      "busca": "empréstimo para autônomo",
+      "data": "2026-12-12",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "empréstimo para autônomo negativado",
+        "empréstimo para autônomo liberado pelo governo",
+        "empréstimo para autônomo urgente",
+        "empréstimo para autônomo online",
+        "empréstimo para autônomo negativado liberado na hora",
+        "empréstimo para autônomo sem garantia",
+        "empréstimo para autônomo com restrição",
+        "empréstimo para autônomo negativado urgente",
+        "empréstimo para autônomo na hora",
+        "empréstimo para autônomo sem comprovação de renda",
+        "empréstimo para autônomo com score baixo",
+        "empréstimo para autônomo com restrição via pix",
+        "empréstimo para autônomo nubank",
+        "empréstimo para autonomo mei",
+        "empréstimo para autônomo negativado sem garantia"
+      ],
+      "pessoasTambemPerguntam": [
+        "Qual banco libera empréstimo para autônomo?",
+        "Como conseguir 2.000 reais urgentemente?",
+        "É possível obter um empréstimo de R$ 1500 para um autônomo negativado?",
+        "Como conseguir R$ 10.000 emprestado?"
+      ],
+      "outrasPesquisas": [
+        "Empréstimo para autônomo Nubank",
+        "Empréstimo para autônomo urgente",
+        "Empréstimo pessoal para autônomo no carnê",
+        "Empréstimo para autônomo liberado pelo governo",
+        "Qual o Banco que faz empréstimo para autônomo",
+        "Empréstimo para autônomo online",
+        "Empréstimo para autônomo com score baixo",
+        "Empréstimo para autônomo na hora",
+        "Empréstimo para autônomo com restrição",
+        "Empréstimo para autônomo MEI",
+        "Empréstimo para autônomo negativado urgente",
+        "Empréstimo para autônomo com restrição via Pix"
+      ],
+      "visaoDeIA": {
+        "texto": "Autônomos no Brasil podem contratar empréstimo pessoal, crédito com garantia, linhas para MEI ou antecipação de recebíveis, usando extratos bancários, recibos ou movimentação do Open Finance no lugar do holerite. Principais opções de crédito Empréstimo pessoal sem garantia: Liberação mais simples e rápida, geralmente com juros maiores por não exigir bem ou comprovante formal de salário. Você pode comparar ofertas online em plataformas como o Serasa Crédito ou o C6 Bank. Crédito com garantia (imóvel ou veículo): Costuma ter juros mais baixos e prazos maiores porque o bem reduz o risco da operação, mas exige atenção ao risco de perda do bem em caso de atraso. Crédito para MEI / PJ e microcrédito: Voltado a quem tem CNPJ ou atividade produtiva, podendo ajudar em capital de giro, equipamentos ou estoque. Antecipação de recebíveis: Permite adiantar valores a receber por Pix, cartão ou boleto, com desconto de taxas sobre o que já é seu. Opções com restrição de crédito: Existem parceiras e linhas específicas para quem tem restrição no nome, como a FinanZero, embora as taxas e condições variem conforme a análise. Como comprovar renda e aumentar as chances Comprovantes aceitos: Extratos bancários dos últimos meses, comprovantes de recebimentos e notas, declaração de Imposto de Renda, declaração anual do MEI ou contratos de prestação de serviço. Open Finance e histórico: Compartilhar dados via Open Finance e manter o score e o cadastro em dia ajudam a avaliar sua movimentação real. Parcela na medida certa: Como a renda do autônomo oscila, vale escolher uma parcela que caiba nos meses de menor faturamento e comparar sempre o Custo Efetivo Total (CET) antes de fechar. Cuidados contra golpes Nunca pague taxa, depósito ou transferência antecipada para liberar empréstimo — isso é golp",
+        "fontes": [
+          {
+            "fonte": "C6 Bank",
+            "link": "https://www.c6bank.com.br/blog/emprestimo-para-autonomo"
+          },
+          {
+            "fonte": "Serasa",
+            "link": "https://www.serasa.com.br/credito/emprestimos/emprestimo-autonomo/"
+          },
+          {
+            "fonte": "Konsi",
+            "link": "https://www.konsi.com.br/postagens/emprestimo-pessoal-para-autonomo"
+          },
+          {
+            "fonte": "Banco do Empreendedor",
+            "link": "https://bancodoempreendedor.org.br/microcredito-para-autonomos-o-que-e-e-como-solicitar/"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=8v8yA3n7pIg"
+          },
+          {
+            "fonte": "FinanZero",
+            "link": "https://finanzero.com.br/emprestimo-para-autonomo-negativado/"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=66&v=gpVKpaA4BYU"
+          },
+          {
+            "fonte": "Blog do Banco do Brasil",
+            "link": "https://blog.bb.com.br/emprestimo-para-autonomos-conheca-as-solucoes-do-bb/"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=70xcil7Nwug"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Empréstimo para Autônomo Negativado? Melhores Opções Aqui!",
+          "link": "https://finanzero.com.br/emprestimo-para-autonomo-negativado/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Empréstimo para Autônomo Online - PEÇA JÁ! no Serasa Crédito",
+          "link": "https://www.serasa.com.br/credito/emprestimos/emprestimo-autonomo/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Empréstimo pessoal online",
+          "link": "https://www.casasbahiapay.com.br/emprestimo-pessoal/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Empréstimo para Autônomo (MEI): crédito online e prático",
+          "link": "https://www.c6bank.com.br/blog/emprestimo-para-autonomo"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Empréstimo para Autônomo: pequenos Negócios",
+          "link": "https://www.supersim.com.br/emprestimo-para-autonomo/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Microcrédito para autônomos: o que é e como solicitar",
+          "link": "https://bancodoempreendedor.org.br/microcredito-para-autonomos-o-que-e-e-como-solicitar/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Simulação de empréstimo pessoal sem garantia",
+          "link": "https://noverde.com.br/produtos/emprestimo-pessoal/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Empréstimo pessoal para autônomo: como funciona e como conseguir",
+          "link": "https://www.konsi.com.br/postagens/emprestimo-pessoal-para-autonomo"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Empréstimo para autônomos: conheça as soluções do BB",
+          "link": "https://blog.bb.com.br/emprestimo-para-autonomos-conheca-as-solucoes-do-bb/"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": null,
+          "tipo": null
+        },
+        {
+          "posicao": 2,
+          "titulo": "Juros Baixos",
+          "tipo": "Agência de empréstimos"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Empréstimo Online SP",
+          "tipo": "Agência de empréstimos"
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Texto com mapa (resultados locais) e vídeos na visão de IA. O mapa indica intenção local, mas a página é nacional; o site não lista empresas.",
+    "visaoDeIA": "Resumo em uma frase (pessoal, com garantia, MEI, antecipação; extratos ou Open Finance no lugar do holerite), listas de opções, comprovação e golpes. Cita C6, Serasa, Konsi, Banco do Empreendedor, FinanZero, BB e 3 vídeos; nenhuma fonte oficial.",
+    "concorrentes": "Serasa, C6, BB, Supersim, FinanZero, Konsi: todos vendem produto; ninguém cita a Circular 3.978 nem a Lei 13.636."
+  },
+  "serpImpact": [
+    {
+      "dado": "Visão de IA (extratos e Open Finance no lugar do holerite)",
+      "efeito": "Lead com a Circular 3.978 (renda coletada, verificação conforme risco) e Open Finance pela Res. Conjunta 1/2020."
+    },
+    {
+      "dado": "Autocompletar 'liberado pelo governo'",
+      "efeito": "Seção 'Existe empréstimo do governo para autônomo?' com a Lei 13.636 (PNMPO) e link para microcrédito."
+    },
+    {
+      "dado": "Autocompletar 'negativado', 'com restrição', 'score baixo'; PAA 'R$ 1500 autônomo negativado'",
+      "efeito": "FAQ 'Autônomo negativado consegue?' com CDC art. 54-C e link; valores específicos não entraram."
+    },
+    {
+      "dado": "Autocompletar 'sem comprovação de renda'",
+      "efeito": "FAQ com a Circular 3.978 e alerta de golpe."
+    },
+    {
+      "dado": "Autocompletar 'mei', 'sem garantia'",
+      "efeito": "Já cobertos (links para MEI e com garantia)."
+    },
+    {
+      "dado": "Autocompletar 'urgente', 'na hora', 'online'; PAA 'como conseguir 2.000 reais urgentemente', 'R$ 10.000'",
+      "efeito": "Não entraram: valores e pressa; páginas próprias (dinheiro urgente, empréstimo na hora) já existem."
+    },
+    {
+      "dado": "Marca (Nubank); PAA 'Qual banco libera'; 'via Pix', 'no carnê'",
+      "efeito": "Não entraram: marca e recomendação."
+    },
+    {
+      "dado": "Texto antigo sem fonte (extrato 'o mais usado', IR 'mais peso', escada do mais amigável ao mais hostil, 3 a 12 meses, DECORE regulamentada pelo CFC)",
+      "efeito": "Reescrito sem ranking e sem número; regra do CFC não conferida (site bloqueado), menção à regulamentação retirada."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-12",
+      "tipo": "revisão com pesquisa (rotina diária, parte 4 da pauta)",
+      "mudancas": [
+        "Lead com a Circular BCB 3.978, art. 18",
+        "Seção 'Existe empréstimo do governo para autônomo?' (Lei 13.636, arts. 1º e 3º)",
+        "Lista de caminhos sem ranking sem fonte; ToolCallout do comparador",
+        "Duas FAQs: negativado (CDC 54-C) e sem comprovar renda",
+        "FAQ do consignado com a Lei 10.820 e a dos extratos sem número"
+      ],
+      "tituloDescricao": "sem mudança"
+    }
+  ]
 }
