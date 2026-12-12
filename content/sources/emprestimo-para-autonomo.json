@@ -8,25 +8,43 @@
       "sourceTitle": "Lei nº 10.820/2003 — consignação em folha",
       "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.820.htm",
       "sourceType": "official",
-      "accessedAt": "2026-08-06"
+      "accessedAt": "2026-12-12"
     },
     {
       "claimId": "open-finance-consentimento",
       "claimText": "O open finance permite ao cliente autorizar o compartilhamento do seu histórico bancário com outra instituição, o que pode subsidiar análise de crédito.",
-      "sourceOrganization": "Banco Central do Brasil",
-      "sourceTitle": "Open Finance — compartilhamento de dados mediante consentimento",
-      "sourceLocation": "https://www.bcb.gov.br",
+      "sourceOrganization": "Banco Central do Brasil / CMN",
+      "sourceTitle": "Resolução Conjunta nº 1, de 4 de maio de 2020",
+      "sourceLocation": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/51028/Res_Conj_0001_v4_P.pdf",
       "sourceType": "official",
-      "accessedAt": "2026-08-06"
+      "accessedAt": "2026-12-12"
     },
     {
-      "claimId": "decore-contador",
-      "claimText": "A DECORE é declaração comprobatória de rendimentos emitida por profissional contábil, regulamentada pelo Conselho Federal de Contabilidade.",
-      "sourceOrganization": "Conselho Federal de Contabilidade",
-      "sourceTitle": "DECORE — Declaração Comprobatória de Percepção de Rendimentos",
-      "sourceLocation": "https://cfc.org.br",
+      "claimId": "circ-3978-renda",
+      "claimText": "Circular BCB 3.978/2020, art. 18, § 1º: qualificação inclui informações para avaliar a capacidade financeira, incluindo a renda; § 2º: necessidade de verificação e validação avaliada conforme perfil de risco e natureza da relação.",
+      "sourceOrganization": "Banco Central do Brasil",
+      "sourceTitle": "Circular nº 3.978, de 23/1/2020",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3978",
       "sourceType": "official",
-      "accessedAt": "2026-08-06"
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "claimId": "lei-13636-pnmpo",
+      "claimText": "Lei 13.636/2018, art. 1º, § 1º: beneficiárias do PNMPO são pessoas naturais e jurídicas empreendedoras de atividades produtivas urbanas e rurais; § 2º: renda ou receita bruta anual limitada ao máximo da microempresa (LC 123), redação da Lei 13.999/2020; art. 3º: entidades autorizadas a operar (bancos, cooperativas, agências de fomento, SCMEPP, OSCIPs, etc.).",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 13.636/2018",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13636.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "claimId": "cdc-54c",
+      "claimText": "CDC, art. 54-C, II: vedado indicar, na oferta de crédito, que a operação poderá ser concluída sem consulta a serviços de proteção ao crédito ou sem avaliação da situação financeira do consumidor.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 8.078/1990 (CDC) — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-12"
     }
   ]
 }
