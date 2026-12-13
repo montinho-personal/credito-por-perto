@@ -8,26 +8,53 @@
       "sourceTitle": "Declaração Anual de Faturamento do MEI (DASN-SIMEI)",
       "sourceLocation": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor",
       "sourceType": "official",
-      "accessedAt": "2026-08-06"
+      "accessedAt": "2026-12-13"
     },
     {
       "claimId": "microcredito-produtivo",
-      "claimText": "O microcrédito produtivo orientado é modalidade regulamentada voltada a empreendedores de pequeno porte, ofertada por instituições autorizadas e entidades de microcrédito.",
-      "sourceOrganization": "Banco Central do Brasil",
-      "sourceTitle": "Microcrédito — regulamentação e orientações",
-      "sourceLocation": "https://www.bcb.gov.br",
+      "claimText": "Lei 13.636/2018: PNMPO para pessoas naturais e jurídicas empreendedoras de atividades produtivas (art. 1º, § 1º), com receita até o limite da microempresa (§ 2º); entidades autorizadas a operar (art. 3º).",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 13.636/2018",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13636.htm",
       "sourceType": "official",
-      "accessedAt": "2026-08-06"
+      "accessedAt": "2026-12-13"
     },
     {
       "claimId": "programas-vigencia",
-      "claimText": "Programas públicos de crédito para pequenos negócios (como linhas com garantia da União) têm regras e vigência variáveis, devendo ser confirmados nos canais oficiais.",
-      "sourceOrganization": "Gov.br",
-      "sourceTitle": "Programas de crédito para pequenos negócios — canais oficiais",
-      "sourceLocation": "https://www.gov.br",
+      "claimText": "Lei 13.999/2020: art. 3º as instituições formalizam operações do Pronampe nos períodos e condições estabelecidos pelo governo; art. 12-A, § 5º taxa do Procred 360 definida por ato do Ministério do Empreendedorismo.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 13.999/2020 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13999.htm",
       "sourceType": "official",
-      "accessedAt": "2026-08-06",
+      "accessedAt": "2026-12-13",
       "notes": "O artigo deliberadamente não nomeia programas com condições específicas para evitar afirmações que expiram."
+    },
+    {
+      "claimId": "pronampe-art2",
+      "claimText": "Lei 13.999/2020, art. 2º: Pronampe destinado às pessoas do art. 3º, I e II, da LC 123 (ME e EPP), considerada a receita bruta do exercício anterior; § 1º linha de até 30% da receita bruta anual do exercício anterior; empresas com menos de 1 ano: até 50% do capital social ou 30% de 12 vezes a média da receita bruta mensal, o que for mais vantajoso (redação da Lei 14.161/2021).",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 13.999/2020 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13999.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-13"
+    },
+    {
+      "claimId": "procred-360",
+      "claimText": "Lei 13.999/2020, art. 12-A (redação da Lei 14.995/2024): Procred 360 para fortalecer microempresas, em especial MEIs e taxistas autônomos; § 1º destinado às pessoas do art. 3º, I, e do art. 18-A da LC 123 e aos taxistas autônomos; § 3º instituições operam com recursos próprios e garantia do FGO Procred 360; § 5º taxa definida por ato do MEMP; § 6º aplicam-se as demais disposições do Pronampe.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 13.999/2020 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13999.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-13"
+    },
+    {
+      "claimId": "cdc-54c",
+      "claimText": "CDC, art. 54-C, II: vedado indicar que a operação de crédito poderá ser concluída sem consulta a serviços de proteção ao crédito ou sem avaliação da situação financeira do consumidor.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 8.078/1990 (CDC) — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-13"
     }
   ]
 }

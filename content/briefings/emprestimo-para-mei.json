@@ -18,7 +18,9 @@
     "Gov.br — portal do Empreendedor (MEI, DASN-SIMEI)",
     "Banco Central do Brasil — microcrédito produtivo orientado"
   ],
-  "supportingSources": ["Sebrae — orientações a MEIs"],
+  "supportingSources": [
+    "Sebrae — orientações a MEIs"
+  ],
   "contentArchetype": "decision-guide",
   "proposedStructure": [
     "Abertura: os dois CPFs financeiros",
@@ -29,12 +31,209 @@
     "Cuidados",
     "FAQ"
   ],
-  "uniqueExamples": ["Faturamento ≠ renda (retirada) na análise PF"],
-  "proposedVisuals": ["Tabela comparativa", "WarningBox"],
-  "pagesThatMayCompete": ["/emprestimos/emprestimo-para-autonomo/"],
+  "uniqueExamples": [
+    "Faturamento ≠ renda (retirada) na análise PF"
+  ],
+  "proposedVisuals": [
+    "Tabela comparativa",
+    "WarningBox"
+  ],
+  "pagesThatMayCompete": [
+    "/emprestimos/emprestimo-para-autonomo/"
+  ],
   "informationThatMustNotBeRepeated": [
     "Comprovação de renda PF sem holerite (fica no guia do autônomo)",
     "Roteiros de golpe (links)"
   ],
-  "publicationDecision": "create"
+  "publicationDecision": "create",
+  "serpEvidence": [
+    {
+      "busca": "empréstimo para MEI",
+      "data": "2026-12-13",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "empréstimo para mei liberado pelo governo",
+        "empréstimo para mei liberado pelo governo 5 mil",
+        "empréstimo para mei negativado",
+        "empréstimo para mei online",
+        "empréstimo para mei liberado pelo governo 2026",
+        "empréstimo para mei iniciante",
+        "empréstimo para mei com cpf negativado",
+        "empréstimo para mei negativado liberado na hora",
+        "empréstimo para mei do governo",
+        "empréstimo para mei negativado online",
+        "empréstimo para mei online na hora",
+        "empréstimo para mei nubank",
+        "empréstimo para mei liberado pelo governo negativado",
+        "empréstimo para mei na caixa econômica federal",
+        "empréstimo para mei com nome sujo"
+      ],
+      "pessoasTambemPerguntam": [
+        "Qual o banco que libera empréstimo para MEI?",
+        "O que o MEI precisa para conseguir empréstimo?",
+        "Qual o valor que o MEI pode pegar de empréstimo?",
+        "Quanto a CAIXA libera de crédito para MEI?"
+      ],
+      "outrasPesquisas": [
+        "Empréstimo para MEI liberado pelo governo 2026",
+        "Empréstimo para MEI liberado pelo governo 5 mil",
+        "Empréstimo para MEI Nubank",
+        "Empréstimo para MEI online na hora",
+        "Qual Banco faz empréstimo para MEI online",
+        "Empréstimo MEI simulação",
+        "Empréstimo para MEI iniciante",
+        "Qual Banco libera empréstimo para MEI",
+        "Melhor empréstimo para MEI",
+        "Empréstimo para MEI negativado",
+        "Banco do Povo empréstimo para MEI",
+        "Empréstimo para MEI BNDES"
+      ],
+      "visaoDeIA": {
+        "texto": "As principais opções de empréstimo para MEI no Brasil passam por linhas públicas (como Pronampe e BNDES Microcrédito), microcrédito orientado e crédito digital/bancário. Principais linhas de crédito para MEI Pronampe: programa do governo com condições facilitadas para micro e pequenas empresas e MEIs com conta empresarial ativa e declaração anual em dia (disponível em bancos participantes, como a PRONAMPE CAIXA). BNDES Microcrédito: voltado a quem fatura até R$ 360 mil por ano, para capital de giro, equipamentos, insumos e reformas, com limites que podem chegar a R$ 21 mil ou R$ 80 mil conforme a modalidade e taxas de até 4% ao mês (via agentes operadores ou plataforma digital). Programas e simplificação federal: iniciativas como o Acesso para MEI e MPE (CRED+) reúnem diretrizes e simplificações para facilitar o acesso de pequenos negócios a serviços financeiros. Bancos tradicionais e digitais: oferecem crédito parcelado, antecipação de recebíveis e linhas de microcrédito — muitas vezes com contratação rápida pelo aplicativo para quem já tem movimentação na conta. O que costuma ser exigido CNPJ ativo e regularidade na DASN-SIMEI (declaração anual de faturamento). Tempo de atividade e movimentação financeira (muitas linhas pedem tempo mínimo de abertura ou histórico na conta). Análise de crédito do titular e da empresa, além de autorização de dados quando exigido pelo programa. Cuidados antes de contratar Compare o CET (Custo Efetivo Total), não apenas a taxa de juros mensal ou o valor da parcela. Defina se o dinheiro vai para capital de giro (estoque, fornecedores, contas) ou investimento (equipamentos, reforma). Nunca pague depósito antecipado ou taxa adiantada para liberar empréstimo — isso é golpe. Para indicar as linhas mais adequadas ao seu momento, me diga: Valor ",
+        "fontes": [
+          {
+            "fonte": "Caixa",
+            "link": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/pronampe/Paginas/default.aspx"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=82&v=On4Ge4BRuhw"
+          },
+          {
+            "fonte": "BNDES",
+            "link": "https://www.bndes.gov.br/wps/portal/site/home/financiamento/produto/bndes-microcredito-empreendedor"
+          },
+          {
+            "fonte": "GOV.BR",
+            "link": "https://www.gov.br/empresas-e-negocios/pt-br/credito/credmei-credmpe"
+          },
+          {
+            "fonte": "C6 Bank",
+            "link": "https://www.c6bank.com.br/emprestimo-mei/"
+          },
+          {
+            "fonte": "FinanZero",
+            "link": "https://finanzero.com.br/emprestimo-para-mei/"
+          },
+          {
+            "fonte": "Banco Bradesco",
+            "link": "https://banco.bradesco/cidadania-financeira/educacao-financeira/mei/credito-mei.shtm"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=298&v=dCFYQJWw_wQ"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=gh9BS836-cc"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=28&v=vvWJ1BE6jZs"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Acesso para MEI e MPE (CRED+) - Portal Gov.br",
+          "link": "https://www.gov.br/empresas-e-negocios/pt-br/credito/credmei-credmpe"
+        },
+        {
+          "posicao": 2,
+          "titulo": "FNE MPE – crédito para micro e pequenas empresas com taxas reduzidas",
+          "link": "https://www.bnb.gov.br/fne-mpe"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Microcrédito Fácil",
+          "link": "https://www.fomento.pr.gov.br/Microcredito-Facil"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Crédito para MEI: quais são as opções e como solicitar com segurança",
+          "link": "https://sebrae.com.br/empreendedores/conteudos/gerenciar/credito-para-mei-quais-sao-as-opcoes-e-como-solicitar"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Microcrédito",
+          "link": "https://bancodoempreendedor.org.br/solucoes/solucao-de-microcredito/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "BNDES Microcrédito - Condições ao Microempreendedor",
+          "link": "https://www.bndes.gov.br/wps/portal/site/home/financiamento/produto/bndes-microcredito-empreendedor"
+        },
+        {
+          "posicao": 7,
+          "titulo": "PRONAMPE CAIXA",
+          "link": "https://www.caixa.gov.br/empresa/credito-financiamento/capital-de-giro/pronampe/Paginas/default.aspx"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Empréstimo MEI: Crédito Parcelado e Descomplicado para MEIs",
+          "link": "https://www.c6bank.com.br/emprestimo-mei/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Empréstimo para MEI: simule o crédito para o seu negócio",
+          "link": "https://finanzero.com.br/emprestimo-para-mei/"
+        }
+      ],
+      "mapa": []
+    }
+  ],
+  "serpNotes": {
+    "formato": "Texto; sem mapa. Topo com páginas oficiais (gov.br CRED+, BNB, Fomento Paraná, Sebrae, BNDES, Caixa) e bancos.",
+    "visaoDeIA": "Lista de linhas (Pronampe, BNDES Microcrédito, microcrédito orientado, crédito digital), exigências (CNPJ ativo, DASN-SIMEI em dia, tempo de atividade) e cuidados (CET, finalidade, golpe). Cita Caixa, BNDES, gov.br CRED+, C6, FinanZero, Bradesco e 4 vídeos.",
+    "concorrentes": "Fortes: gov.br e bancos públicos ocupam o topo. Ângulo livre: explicar as linhas pela lei (Lei 13.999, Procred 360 e Pronampe; Lei 13.636) sem vender produto. Página gov.br CRED+ bloqueada por verificação anti-robô nesta sessão; página do Pronampe no MEMP sem data, não usada para números."
+  },
+  "serpImpact": [
+    {
+      "dado": "Autocompletar 'liberado pelo governo', 'do governo', '2026'; outras pesquisas 'liberado pelo governo 2026'",
+      "efeito": "Seção 'Empréstimo para MEI liberado pelo governo: o que a lei prevê' com tabela Procred 360, Pronampe e PNMPO, e FAQ."
+    },
+    {
+      "dado": "Autocompletar '5 mil'",
+      "efeito": "Declarado que valor fixo não aparece nas leis; limite proporcional à receita."
+    },
+    {
+      "dado": "PAA 'Qual o valor que o MEI pode pegar de empréstimo?'",
+      "efeito": "FAQ com o limite de 30% da receita bruta do Pronampe (Lei 13.999, art. 2º, § 1º)."
+    },
+    {
+      "dado": "PAA 'O que o MEI precisa para conseguir empréstimo?'; visão de IA (CNPJ ativo, DASN)",
+      "efeito": "Já coberto em 'O que destrava a análise pelo CNPJ'; texto sem fonte ('documento mais pedido', 'não sai') reescrito."
+    },
+    {
+      "dado": "Autocompletar 'negativado', 'com cpf negativado', 'nome sujo'",
+      "efeito": "FAQ 'MEI negativado consegue?' com CDC 54-C e link."
+    },
+    {
+      "dado": "Autocompletar 'iniciante'",
+      "efeito": "Coberto pela regra do Pronampe para empresa com menos de 1 ano e pelo item 'tempo de atividade'."
+    },
+    {
+      "dado": "Outras pesquisas 'Banco do Povo'",
+      "efeito": "Já coberto (seção de microcrédito e simulador)."
+    },
+    {
+      "dado": "PAA 'Qual o banco que libera', 'Quanto a CAIXA libera'; autocompletar Nubank, Caixa; 'BNDES'; 'online na hora'; 'melhor empréstimo'",
+      "efeito": "Não entraram: marca, recomendação ou pressa. BNDES Microcrédito não entrou por falta de leitura da página do BNDES nesta revisão."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-13",
+      "tipo": "revisão com pesquisa (rotina diária, parte 4 da pauta)",
+      "mudancas": [
+        "Seção 'liberado pelo governo' com Procred 360 (Lei 13.999, art. 12-A), Pronampe (art. 2º) e PNMPO (Lei 13.636)",
+        "Três FAQs: valor, liberado pelo governo, negativado",
+        "Frases sem fonte reescritas (DASN 'mais pedido', 'crédito não sai', 'regularizar é rápido e barato')",
+        "Fontes genéricas trocadas pelas leis"
+      ],
+      "tituloDescricao": "sem mudança"
+    }
+  ]
 }

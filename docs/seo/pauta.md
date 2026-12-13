@@ -95,7 +95,7 @@ Já revisadas com SerpApi (fora da contagem):
 | ~~17~~ | ~~06/08/2026~~ | ~~Análise de crédito: o que acontece depois que você pede um empréstimo — `como-funciona-analise-de-credito`~~ — revisado em 26/11/2026 | artigo | São Paulo |
 | ~~18~~ | ~~06/08/2026~~ | ~~Documentos para empréstimo: o que podem pedir — e o que nunca entregue — `documentos-para-emprestimo`~~ — revisado com pesquisa em 11/12/2026 | artigo | São Paulo |
 | ~~19~~ | ~~06/08/2026~~ | ~~Empréstimo para autônomo: como comprovar renda sem holerite — `emprestimo-para-autonomo`~~ — revisado com pesquisa em 12/12/2026 | artigo | São Paulo |
-| 20 | 06/08/2026 | Empréstimo para MEI: crédito como pessoa física ou pelo CNPJ? — `emprestimo-para-mei` | artigo | São Paulo |
+| ~~20~~ | ~~06/08/2026~~ | ~~Empréstimo para MEI: crédito como pessoa física ou pelo CNPJ? — `emprestimo-para-mei`~~ — revisado com pesquisa em 13/12/2026 | artigo | São Paulo |
 | ~~21~~ | ~~06/08/2026~~ | ~~Atrasou a parcela do empréstimo? O que acontece e o que fazer agora~~ — `o-que-acontece-ao-atrasar-parcela`, revisado em 18/11/2026 | artigo | São Paulo |
 | 22 | 06/08/2026 | Portabilidade de crédito: como levar sua dívida para juros menores — `portabilidade-de-credito` | artigo | São Paulo |
 | 23 | 16/08/2026 | Taxa média de juros: como consultar no Banco Central (passo a passo) — `como-consultar-taxa-media-do-bc` | artigo | São Paulo |
