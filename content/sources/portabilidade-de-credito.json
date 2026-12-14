@@ -3,30 +3,57 @@
   "claims": [
     {
       "claimId": "portabilidade-direito",
-      "claimText": "A portabilidade de operações de crédito é regulamentada pelo CMN/Banco Central; a instituição credora original não pode impedir a transferência.",
-      "sourceOrganization": "Banco Central do Brasil",
-      "sourceTitle": "Portabilidade de crédito — regulamentação e orientações ao cidadão",
-      "sourceLocation": "https://www.bcb.gov.br",
+      "claimText": "Res. CMN 5.057/2022, art. 2º, I: portabilidade é a transferência da operação da credora original para a proponente, por solicitação do devedor; art. 3º: a credora original deve garantir a portabilidade solicitada, mediante recursos transferidos pela proponente; art. 13: instituições devem divulgar informações e procedimentos.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução CMN nº 5.057, de 15/12/2022 (com alterações até a Res. CMN 5.265/2025)",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5057",
       "sourceType": "official",
-      "accessedAt": "2026-08-06"
+      "accessedAt": "2026-12-14"
     },
     {
       "claimId": "portabilidade-saldo-prazo",
-      "claimText": "Na portabilidade, o valor da operação no destino corresponde ao saldo devedor e o prazo não pode ser superior ao remanescente; a quitação é feita entre as instituições.",
-      "sourceOrganization": "Banco Central do Brasil",
-      "sourceTitle": "Regras de portabilidade de operações de crédito",
-      "sourceLocation": "https://www.bcb.gov.br",
+      "claimText": "Res. CMN 5.057/2022, art. 6º: valor e prazo na proponente não podem superar saldo devedor e prazo remanescente; § 1º parcela maior exige concordância formal; § 3º portabilidade para modalidade diversa sem a restrição de prazo; art. 7º requisição pela proponente com taxa, CET, prazo, amortização e prestações; art. 8º prazo de 5 dias úteis (3 via Open Finance, Res. 5.265/2025); arts. 10 e 11: 2 dias úteis cada; art. 11, p.u.: averbação em ato único no imobiliário; art. 12: SFH permanece SFH; art. 17-A: fatura de cartão consignado excluída; art. 7º-A contraproposta na fatura.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução CMN nº 5.057, de 15/12/2022 (com alterações até a Res. CMN 5.265/2025)",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5057",
       "sourceType": "official",
-      "accessedAt": "2026-08-06"
+      "accessedAt": "2026-12-14"
     },
     {
       "claimId": "fornecimento-saldo",
-      "claimText": "A instituição credora deve fornecer ao cliente as informações da operação (saldo devedor atualizado, taxa, prazo) para fins de portabilidade.",
-      "sourceOrganization": "Banco Central do Brasil",
-      "sourceTitle": "Portabilidade — deveres de informação",
-      "sourceLocation": "https://www.bcb.gov.br",
+      "claimText": "Res. CMN 5.057/2022, art. 15: custos de troca de informações e transferência não podem ser repassados ao devedor; art. 16: ressarcimento de originação não pode ser repassado ao devedor.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução CMN nº 5.057, de 15/12/2022 (com alterações até a Res. CMN 5.265/2025)",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5057",
       "sourceType": "official",
-      "accessedAt": "2026-08-06"
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "claimId": "bc-open-finance-portabilidade",
+      "claimText": "Notícia do BC de 05/01/2026: Resolução Conjunta 15 e Res. CMN 5.265/2025 permitem portabilidade pelo Open Finance; prazo reduzido para 3 dias úteis; primeiro o crédito pessoal sem garantia e sem consignação, em testes a partir de fevereiro de 2026; consignado começando pelo servidor público federal, com previsão para novembro de 2026.",
+      "sourceOrganization": "Banco Central do Brasil",
+      "sourceTitle": "Portabilidade de crédito poderá ser feita pelo Open Finance (05/01/2026)",
+      "sourceLocation": "https://www.bcb.gov.br/detalhenoticia/20991/noticia",
+      "sourceType": "official",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "claimId": "res-5265",
+      "claimText": "Res. CMN 5.265/2025 alterou a Res. CMN 5.057: art. 5º, II (infraestrutura do Open Finance), art. 8º, II (3 dias úteis) e art. 17-B.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução CMN nº 5.265, de 28/11/2025",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5265",
+      "sourceType": "official",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "claimId": "in138-art13",
+      "claimText": "IN PRES/INSS 138/2022, art. 13, § 2º: empréstimo pessoal consignado contratado com a primeira instituição pagadora só pode ser portado após 90 dias da DDB.",
+      "sourceOrganization": "Instituto Nacional do Seguro Social",
+      "sourceTitle": "Instrução Normativa PRES/INSS nº 138/2022 — texto consolidado",
+      "sourceLocation": "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/instrucao-normativa/2022/in138pres-inss-alterada19-5-2026.pdf",
+      "sourceType": "official",
+      "accessedAt": "2026-12-14"
     }
   ]
 }

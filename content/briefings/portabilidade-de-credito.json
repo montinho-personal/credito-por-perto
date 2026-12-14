@@ -27,11 +27,216 @@
     "Pegadinha da falsa portabilidade",
     "FAQ"
   ],
-  "uniqueExamples": ["Três perguntas-teste: saldo aumenta? entra dinheiro? prazo estica?"],
-  "proposedVisuals": ["DefinitionBox", "WarningBox"],
-  "pagesThatMayCompete": ["/emprestimos/emprestimo-consignado/"],
+  "uniqueExamples": [
+    "Três perguntas-teste: saldo aumenta? entra dinheiro? prazo estica?"
+  ],
+  "proposedVisuals": [
+    "DefinitionBox",
+    "WarningBox"
+  ],
+  "pagesThatMayCompete": [
+    "/emprestimos/emprestimo-consignado/"
+  ],
   "informationThatMustNotBeRepeated": [
     "O contraste portabilidade vs refinanciamento do guia do consignado é resumido aqui e aprofundado no contexto próprio; este artigo é o dono da intenção e o consignado vira página de apoio"
   ],
-  "publicationDecision": "create"
+  "publicationDecision": "create",
+  "serpEvidence": [
+    {
+      "busca": "portabilidade de crédito",
+      "data": "2026-12-14",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "portabilidade de crédito consignado",
+        "portabilidade de crédito banco do brasil",
+        "portabilidade de crédito clt",
+        "portabilidade de crédito imobiliário",
+        "portabilidade de crédito do trabalhador",
+        "portabilidade de crédito o que significa",
+        "portabilidade de crédito pessoal",
+        "portabilidade de crédito consignado servidor público",
+        "portabilidade de crédito financiamento veiculo",
+        "portabilidade de crédito clt com troco",
+        "portabilidade de crédito nubank",
+        "portabilidade de crédito bradesco",
+        "portabilidade de crédito consignado clt",
+        "portabilidade de crédito imobiliário caixa",
+        "portabilidade de crédito consignado com troco"
+      ],
+      "pessoasTambemPerguntam": [
+        "Como funciona a portabilidade de crédito?",
+        "Qual o melhor banco para portabilidade de crédito?",
+        "Vale a pena fazer portabilidade de crédito?",
+        "Quando o banco negar a portabilidade?"
+      ],
+      "outrasPesquisas": [
+        "Melhor banco para portabilidade de crédito",
+        "Portabilidade de crédito Nubank",
+        "Portabilidade de crédito BB",
+        "Melhor banco para portabilidade de crédito consignado",
+        "Portabilidade de crédito Santander",
+        "Portabilidade de crédito Sicredi",
+        "Portabilidade de crédito Itaú",
+        "Portabilidade de crédito Bradesco",
+        "Portabilidade de crédito Mercado Pago",
+        "Portabilidade de consignado com troco online",
+        "Portabilidade de crédito caixa",
+        "Portabilidade de crédito financiamento veículo"
+      ],
+      "visaoDeIA": {
+        "texto": "A portabilidade de crédito no Brasil permite transferir um empréstimo ou financiamento de um banco para outro para buscar juros menores ou condições melhores, sem aumentar o saldo devedor nem o prazo restante. Como funciona na prática Gratuidade: os bancos não podem cobrar tarifa pela transferência da dívida nem pela troca de informações. Mesmo saldo e prazo: o valor transferido não pode passar do saldo devedor na data da operação, e o prazo do novo contrato não pode ser maior que o prazo restante (em muitas modalidades, precisa ser igual ou menor). Como pedir: você pode iniciar pelo app ou canal da instituição para onde quer levar o contrato — inclusive via Open Finance, onde o Banco Central reduziu o prazo de portabilidade para até 3 dias úteis — ou pedir o DDC (Documento Descritivo de Crédito) ao banco original para apresentar ao novo. Contraproposta e prazos: nos fluxos tradicionais, o banco de origem tem até 5 dias úteis para responder e pode fazer uma contraproposta para tentar manter você. O que conferir antes de aceitar CET (Custo Efetivo Total): compare o CET completo da proposta, não apenas a taxa de juros, para garantir que tarifas ou seguros não anulem a economia. Custos extras por modalidade: no crédito imobiliário, por exemplo, costumam existir despesas de cartório e avaliação do imóvel. Parcela menor vs. prazo: cuidado com ofertas que reduzem a parcela às custas de um prazo maior, pois isso pode elevar o valor total pago no fim. Se quiser avaliar se vale a pena no seu caso, me diga: Tipo de crédito (pessoal, consignado, imobiliário, veículo) Saldo devedor aproximado e parcelas restantes Taxa de juros atual e a taxa oferecida",
+        "fontes": [
+          {
+            "fonte": "Banco do Brasil",
+            "link": "https://www.bb.com.br/site/pra-voce/emprestimo/portabilidade-de-emprestimo/"
+          },
+          {
+            "fonte": "Sicredi",
+            "link": "https://www.sicredi.com.br/site/credito/para-voce/portabilidade-de-credito/"
+          },
+          {
+            "fonte": "Sicoob",
+            "link": "https://www.sicoob.com.br/web/sicoob/credito-voce/-/asset_publisher/WNFz1XbapGwh/content/id/85438137"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/detalhenoticia/20991/noticia"
+          },
+          {
+            "fonte": "Itau",
+            "link": "https://www.itau.com.br/portabilidade/portabilidade-de-credito"
+          },
+          {
+            "fonte": "www.santander.com.br",
+            "link": "https://www.santander.com.br/blog/para-voce/renegociacao-ou-portabilidade/"
+          },
+          {
+            "fonte": "Mercado Pago",
+            "link": "https://www.mercadopago.com.br/blog/portabilidade-de-credito"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=6RZgXtL3C2E"
+          },
+          {
+            "fonte": "Daycoval",
+            "link": "https://www.daycoval.com.br/credito-para-voce/credito-consignado/portabilidade/"
+          },
+          {
+            "fonte": "Banco BRB",
+            "link": "https://novo.brb.com.br/para-voce/emprestimos-e-financiamentos/portabilidade-de-credito/"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?v=dHBxNjtMSJQ"
+          },
+          {
+            "fonte": "Facebook",
+            "link": "https://www.facebook.com/oficialacordocerto/videos/como-fazer-portabilidade-de-empr%C3%A9stimo-sim-isso-%C3%A9-poss%C3%ADvel-e-%C3%A9-mais-simples-do-q/1004920782253954/"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Portabilidade de Crédito - Open Finance",
+          "link": "https://www.caixa.gov.br/open-finance/portabilidade-de-credito/Paginas/default.aspx"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Portabilidade de crédito | Portal Daycoval",
+          "link": "https://www.daycoval.com.br/credito-para-voce/credito-consignado/portabilidade/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Portabilidade de crédito poderá ser feita pelo Open Finance",
+          "link": "https://www.bcb.gov.br/detalhenoticia/20991/noticia"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Portabilidade de crédito | Itaú",
+          "link": "https://www.itau.com.br/portabilidade/portabilidade-de-credito"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Portabilidade de crédito",
+          "link": "https://novo.brb.com.br/para-voce/emprestimos-e-financiamentos/portabilidade-de-credito/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Renegociação ou portabilidade da dívida? – Blog Santander",
+          "link": "https://www.santander.com.br/blog/para-voce/renegociacao-ou-portabilidade/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Portabilidade de empréstimo BB com taxa menor - Portal BB",
+          "link": "https://www.bb.com.br/site/pra-voce/emprestimo/portabilidade-de-emprestimo/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Portabilidade de crédito: o que é e como funciona",
+          "link": "https://www.mercadopago.com.br/blog/portabilidade-de-credito"
+        },
+        {
+          "posicao": 9,
+          "titulo": "O que é portabilidade de crédito? - Atendimento XP | Tire suas dúvidas",
+          "link": "https://atendimento.xpi.com.br/artigo/2915-o-que-e-portabilidade-de-credito"
+        }
+      ],
+      "mapa": []
+    }
+  ],
+  "serpNotes": {
+    "formato": "Texto; sem mapa. Topo dominado por páginas de produto de bancos (Caixa, Daycoval, Itaú, BRB, BB, Santander, Mercado Pago, XP) e a notícia do BC sobre Open Finance (3º).",
+    "visaoDeIA": "Definição, lista (gratuidade, mesmo saldo e prazo, CET, custos extras no imobiliário). Cita BB, Sicredi, Sicoob, a notícia do BC, Itaú, Santander, Mercado Pago, Daycoval, BRB, 2 vídeos e Facebook.",
+    "concorrentes": "Bancos vendendo produto; só o BC é neutro. Ângulo: a regra inteira (Res. 5.057 com prazos, custos e exceções) sem marca."
+  },
+  "serpImpact": [
+    {
+      "dado": "Visão de IA (gratuidade; mesmo saldo e prazo)",
+      "efeito": "Res. CMN 5.057 arts. 6º, 15 e 16 no texto e na FAQ de tarifa."
+    },
+    {
+      "dado": "Orgânico 3 (notícia do BC sobre Open Finance)",
+      "efeito": "Seção 'Portabilidade pelo Open Finance' (Res. 5.265/2025; prazo de 3 dias úteis; cronograma como previsão do BC)."
+    },
+    {
+      "dado": "PAA 'Quando o banco negar a portabilidade?'",
+      "efeito": "FAQ com o art. 3º (origem deve garantir; a nova faz análise)."
+    },
+    {
+      "dado": "PAA 'Como funciona'; autocompletar 'o que significa'",
+      "efeito": "Passo 4 com os prazos dos arts. 7º a 11."
+    },
+    {
+      "dado": "Autocompletar 'consignado', 'servidor público', 'imobiliário', 'financiamento veículo', 'pessoal', 'clt', 'do trabalhador'",
+      "efeito": "Seção 'Imóvel, consignado e outras modalidades' (arts. 11, 12, 17-A; IN 138 art. 13 § 2º; link CLT)."
+    },
+    {
+      "dado": "Autocompletar 'com troco', 'clt com troco'; outras pesquisas 'consignado com troco online'",
+      "efeito": "Link para refinanciamento (troco não é portabilidade)."
+    },
+    {
+      "dado": "PAA 'Vale a pena?'",
+      "efeito": "Seção 'Quando a portabilidade costuma compensar' já cobria."
+    },
+    {
+      "dado": "PAA e outras pesquisas 'melhor banco'; marcas (Nubank, BB, Santander, Sicredi, Itaú, Bradesco, Mercado Pago, Caixa)",
+      "efeito": "Não entraram: marca e recomendação."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-14",
+      "tipo": "revisão com pesquisa (rotina diária, parte 4 da pauta)",
+      "mudancas": [
+        "Res. CMN 5.057 (arts. 3º, 6º, 7º, 8º, 10, 11, 13, 15, 16) no lugar da fonte genérica",
+        "Seção Open Finance (Res. 5.265/2025 e notícia do BC de 05/01/2026)",
+        "Seção 'Imóvel, consignado e outras modalidades' (IN 138 art. 13 § 2º; arts. 11, 12, 17-A, 7º-A)",
+        "FAQ de tarifa com os arts. 15 e 16; FAQs novas: banco pode negar; portabilidade de salário"
+      ],
+      "tituloDescricao": "sem mudança"
+    }
+  ]
 }
