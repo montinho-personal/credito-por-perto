@@ -30,7 +30,10 @@
     "FAQ"
   ],
   "uniqueExamples": [],
-  "proposedVisuals": ["Lista numerada de passos", "WarningBox de erros"],
+  "proposedVisuals": [
+    "Lista numerada de passos",
+    "WarningBox de erros"
+  ],
   "pagesThatMayCompete": [
     "/juros-e-cet/juros-abusivos-como-saber/",
     "/juros-e-cet/taxa-mensal-e-taxa-anual/"
@@ -39,5 +42,186 @@
     "Tese do que caracteriza juros abusivos (link ao dono da intenção)",
     "Conversão mensal↔anual em detalhe (link)"
   ],
-  "publicationDecision": "create"
+  "publicationDecision": "create",
+  "serpEvidence": [
+    {
+      "busca": "taxa média de juros banco central",
+      "data": "2026-12-15",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "taxa média de juros banco central histórico",
+        "taxa média de juros banco central 2026",
+        "taxa média de juros banco central financiamento de veículo",
+        "taxa média de juros banco central empréstimo consignado",
+        "taxa média de juros banco central 2025",
+        "taxa média de juros banco central empréstimo pessoal",
+        "taxa média de juros banco central cédula de crédito bancário",
+        "taxa média de juros banco central 2024",
+        "taxa média de juros banco central 2023",
+        "taxa média de juros banco central pessoa jurídica",
+        "taxa média de juros banco central hoje",
+        "taxa média de juros banco central sgs",
+        "taxa média de juros banco central 2022",
+        "taxa média de juros banco central 2021",
+        "taxa média de juros banco central series"
+      ],
+      "pessoasTambemPerguntam": [
+        "Qual a taxa média de juros hoje?",
+        "Qual a taxa média de juros para empréstimo pessoal?",
+        "Como calcular a taxa média de juros do Banco Central?",
+        "Qual a taxa de juros média dos últimos 20 anos?"
+      ],
+      "outrasPesquisas": [
+        "Tabela taxa média de juros Banco Central",
+        "Taxa média de juros Banco Central 2026",
+        "Taxa média de juros Banco Central Histórico",
+        "Taxa média de juros banco central pessoa jurídica",
+        "Taxa média de juros banco central series",
+        "Taxa média de juros Banco Central empréstimo pessoal",
+        "Taxa média de juros Banco Central empréstimo consignado",
+        "Taxa média de Juros Banco Central cartão de crédito",
+        "Taxa média de juros Banco Central financiamento de veículo",
+        "Tabela de taxas de juros dos bancos",
+        "Taxa média de juros",
+        "Taxa de juros dos bancos"
+      ],
+      "visaoDeIA": {
+        "texto": "A taxa básica de juros do Banco Central do Brasil (Selic) está em 13,75% ao ano (decisão do Copom em dezembro de 2026), enquanto a taxa média de juros das novas operações de crédito com recursos livres atingiu 49,5% ao ano em outubro de 2026. Principais taxas de referência (Brasil) Taxa Selic: 13,75% a.a. — taxa básica da economia e referência para investimentos e política monetária. Crédito total (novas operações): cerca de 32,93% a.a. (outubro de 2026), somando recursos livres e direcionados. Recursos livres — Famílias: 62,6% a.a. (outubro de 2026). Recursos livres — Empresas: 25,1% a.a. (outubro de 2026). Como consultar por modalidade ou banco As taxas cobradas variam bastante conforme a modalidade (crédito pessoal, consignado, veículo, cartão, cheque especial), o perfil do cliente e a instituição financeira. Você pode filtrar por modalidade e banco na página de Taxas de Juros - Banco Central ou conferir séries históricas da taxa básica em Taxas de juros básicas – Histórico. Banco Central do Brasil +2 Se você busca a taxa de uma situação específica, me informe: Modalidade de crédito (empréstimo pessoal, consignado, veículo, cartão, etc.) ou investimento Mês ou data do contrato (se for para comparação ou revisão) Assim eu aponto a série ou a referência mais adequada para o seu caso.",
+        "fontes": [
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/controleinflacao/comunicadoscopom"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/estatisticas/estatisticasmonetariascredito"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/estatisticas/txjuros"
+          },
+          {
+            "fonte": "UOL Economia",
+            "link": "https://economia.uol.com.br/noticias/redacao/2026/12/09/selic-taxa-de-juros-copom-banco-central-dezembro-de-2026.ghtm"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/controleinflacao/taxaselic"
+          },
+          {
+            "fonte": "econograma.com.br",
+            "link": "https://econograma.com.br/graficos/juros-credito/"
+          },
+          {
+            "fonte": "Banco Central do Brasil",
+            "link": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+          },
+          {
+            "fonte": "SIJUR",
+            "link": "https://www.sijur.com.br/ferramentas/taxa-media-de-juros-bacen/"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Taxas de Juros",
+          "link": "https://www.bcb.gov.br/estatisticas/txjuros"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Taxa média de juros das operações de crédito - Pessoas físicas - Total - Conjunto de dados",
+          "link": "https://dadosabertos.bcb.gov.br/dataset/20716-taxa-media-de-juros-das-operacoes-de-credito---pessoas-fisicas---total"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Calculadora para achar taxa média de juros do Banco Central",
+          "link": "https://calculojuridico.com.br/juros-bacen/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Banco Central do Brasil",
+          "link": "https://www.bcb.gov.br/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Taxa média mensal de juros das operações de crédito com recursos livres - Pessoas físicas - Aquisição de veículos - Portal de Dados Abertos do Banco Central do Brasil",
+          "link": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Taxa média de juros do Bacen por modalidade e mês",
+          "link": "https://www.sijur.com.br/ferramentas/taxa-media-de-juros-bacen/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Taxas de juros de operações de crédito por instituição financeira – Médias dos últimos 5 dias - Conjunto de dados",
+          "link": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-juros-de-operacoes-de-credito"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Taxa Média de Juros Disponibilizada pelo Banco Central do Brasil",
+          "link": "https://www.reisrevisional.com.br/calculadoras/taxa-media-de-juros-disponibilizada-pelo-banco-central-do-brasil/"
+        }
+      ],
+      "mapa": []
+    }
+  ],
+  "serpNotes": {
+    "formato": "Texto e ferramentas: BC (txjuros, dados abertos, séries) ocupa o topo; calculadoras de sites jurídicos (cálculo jurídico, SIJUR, revisional) também. Sem mapa.",
+    "visaoDeIA": "Abre com Selic e médias mensais de crédito com números (não usados: mudam todo mês e não foram conferidos); depois aponta a página txjuros e o histórico. Cita várias páginas do BC, UOL, econograma e SIJUR.",
+    "concorrentes": "O próprio BC e calculadoras de revisional. Ângulo: passo a passo e diferença entre média por instituição (5 dias) e série mensal (SGS)."
+  },
+  "serpImpact": [
+    {
+      "dado": "Autocompletar 'histórico', '2026', '2025', '2024', '2023', '2022', '2021', 'series', 'sgs'; outras pesquisas 'Histórico', 'series'",
+      "efeito": "Seção 'Histórico: a taxa média de cada mês' (SGS, série 20716) e FAQ."
+    },
+    {
+      "dado": "Autocompletar 'hoje'; PAA 'Qual a taxa média de juros hoje?'",
+      "efeito": "FAQ de atualização com a defasagem de 14 dias úteis; números do dia não entraram (mudam e a página do site não é rotina mensal)."
+    },
+    {
+      "dado": "Autocompletar 'empréstimo pessoal', 'consignado', 'financiamento de veículo'; outras pesquisas 'cartão de crédito'",
+      "efeito": "Já cobertos pela escolha de modalidade (passo 3) e FAQ de veículo/imóvel."
+    },
+    {
+      "dado": "Autocompletar e outras pesquisas 'pessoa jurídica'",
+      "efeito": "Passo 2 menciona as modalidades PJ."
+    },
+    {
+      "dado": "PAA 'Como calcular a taxa média de juros do Banco Central?'",
+      "efeito": "Coberto pela metodologia (média ponderada) e pela seção de histórico."
+    },
+    {
+      "dado": "Documentação do BC (custo efetivo médio inclui encargos)",
+      "efeito": "Erro 3 corrigido: a média por instituição não é só juros."
+    },
+    {
+      "dado": "Visão de IA com Selic e médias numéricas; PAA 'últimos 20 anos'",
+      "efeito": "Não entraram: números mudam e não são o tema; série histórica explicada sem número."
+    },
+    {
+      "dado": "Autocompletar 'cédula de crédito bancário'",
+      "efeito": "Não entrou: é instrumento do contrato, não modalidade da tabela."
+    },
+    {
+      "dado": "Calculadoras de sites jurídicos nos orgânicos",
+      "efeito": "Link já existente para juros abusivos (referência usada pela Justiça)."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-15",
+      "tipo": "revisão com pesquisa (rotina diária, parte 4 da pauta)",
+      "mudancas": [
+        "Seção 'Histórico: a taxa média de cada mês' (SGS, série 20716)",
+        "Metodologia: custo efetivo médio com encargos; erro 3 corrigido",
+        "FAQ de atualização com a defasagem de 14 dias úteis; FAQ nova de histórico",
+        "Frase sem fonte ('bancos reduzem taxa...') reescrita"
+      ],
+      "tituloDescricao": "sem mudança"
+    }
+  ]
 }

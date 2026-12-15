@@ -8,16 +8,25 @@
       "sourceTitle": "Taxas de juros de operações de crédito",
       "sourceLocation": "https://www.bcb.gov.br/estatisticas/txjuros",
       "sourceType": "official",
-      "accessedAt": "2026-08-16"
+      "accessedAt": "2026-12-15"
     },
     {
       "claimId": "metodologia-medias",
-      "claimText": "As taxas por instituição divulgadas pelo BC são médias das operações contratadas nos cinco dias úteis do período de referência, ponderadas pelos valores concedidos.",
+      "claimText": "Taxas por instituição: médias aritméticas das taxas pactuadas nos cinco dias úteis de cada publicação, ponderadas pelos valores contratados; representam o custo efetivo médio (juros mais encargos fiscais e operacionais); atualização com defasagem habitual de 14 dias úteis (nota sobre a IN BCB 563/2024).",
       "sourceOrganization": "Banco Central do Brasil — Portal de Dados Abertos",
       "sourceTitle": "Taxas de juros de operações de crédito por instituição financeira — documentação",
       "sourceLocation": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-juros-de-operacoes-de-credito",
       "sourceType": "official",
-      "accessedAt": "2026-08-16"
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "claimId": "sgs-20716",
+      "claimText": "Série SGS 20716 'Taxa média de juros das operações de crédito - Pessoas físicas - Total': taxa média das novas operações contratadas no período no SFN, ponderada pelo valor das concessões, incluindo crédito livre e direcionado; periodicidade mensal (último dado consultado: 01/10/2026).",
+      "sourceOrganization": "Banco Central do Brasil",
+      "sourceTitle": "Portal de Dados Abertos — série 20716",
+      "sourceLocation": "https://dadosabertos.bcb.gov.br/dataset/20716-taxa-media-de-juros-das-operacoes-de-credito---pessoas-fisicas---total",
+      "sourceType": "official",
+      "accessedAt": "2026-12-15"
     }
   ]
 }

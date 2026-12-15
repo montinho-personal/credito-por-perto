@@ -9,10 +9,10 @@ tags: ["taxa-de-juros", "banco-central", "taxa-media", "comparacao"]
 authorId: "equipe-editorial"
 status: "published"
 publishedAt: "2026-08-16"
-updatedAt: "2026-08-27"
+updatedAt: "2026-12-15"
 featuredImage: "/images/articles/como-consultar-taxa-media-do-bc-capa.webp"
 imageAlt: "Como consultar a taxa média no BC, passo a passo: acesse o site do Banco Central, vá à área de Estatísticas e explore as Taxas de Juros — bcb.gov.br"
-sourceCheckedAt: "2026-08-16"
+sourceCheckedAt: "2026-12-15"
 contentType: "guide"
 ---
 
@@ -21,25 +21,35 @@ A taxa média de juros de cada modalidade de crédito, e de cada banco, é públ
 ## O passo a passo da consulta
 
 1. **Acesse** [bcb.gov.br/estatisticas/txjuros](https://www.bcb.gov.br/estatisticas/txjuros);
-2. **Escolha o tipo de cliente**: pessoa física;
+2. **Escolha o tipo de cliente**: pessoa física (a página também traz as modalidades de pessoa jurídica);
 3. **Escolha a modalidade exata do seu caso.** É o passo decisivo. "Crédito pessoal não consignado", "crédito consignado INSS", "crédito consignado privado", "aquisição de veículos" e afins são mercados diferentes, com médias muito diferentes;
 4. **Veja a lista por instituição.** O BC mostra a taxa média que cada banco praticou naquela modalidade no período. Os números aparecem em % ao mês e % ao ano, ordenáveis da menor para a maior;
 5. **Localize a média geral da modalidade e a posição do seu banco.** Anote as duas.
 
-O que esse número significa? A taxa de cada instituição é a **média das operações realmente contratadas** nos cinco dias úteis do período. Essa média é ponderada pelos valores concedidos, e a [documentação oficial](https://dadosabertos.bcb.gov.br/dataset/taxas-de-juros-de-operacoes-de-credito) detalha a metodologia. Não é taxa de tabela nem promessa. É o que os clientes daquele banco efetivamente pagaram.
+O que esse número significa? A taxa de cada instituição é a **média das operações realmente contratadas** nos cinco dias úteis do período. Essa média é ponderada pelos valores concedidos, e a [documentação oficial](https://dadosabertos.bcb.gov.br/dataset/taxas-de-juros-de-operacoes-de-credito) detalha a metodologia. Segundo a mesma documentação, essas taxas representam o **custo efetivo médio** para os clientes: os juros praticados **mais os encargos fiscais e operacionais** das operações. Não é taxa de tabela nem promessa. É o que os clientes daquele banco efetivamente pagaram.
 
 ## Os 3 erros que estragam a comparação
 
 <WarningBox title="Confira antes de tirar conclusões">
   <p><strong>1. Modalidade errada.</strong> Comparar seu crédito pessoal com a média do consignado (bem mais barata) gera indignação à toa. E o contrário esconde abuso. Confira no contrato qual é a modalidade exata.</p>
   <p><strong>2. Mensal × anual.</strong> A página mostra as duas. Seu contrato pode mostrar só uma. 3% ao mês não é 36% ao ano: é 42,58%. Converta na hora no <a href="/calculadoras/conversor-de-taxas/">conversor de taxas</a> — a explicação está em <a href="/juros-e-cet/taxa-mensal-e-taxa-anual/">taxa mensal × taxa anual</a>.</p>
-  <p><strong>3. Taxa × CET.</strong> A média do BC é de taxa de juros. Sua parcela embute também tarifas, IOF e seguros: o <a href="/juros-e-cet/o-que-e-cet/">Custo Efetivo Total</a>. Compare taxa com taxa, CET com CET.</p>
+  <p><strong>3. Taxa × CET.</strong> Pela documentação do BC, a taxa por instituição já inclui encargos fiscais e operacionais, mas é uma média de muitas operações. No seu contrato, olhe a taxa de juros e o <a href="/juros-e-cet/o-que-e-cet/">Custo Efetivo Total</a>, que soma juros, tarifas, tributos e seguros da sua operação, e compare sabendo dessa diferença.</p>
 </WarningBox>
+
+## Histórico: a taxa média de cada mês
+
+A página por instituição mostra os últimos cinco dias úteis. Para ver a **média de um mês passado** (o mês em que você assinou um contrato, por exemplo), o caminho são as **séries mensais** do Banco Central, no [Sistema Gerenciador de Séries Temporais (SGS)](https://www3.bcb.gov.br/sgspub/) e no [Portal de Dados Abertos](https://dadosabertos.bcb.gov.br/):
+
+- cada série traz a **taxa média das novas operações contratadas no mês**, ponderada pelo valor das concessões, para o total ou para uma modalidade;
+- exemplo: a série **20716**, "Taxa média de juros das operações de crédito – Pessoas físicas – Total", que soma crédito livre e direcionado ([conjunto de dados no portal](https://dadosabertos.bcb.gov.br/dataset/20716-taxa-media-de-juros-das-operacoes-de-credito---pessoas-fisicas---total));
+- há séries próprias por modalidade, como aquisição de veículos e crédito pessoal; no SGS, busque pelo nome da modalidade e escolha o período.
+
+A série mensal é a média do mercado inteiro naquela modalidade, não a de um banco. Para comparar com um contrato antigo, use a modalidade e o mês da contratação.
 
 ## O que fazer com o resultado
 
 - **Sua taxa está perto da média (ou abaixo)?** Proposta dentro do mercado. Ainda assim vale pedir propostas em 2–3 instituições, porque dentro da média há variação grande. A [calculadora de empréstimo](/calculadoras/emprestimo/) mostra quanto cada décimo de ponto custa até o fim do contrato;
-- **Está acima da média?** Use o próprio ranking como argumento de negociação. Bancos reduzem taxa quando o cliente demonstra alternativa real. A [portabilidade](/emprestimos/portabilidade-de-credito/) é o plano B com força de lei;
+- **Está acima da média?** Leve a comparação para a negociação e peça propostas em outras instituições. Para um contrato que você já tem, a [portabilidade](/emprestimos/portabilidade-de-credito/) é um direito regulamentado pelo CMN;
 - **Está muito acima** (múltiplos da média)? Aí a conversa muda de comparação para possível abuso. Os critérios estão em [juros abusivos: como saber se seu empréstimo está acima da média](/juros-e-cet/juros-abusivos-como-saber/), inclusive a referência usada pela Justiça.
 
 ## Perguntas frequentes
@@ -58,7 +68,11 @@ Sim. A mesma página cobre as principais modalidades de pessoa física. Isso inc
 
 ### De quanto em quanto tempo os dados mudam?
 
-A publicação é periódica e recente. As médias por instituição referem-se aos últimos cinco dias úteis divulgados. Para decisão de contratação, consulte na semana da proposta. Média de meses atrás pode não refletir o momento.
+As médias por instituição se referem a cinco dias úteis e são publicadas com defasagem: o próprio Banco Central fala em uma defasagem habitual de 14 dias úteis ([documentação](https://dadosabertos.bcb.gov.br/dataset/taxas-de-juros-de-operacoes-de-credito)). Por isso "a taxa média de hoje" é sempre a do período mais recente publicado. Para decisão de contratação, consulte na semana da proposta.
+
+### Como saber a taxa média de um ano ou mês anterior?
+
+Pelas séries mensais do Banco Central no SGS e no Portal de Dados Abertos, escolhendo a modalidade e o período. Elas trazem a média de todas as novas operações do mês, ponderada pelo valor concedido. O passo a passo está na seção "Histórico" acima.
 
 ### Existe jeito de baixar os dados?
 
