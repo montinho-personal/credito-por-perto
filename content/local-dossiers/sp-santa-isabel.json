@@ -17,7 +17,7 @@
       "organization": "Procon-SP",
       "documentTitle": "Municípios conveniados — Santa Isabel",
       "sourceLocation": "https://www.procon.sp.gov.br/santa-isabel/",
-      "checkedAt": "2026-08-16",
+      "checkedAt": "2026-12-16",
       "extractedFact": "Santa Isabel possui Procon municipal na Avenida Manoel Ferraz de Campos Sales, 175 — sala 1, Centro, com atendimento presencial e telefônico em dias úteis e e-mail institucional (procon@santaisabel.sp.gov.br).",
       "relevanceToReader": "É o canal da cidade para reclamar de contrato de crédito, cobrança indevida ou oferta enganosa sem precisar se deslocar a outro município."
     },
@@ -35,7 +35,7 @@
       "organization": "Procon Santa Isabel",
       "service": "Av. Manoel Ferraz de Campos Sales, 175 — sala 1, Centro; segunda a sexta das 9h às 16h, presencial e por telefone no mesmo horário; telefone (11) 4657-4453; e-mail procon@santaisabel.sp.gov.br",
       "officialSource": "https://www.procon.sp.gov.br/santa-isabel/",
-      "checkedAt": "2026-09-12"
+      "checkedAt": "2026-12-16"
     },
     {
       "organization": "Consumidor.gov.br (plataforma federal)",
@@ -66,8 +66,152 @@
     "Saber verificar correspondentes e instituições autorizadas protege quem tem menos opções presenciais na cidade"
   ],
   "pendingVerification": [
-    "Horários e telefone atuais do Procon municipal (confirmar antes de publicar horário específico)",
-    "Participação do município no Banco do Povo Paulista e endereço de atendimento, se houver",
-    "Endereço e horário do Banco do Povo vêm de notícia oficial da prefeitura — reconfirmar em página de serviço ou por telefone."
+    "Banco do Povo (Casa do Empreendedor): endereço, horário e telefone vêm de notícia da Prefeitura conferida em 29/08/2026; em 16/12/2026 o portal da Prefeitura respondeu erro 502 (duas tentativas). Reconfirmar quando o portal voltar.",
+    "E-mail do Procon (procon@santaisabel.sp.gov.br) não aparece no cadastro do Procon-SP; vem da conferência de 12/09/2026 — reconfirmar em página da Prefeitura."
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo santa isabel",
+      "data": "2026-12-16",
+      "aparelho": "mobile",
+      "local": "Santa Isabel,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "emprestimo santa isabel",
+        "empréstimo santa ines",
+        "empréstimo santa luzia",
+        "empréstimo santa rita"
+      ],
+      "pessoasTambemPerguntam": [
+        "Como conseguir 2.000 reais urgentemente?",
+        "Onde posso conseguir um empréstimo urgente?",
+        "Como conseguir R$ 500 urgentemente?",
+        "Qual banco libera empréstimo mesmo com o nome sujo?"
+      ],
+      "outrasPesquisas": [
+        "Empréstimo para negativado",
+        "Empréstimos",
+        "Empréstimo pessoal",
+        "Empréstimo para negativado liberado na hora",
+        "Empréstimo na hora via Pix para negativado",
+        "Banco que libera empréstimo na hora",
+        "Empréstimos Crefisa",
+        "Qual banco libera empréstimo na hora online",
+        "Tabela de empréstimo da Crefisa Bolsa Família",
+        "Empréstimo fácil",
+        "Empréstimo para negativado liberado na hora online",
+        "Empréstimo de 500 reais online para negativado"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "LP BANK atua como consultor financeiro, help! Loja de Crédito funciona como instituição financeira e Neusinha & LeCred combina loja de roupa com atendimento de crédito.",
+          "Qual modalidade de crédito você busca, como empréstimo consignado, crédito pessoal ou antecipação do FGTS, e qual valor aproximado você precisa?"
+        ],
+        "fontes": []
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Crefisa, Contrate agora mesmo seu empréstimo com responsabilidade.",
+          "link": "https://www.crefisa.com.br/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Trabalhadores CLT de Santa Isabel já podem acessar crédito consignado em todos os bancos",
+          "link": "https://www.oisabelense.com.br/noticia/trabalhadores-clt-de-santa-isabel-ja-podem-acessar-credito-consignado-em-todos-os-bancos"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Creditas: Empréstimo com a menor taxa do mercado",
+          "link": "https://www.creditas.com/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Empréstimo Consignado em Santa Isabel SP",
+          "link": "https://mais.lincredfacil.com.br/produto/emprestimo-consignado-santa-isabel-sp/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "CashMe: Empréstimos e Financiamentos Online",
+          "link": "https://www.cashme.com.br/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Master Cred - Empréstimos e Financiamentos | Santa Isabel PA",
+          "link": "https://www.facebook.com/mastercredsip/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Empresta Capital | Crédito fácil, rápido e sem burocracias.",
+          "link": "https://emprestacapital.com.br/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Casa do Crédito | Soluções financeiras completas",
+          "link": "https://casadocredito.com.br/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Empréstimo Pessoal",
+          "link": "https://www.crefisa.com.br/para-voce/emprestimo-pessoal/"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": null,
+          "tipo": null,
+          "nota": null,
+          "avaliacoes": null
+        },
+        {
+          "posicao": 2,
+          "titulo": "LP BANK",
+          "tipo": "Consultor financeiro",
+          "nota": 5,
+          "avaliacoes": 234
+        },
+        {
+          "posicao": 3,
+          "titulo": "Neusinha & LeCred",
+          "tipo": "Loja de Roupa",
+          "nota": 5,
+          "avaliacoes": 2
+        },
+        {
+          "posicao": 4,
+          "titulo": "help! Loja de Crédito",
+          "tipo": "Instituição financeira",
+          "nota": null,
+          "avaliacoes": null
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Busca local: mapa com consultor financeiro (5,0; 234 avaliações), loja de roupa que atende crédito e loja de crédito; orgânicos de financeiras nacionais, jornal local (Crédito do Trabalhador), correspondente e página de rede social de outra Santa Isabel (PA).",
+    "visaoDeIA": "Em duas etapas; só descreve os três negócios do mapa e pergunta a modalidade. Sem fontes listadas.",
+    "concorrentes": "Nenhum guia local; o guia do site cobre o que o mapa mostra sem citar marcas."
+  },
+  "serpImpact": [
+    {
+      "dado": "Mapa: loja de roupa com atendimento de crédito",
+      "efeito": "Item novo: loja de outro ramo funciona como correspondente, com a mesma checagem."
+    },
+    {
+      "dado": "Autocompletar: Santa Inês, Santa Luzia, Santa Rita",
+      "efeito": "Frase de outras cidades atualizada."
+    },
+    {
+      "dado": "PAA: R$ 500 e R$ 2.000 urgentes, onde conseguir empréstimo urgente, nome sujo",
+      "efeito": "Já cobertos (links para negativado e dinheiro urgente)."
+    },
+    {
+      "dado": "Outras pesquisas com marca (Crefisa, tabela Bolsa Família)",
+      "efeito": "Não entraram: marca; Bolsa Família já coberto sem marca."
+    },
+    {
+      "dado": "Conferência oficial",
+      "efeito": "Procon reconfirmado no Procon-SP (16/12/2026), sem mudança; Banco do Povo com a data da conferência declarada, porque o portal da Prefeitura estava fora do ar."
+    }
   ]
 }
