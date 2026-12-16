@@ -60,6 +60,9 @@ Sem outros temas novos: os itens abertos das ondas 1 a 7 e da trilha local já v
 - **A partir de 05/03/2027:** conferir se a MP nº 1.393/2026 virou lei ou perdeu a eficácia (prazo final 4/3/2027) e atualizar `feirao-limpa-nome` e `como-negociar-dividas`. Antes disso, se a Agência Senado noticiar votação na comissão mista (relatório previsto para o início de dezembro de 2026), conferir o texto aprovado.
 - ~~**A partir de 28/11/2026:** atualizar `sp-tiete` (título e abertura) depois do recesso do Procon de 9 a 27/11.~~ Feito em 28/11/2026 (corpo e abertura; título e descrição foram como proposta).
 - **Rotina mensal de alerta (dezembro/2026):** a página do INSS sobre consignação (atualizada em 28/10/2026) fala em redução dos limites da margem a partir de 2027, que não aparece no texto da Lei 10.820 na Câmara. Conferir a fonte normativa antes de mexer em `consignado-para-quem-recebe-bpc`, `margem-consignavel` e `emprestimo-consignado`.
+- **Até 1º/7/2027:** revisar as páginas de cartão e de negativado para as Resoluções BCB nº 610 e CMN nº 5.350 (limite de quem usa o rotativo; crédito sem garantia para quem está 90 dias em atraso). Lista em `docs/seo/alertas-de-regra.md`.
+- **Até 31/3/2027 e 1º/7/2027:** Resoluções BCB nº 602 (bloqueio de ofertas), 601 (Painel de Dívidas) e 603 (crédito no Pix); conferir as datas no texto e revisar as páginas listadas em `docs/seo/alertas-de-regra.md`.
+- **Próxima rotina mensal (16/01/2027):** conferir na fonte do CNPS se o teto de juros do consignado INSS (1,85% ao mês no site) mudou; ler a Resolução Conjunta nº 22 (cessão de crédito) para `divida-vendida-para-outra-empresa`.
 
 ## 3. Materiais para baixar (PDF, imagem)
 
@@ -181,7 +184,26 @@ Já revisadas com SerpApi (fora da contagem):
 | 103 | 09/11/2026 | Empréstimo em Santo Antônio de Posse (SP): Procon e Banco do Povo no mesmo balcão, ao lado do Poupatempo — `sp-santo-antonio-de-posse` | guia de cidade | Santo Antônio de Posse (cidade da página) |
 | 104 | 09/11/2026 | Empréstimo em Tietê (SP): o Procon fecha até 27 de novembro, e o que fazer enquanto isso — `sp-tiete` | guia de cidade | Tietê (cidade da página) |
 
-## 5. Capas pendentes
+## 5. Ideias da rotina mensal (visão de IA e "As pessoas também perguntam")
+
+### Dezembro de 2026 (16/12/2026)
+
+Na ordem em que eu faria (sugestão; nada é escrito sem o Renato escolher):
+
+| Grupo | Tema e busca | Onde | Motivo |
+| --- | --- | --- | --- |
+| Vale um artigo (com data) | "Painel de Dívidas Consolidadas": o que é e como usar (Res. BCB nº 601) | artigo novo perto da vigência (julho de 2027) | Ferramenta nova obrigatória; fonte oficial já existe; sem página no site |
+| Vale um artigo (com data) | Bloquear ofertas de empréstimo (Res. BCB nº 602) | artigo novo ou seção em `como-identificar-golpes-de-emprestimo`, perto de 31/3/2027 | Busca previsível quando a regra valer; fonte oficial |
+| Cabe em página existente | "Baixa da restrição em até 5 dias úteis depois de pagar" (visão de IA de "como limpar o nome"); "O que acontece depois de limpar o nome?" (PAA) | `como-limpar-o-nome` | Só com a fonte oficial lida (súmula do STJ ou norma) |
+| Cabe em página existente | "Quem ganha R$ 1.500 pode pegar quanto?", "Qual a margem consignável hoje?", "Quando libera a nova margem 2026?" (PAA) | `margem-consignavel` | Conta com a regra da margem; "nova margem" depende da fonte oficial da redução de 2027 (alerta do INSS) |
+| Cabe em página existente | "Quanto fica R$ 20.000 em 48 vezes?", "parcela de R$ 5.000", "Quanto fica 20 mil no consignado?" (PAA) | calculadoras de empréstimo e de margem | Resposta é a ferramenta; exemplo hipotético com taxa declarada |
+| Cabe em página existente | "Como simular empréstimo pelo CPF?" (PAA) | `emprestimo-na-hora` ou calculadora | Explicar que simular não exige CPF e que a proposta com CPF já é consulta |
+| Cabe em página existente | "Quando começa o feirão limpa nome 2026?" (PAA) | `feirao-limpa-nome` | Só com data oficial do Serasa/Procon do próximo feirão |
+| Cabe em página existente | "Como conseguir R$ 500 / 2.000 / 10 mil urgentemente" (PAA de negativado) | `dinheiro-urgente` | Já existe; conferir se responde sem promessa |
+| Não recomendo | "Qual o melhor banco para consignado / portabilidade / simular", "Qual banco libera para nome sujo" | — | Recomendação e marca |
+| Não recomendo | "Qual é o valor para limpar o nome?" | — | Depende de cada dívida |
+
+## 6. Capas pendentes
 
 Padrão do site: capa própria gerada por IA na identidade do portal, `public/images/articles/<slug>-capa.webp`, 1600×900, com `imageAlt` e registro no lote de `data/asset-origins.json` (ver `docs/image-licensing-policy.md`). Sem crédito para fazer no padrão, o artigo sai sem capa e entra aqui. Nada de capa improvisada.
 
