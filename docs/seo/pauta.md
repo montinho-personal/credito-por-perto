@@ -103,7 +103,7 @@ Já revisadas com SerpApi (fora da contagem):
 | ~~22~~ | ~~06/08/2026~~ | ~~Portabilidade de crédito: como levar sua dívida para juros menores — `portabilidade-de-credito`~~ — revisado com pesquisa em 14/12/2026 | artigo | São Paulo |
 | ~~23~~ | ~~16/08/2026~~ | ~~Taxa média de juros: como consultar no Banco Central (passo a passo) — `como-consultar-taxa-media-do-bc`~~ — revisado com pesquisa em 15/12/2026 (a linha da parte 2 sobre taxas do mês continua dependendo de rotina mensal) | artigo | São Paulo |
 | ~~24~~ | ~~16/08/2026~~ | ~~Empréstimo em Santa Isabel (SP): guia para contratar com segurança — `sp-santa-isabel`~~ — revisado com pesquisa em 16/12/2026 (portal da Prefeitura fora do ar; Banco do Povo a reconfirmar) | guia de cidade | Santa Isabel (cidade da página) |
-| 25 | 16/08/2026 | Empréstimo em Santana de Parnaíba (SP): onde buscar e como se proteger — `sp-santana-de-parnaiba` | guia de cidade | Santana de Parnaíba (cidade da página) |
+| ~~25~~ | ~~16/08/2026~~ | ~~Empréstimo em Santana de Parnaíba (SP): onde buscar e como se proteger — `sp-santana-de-parnaiba`~~ — revisado com pesquisa em 17/12/2026 (Banco do Povo mudou para o Poupatempo; dado corrigido) | guia de cidade | Santana de Parnaíba (cidade da página) |
 | 26 | 16/08/2026 | Guia completo do empréstimo: da decisão à assinatura (e depois) — `guia-completo-de-emprestimo` | artigo | São Paulo |
 | 27 | 16/08/2026 | Empréstimo em Carapicuíba (SP): opções, Procon e contratação segura — `sp-carapicuiba` | guia de cidade | Carapicuíba (cidade da página) |
 | 28 | 16/08/2026 | Empréstimo em Itapevi (SP): guia do trabalhador e canais da cidade — `sp-itapevi` | guia de cidade | Itapevi (cidade da página) |

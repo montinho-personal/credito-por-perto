@@ -17,16 +17,16 @@
       "organization": "Procon-SP",
       "documentTitle": "Municípios conveniados — Santana de Parnaíba",
       "sourceLocation": "https://www.procon.sp.gov.br/santana-de-parnaiba/",
-      "checkedAt": "2026-09-12",
-      "extractedFact": "Santana de Parnaíba possui atendimento municipal de defesa do consumidor (Procon). O endereço NÃO fecha entre fontes oficiais: o cadastro da Fundação Procon-SP registra Avenida Tenente Marques, 5297 — Jardim do Luar (Fazendinha), telefone (11) 4622-8250, seg a sex 9h-17h e sáb 9h-13h; a plataforma de serviços da Prefeitura aponta endereço diverso. A Rua XV de Novembro, 625, é o endereço do PAT e do Banco do Povo.",
+      "checkedAt": "2026-12-17",
+      "extractedFact": "Cadastro da Fundação Procon-SP (17/12/2026): Procon (Posto Centro Histórico), Avenida Tenente Marques, 5297 – Jardim do Luar (Fazendinha), CEP 06529-001, fone (11) 4622-8250; atendimento presencial de segunda a sexta das 9h às 17h e sábado das 9h às 13h; aviso de que os técnicos não ligam cobrando pagamento.",
       "relevanceToReader": "Divergência declarada: o leitor precisa confirmar por telefone antes de se deslocar."
     },
     {
       "organization": "Prefeitura de Santana de Parnaíba",
       "documentTitle": "Plataforma de Serviços Digitais — Procon (Secretaria de Emprego e Desenvolvimento Econômico)",
       "sourceLocation": "https://prefeitura.santanadeparnaiba.sp.gov.br/Plataforma/semedes/procon",
-      "checkedAt": "2026-08-16",
-      "extractedFact": "O Procon municipal é vinculado à Secretaria de Emprego e Desenvolvimento Econômico e divulga canal de atendimento também por WhatsApp.",
+      "checkedAt": "2026-12-17",
+      "extractedFact": "Página do Procon na Prefeitura (17/12/2026): atendimento inteiramente presencial; documentos: RG e CPF, comprovante de residência, documentação da reclamação e dados do fornecedor (CNPJ). Não informa endereço.",
       "relevanceToReader": "O morador consegue abrir reclamação sem ir presencialmente ao Centro."
     },
     {
@@ -34,16 +34,24 @@
       "documentTitle": "Banco do Povo Paulista em Santana de Parnaíba",
       "sourceLocation": "https://www.santanadeparnaiba.sp.gov.br/banco-povo.html",
       "checkedAt": "2026-08-16",
-      "extractedFact": "O município participa do Banco do Povo Paulista (microcrédito do Governo do Estado em parceria com a prefeitura), com atendimento divulgado no PAT do Centro (Rua XV de Novembro, 625) e no Espaço Empresário Empreendedor (Rua Netuno, 49).",
+      "extractedFact": "O município participa do Banco do Povo Paulista (microcrédito do Governo do Estado em parceria com a prefeitura), com atendimento divulgado no PAT do Centro (Rua XV de Novembro, 625) e no Espaço Empresário Empreendedor (Rua Netuno, 49). (substituída em 17/12/2026 pela página da Plataforma da Prefeitura, que traz o endereço atual no Poupatempo).",
       "relevanceToReader": "Empreendedores da cidade têm uma linha pública de microcrédito como alternativa ao crédito comercial mais caro."
+    },
+    {
+      "organization": "Prefeitura de Santana de Parnaíba",
+      "documentTitle": "Plataforma de Serviços — Banco do Povo",
+      "sourceLocation": "https://prefeitura.santanadeparnaiba.sp.gov.br/Plataforma/semedes/bancodopovo",
+      "checkedAt": "2026-12-17",
+      "extractedFact": "Banco do Povo Paulista – Sala do Empreendedor (Poupatempo Santana de Parnaíba), Avenida Tenente Marques, 5297 – Fazendinha; WhatsApp (11) 97549-1922; e-mail santanaparnaiba@bancodopovo.sp.gov.br; segunda a sexta 9h–17h e sábado 9h–13h; sem agendamento. Quem pode: negócio formal (EI, MEI, ME, LTDA, EPP, produtor rural com CNPJ), informal que comprove atividade, quem vai começar com plano; atividade no município; sem restrição no Serasa/Cadin Estadual; curso de qualificação. Prazo até 24 meses (sem CNPJ) ou 30 meses (com CNPJ), carência até 60 dias; boleto; não faz empréstimo pessoal; comprovação do uso do crédito.",
+      "relevanceToReader": "Endereço e regras atuais do microcrédito público na cidade."
     }
   ],
   "consumerProtectionResources": [
     {
       "organization": "Procon Santana de Parnaíba",
-      "service": "Atendimento presencial ao consumidor — endereço divergente entre fontes oficiais (Fundação Procon-SP registra Av. Tenente Marques, 5297 — Jardim do Luar/Fazendinha, tel. (11) 4622-8250; plataforma da Prefeitura aponta outro). Confirmar pelo (11) 4622-7500 antes de ir",
+      "service": "Av. Tenente Marques, 5297 — Jardim do Luar (Fazendinha), tel. (11) 4622-8250; seg. a sex. 9h–17h, sáb. 9h–13h (cadastro Procon-SP, 17/12/2026); atendimento presencial com RG, CPF, comprovante de residência, documentos e CNPJ do fornecedor (página da Prefeitura).",
       "officialSource": "https://www.procon.sp.gov.br/santana-de-parnaiba/",
-      "checkedAt": "2026-09-12"
+      "checkedAt": "2026-12-17"
     },
     {
       "organization": "Consumidor.gov.br (plataforma federal)",
@@ -55,9 +63,9 @@
   "verifiedLocalPrograms": [
     {
       "program": "Banco do Povo Paulista — Santana de Parnaíba",
-      "detail": "Duas portas de atendimento: PAT Centro, Rua 15 de Novembro, 625, e Espaço Empresário Empreendedor, Rua Netuno, 49. A prefeitura informa que o atendimento na unidade não exige agendamento.",
-      "officialSource": "https://prefeitura.santanadeparnaiba.sp.gov.br/Plataforma/semedes/banco-do-povo",
-      "checkedAt": "2026-08-29"
+      "detail": "Sala do Empreendedor, Poupatempo Santana de Parnaíba, Av. Tenente Marques, 5297 — Fazendinha; seg. a sex. 9h–17h e sáb. 9h–13h; WhatsApp (11) 97549-1922; sem agendamento.",
+      "officialSource": "https://prefeitura.santanadeparnaiba.sp.gov.br/Plataforma/semedes/bancodopovo",
+      "checkedAt": "2026-12-17"
     }
   ],
   "verifiedServiceInformation": [
@@ -81,8 +89,153 @@
     "O Banco do Povo Paulista pode substituir crédito comercial caro para empreendedores elegíveis"
   ],
   "pendingVerification": [
-    "Horários de funcionamento e telefones atuais do Procon municipal (confirmar por telefone antes de publicar horário específico)",
-    "Condições vigentes (limites e taxas) do Banco do Povo Paulista no atendimento local",
-    "Endereço vigente do Procon municipal: as fontes oficiais divergem (Fundação Procon-SP × plataforma da Prefeitura). Requer confirmação por telefone junto à Prefeitura."
+    "Página de consignados do instituto de previdência municipal (prev.santanadeparnaiba.sp.gov.br/pagina/80_Consignados.html) bloqueada por verificação anti-robô em 17/12/2026; ler antes de citar regras de consignado do servidor/aposentado municipal.",
+    "Telefone da Prefeitura (11) 4622-7500 não foi reconfirmado em 17/12/2026 e saiu do guia."
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo santana de parnaíba",
+      "data": "2026-12-17",
+      "aparelho": "mobile",
+      "local": "Santana de Parnaiba,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "emprestimo santana de parnaiba",
+        "emprestimo consignado santana de parnaiba",
+        "empréstimo santana financeira",
+        "empréstimo santana do livramento",
+        "empréstimo santana",
+        "empréstimo parnaíba"
+      ],
+      "pessoasTambemPerguntam": [
+        "Onde posso fazer um empréstimo urgente?",
+        "Como conseguir R$ 500 urgentemente?",
+        "Como conseguir 10.000 reais urgentemente?",
+        "Estou precisando de 300 reais urgentemente.?"
+      ],
+      "outrasPesquisas": [
+        "Consignado Santana de Parnaíba",
+        "Emprestimo servidor santana de parnaíba",
+        "Banco do Povo empréstimo",
+        "RH web Santana de Parnaíba",
+        "Banco do Povo empréstimo MEI",
+        "Holerite Santana de Parnaíba",
+        "Folha de ponto Santana de Parnaíba",
+        "Banco do Povo simulação",
+        "Santana de parnaíba rf1 consig",
+        "Caixa santana de parnaiba",
+        "Estatuto do servidor Santana de Parnaíba",
+        "Sindicato dos servidores públicos de santana de parnaíba"
+      ],
+      "visaoDeIA": {
+        "texto": [],
+        "fontes": []
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Banco do Povo",
+          "link": "https://prefeitura.santanadeparnaiba.sp.gov.br/Plataforma/semedes/bancodopovo"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Empréstimo Empreendedores - Associação Comercial Industrial Serviços e Educacional de Santana de Parnaíba404 - Página não encontrada",
+          "link": "https://www.acisesp.org.br/emprestimo-empreendedores"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Serviços > Consignados",
+          "link": "https://prev.santanadeparnaiba.sp.gov.br/pagina/80_Consignados.html"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Antecipação de Recebíveis e Capital de Giro em Santana de Parnaíba - SP",
+          "link": "https://bandeirantesapoioaocredito.com.br/credito/santana-de-parnaiba"
+        },
+        {
+          "posicao": 5,
+          "titulo": "O Fundo de Investimentos de Crédito Produtivo Popular de São Paulo, Banco do Povo ...",
+          "link": "https://www.santanadeparnaiba.sp.gov.br/banco-povo.html"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Desenvolve SP",
+          "link": "https://www.desenvolvesp.com.br/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Empréstimo na Conta de Luz em Santana de Parnaíba SP",
+          "link": "https://mais.lincredfacil.com.br/produto/emprestimo-na-conta-de-luz-santana-de-parnaiba-sp/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Credfacil Emprestimos Unidade Santana DE Parnaiba (@credfacilemprestimos.unidadesantanadeparnaiba)",
+          "link": "https://www.facebook.com/credfacilemprestimos.unidadesantanadeparnaiba/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Crédito simples em Santana De Parnaiba, SP - CredBrasil",
+          "link": "https://www.credbrasil.coop.br/credito-simples-santana-de-parnaiba-sp"
+        },
+        {
+          "posicao": 10,
+          "titulo": "em Parnaíba, conte com o atendimento do agente de crédito Evandro Sousa! Quem sonha em abrir o próprio negócio ou investir no crescimento da empresa pode contar",
+          "link": "https://www.instagram.com/reel/DaV5Eq7Jf7c/"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": "BMG Empréstimos",
+          "tipo": "Agência de empréstimos",
+          "nota": 4,
+          "avaliacoes": 4
+        },
+        {
+          "posicao": 2,
+          "titulo": "EMPRÉSTIMOS SEM BUROCRACIA",
+          "tipo": "Instituição financeira",
+          "nota": 5,
+          "avaliacoes": 1
+        },
+        {
+          "posicao": 3,
+          "titulo": "Credflex Promotora e Serviços de Crédito",
+          "tipo": "Agência de empregos temporários",
+          "nota": null,
+          "avaliacoes": null
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Busca local com mapa (agência de empréstimos, 'instituição financeira' sem burocracia, promotora); sem visão de IA. 1º orgânico é a página do Banco do Povo da Prefeitura; 3º, a página de consignados do instituto de previdência municipal.",
+    "visaoDeIA": "Não apareceu.",
+    "concorrentes": "Prefeitura no topo; depois associação comercial (404), correspondentes, Desenvolve SP, cooperativa e redes sociais. Nenhum guia local."
+  },
+  "serpImpact": [
+    {
+      "dado": "1º orgânico: página do Banco do Povo da Prefeitura",
+      "efeito": "Conferência revelou o endereço novo (Poupatempo, Av. Tenente Marques, 5297) e as regras; seção do microcrédito reescrita e dado antigo (PAT do Centro, Rua Netuno) retirado."
+    },
+    {
+      "dado": "Outras pesquisas 'Banco do Povo empréstimo', 'MEI', 'simulação'",
+      "efeito": "Regras de quem pode pedir, prazos e link do simulador; FAQ nova sobre negativado e uso pessoal."
+    },
+    {
+      "dado": "Outras pesquisas de servidor (RH web, holerite, folha de ponto, consignado, rf1 consig, estatuto, sindicato)",
+      "efeito": "Seção de servidor mantida; página de consignados do instituto de previdência bloqueada, anotada como pendência."
+    },
+    {
+      "dado": "PAA urgente (R$ 300, R$ 500, R$ 10.000)",
+      "efeito": "Já coberto pelo link de dinheiro urgente."
+    },
+    {
+      "dado": "Autocompletar 'santana financeira', 'santana do livramento', 'parnaíba'; outras pesquisas 'Caixa'",
+      "efeito": "Não entraram: outras cidades e marca."
+    },
+    {
+      "dado": "Conferência do Procon",
+      "efeito": "Divergência de endereço deixou de existir nas páginas oficiais: Procon-SP registra Av. Tenente Marques, 5297, com horário novo (inclui sábado); a Prefeitura não informa endereço e pede documentos. Seção reescrita."
+    }
   ]
 }
