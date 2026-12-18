@@ -32,7 +32,11 @@
     "FAQ"
   ],
   "uniqueExamples": [],
-  "proposedVisuals": ["Tabela de modalidades", "ChecklistBox por etapa", "KeyTakeaways"],
+  "proposedVisuals": [
+    "Tabela de modalidades",
+    "ChecklistBox por etapa",
+    "KeyTakeaways"
+  ],
   "pagesThatMayCompete": [
     "/emprestimos/emprestimo-pessoal/",
     "/organizacao-financeira/quando-vale-a-pena-fazer-emprestimo/",
@@ -43,5 +47,181 @@
     "Passo a passo interno de comparação (link)",
     "Anatomia de golpes (links ao cluster de segurança)"
   ],
-  "publicationDecision": "create"
+  "publicationDecision": "create",
+  "serpEvidence": [
+    {
+      "busca": "como fazer empréstimo",
+      "data": "2026-12-18",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "como fazer empréstimo do bolsa família",
+        "como fazer empréstimo do bolsa família pelo caixa tem",
+        "como fazer empréstimo no caixa tem",
+        "como fazer empréstimo no nubank",
+        "como fazer empréstimo na conta de luz",
+        "como fazer empréstimo clt",
+        "como fazer empréstimo na caixa econômica",
+        "como fazer empréstimo pela carteira de trabalho",
+        "como fazer empréstimo do fgts",
+        "como fazer empréstimo reforma casa brasil",
+        "como fazer empréstimo pelo mei",
+        "como fazer empréstimo na caixa pelo aplicativo",
+        "como fazer empréstimo no picpay",
+        "como fazer empréstimo no mercado pago",
+        "como fazer empréstimo consignado pelo inss"
+      ],
+      "pessoasTambemPerguntam": [
+        "Qual o banco mais fácil de dar empréstimo?",
+        "Como conseguir 10.000 reais urgentemente?",
+        "Quanto fica um empréstimo de 20 mil?",
+        "Tem como pegar empréstimo só com o CPF?"
+      ],
+      "outrasPesquisas": [
+        "Como fazer empréstimo no Nubank",
+        "Como fazer empréstimo na Caixa",
+        "Como fazer empréstimo no Banco",
+        "Como fazer empréstimo pessoal",
+        "Como fazer empréstimo no Inter",
+        "Empréstimo Nubank simulação",
+        "Como fazer empréstimo no PicPay",
+        "Como fazer empréstimo no Nubank sem ser FGTS",
+        "Como fazer empréstimo no Mercado Pago",
+        "Como fazer empréstimo no Nubank sendo de menor",
+        "Empréstimo pessoal para negativado",
+        "Como fazer empréstimo no Banco do Brasil"
+      ],
+      "visaoDeIA": {
+        "texto": "Para fazer um empréstimo no Brasil, o caminho mais direto é escolher a modalidade adequada ao seu perfil, simular as condições nos canais oficiais do seu banco ou de plataformas comparadoras e assinar o contrato após conferir o Custo Efetivo Total (CET). Passo a passo para contratar Defina o valor e o orçamento: Calcule exatamente quanto precisa e veja se a parcela cabe no seu mês sem apertar as despesas essenciais. Separe os documentos: Tenha em mãos documento de identificação (RG ou CNH), CPF regularizado, dados cadastrais e comprovantes de renda ou residência (quando exigidos). Simule e compare: Faça simulações no app do seu banco ou em comparadores (a aprovação depende da análise de crédito de cada instituição). Confira o CET e o contrato: Compare juros, prazo, valor da parcela, valor total e CET (que reúne juros, tarifas, tributos e seguros incluídos). Finalize a contratação: Confirme apenas no app, site oficial ou agência e guarde o contrato. Principais tipos de empréstimo Empréstimo pessoal: Uso livre e contratação rápida, geralmente mais acessível no banco onde você já tem relacionamento. Consignado: Parcelas descontadas direto da folha ou benefício (INSS, setor público ou CLT elegível); costuma ter juros menores, mas exige convênio e margem. Com garantia: Usa imóvel ou veículo para buscar taxas menores ou valores maiores, com risco de perder o bem em caso de inadimplência. Antecipação: Adianta valores como FGTS, 13º ou restituição, abatidos no recebimento futuro. Onde simular e começar Você pode conferir condições diretamente em páginas oficiais como o Empréstimo Pessoal CAIXA, Empréstimos Nubank ou Empréstimo Pessoal | Itaú, além de consultar o app do seu banco atual. Cuidados contra golpes Desconfie de ofertas com \"aprovação garantida\", links encurtados ou me",
+        "fontes": [
+          {
+            "fonte": "www.santander.com.br",
+            "link": "https://www.santander.com.br/blog/para-voce/como-fazer-um-emprestimo/"
+          },
+          {
+            "fonte": "Mercado Pago",
+            "link": "https://www.mercadopago.com.br/blog/como-obter-emprestimo"
+          },
+          {
+            "fonte": "Crefisa",
+            "link": "https://www.crefisa.com.br/para-voce/emprestimo-pessoal/"
+          },
+          {
+            "fonte": "Nubank",
+            "link": "https://nubank.com.br/nu/emprestimos"
+          },
+          {
+            "fonte": "Caixa",
+            "link": "https://www.caixa.gov.br/voce/credito-financiamento/emprestimo/emprestimo-pessoal/Paginas/default.aspx"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=5&v=U5wUyLh4AQM"
+          },
+          {
+            "fonte": "YouTube",
+            "link": "https://www.youtube.com/watch?t=12&v=rr8E8B-3zGM"
+          },
+          {
+            "fonte": "Itau",
+            "link": "https://www.itau.com.br/emprestimos-financiamentos/emprestimo-pessoal"
+          },
+          {
+            "fonte": "Banco do Brasil",
+            "link": "https://www.bb.com.br/site/pra-voce/emprestimo/emprestimo-pessoal/"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Empréstimo Pessoal",
+          "link": "https://www.caixa.gov.br/voce/credito-financiamento/emprestimo/emprestimo-pessoal/Paginas/default.aspx"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Empréstimos seguros e sem burocracia",
+          "link": "https://nubank.com.br/nu/emprestimos"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Empréstimo Pessoal | Peça Online e Simule | Itaú",
+          "link": "https://www.itau.com.br/emprestimos-financiamentos/emprestimo-pessoal"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Empréstimo Pessoal",
+          "link": "https://www.crefisa.com.br/para-voce/emprestimo-pessoal/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Empréstimo pessoal BB com simulação 100% online - Portal BB",
+          "link": "https://www.bb.com.br/site/pra-voce/emprestimo/emprestimo-pessoal/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Empréstimos | Valia Institucional",
+          "link": "https://www.valia.com.br/emprestimos"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Como fazer um empréstimo: documentos e cuidados – Blog Santander",
+          "link": "https://www.santander.com.br/blog/para-voce/como-fazer-um-emprestimo/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Empréstimo Pessoal",
+          "link": "https://nubank.com.br/nu/emprestimos/pessoal"
+        }
+      ],
+      "mapa": []
+    }
+  ],
+  "serpNotes": {
+    "formato": "Páginas de produto de bancos (Caixa, Nubank, Itaú, Crefisa, BB) e vídeos; sem mapa.",
+    "visaoDeIA": "Passo a passo (valor e orçamento, documentos, simular, conferir CET, assinar), tipos de empréstimo, onde simular (bancos) e golpes. Cita Santander, Mercado Pago, Crefisa, Nubank, Caixa, Itaú, BB e 2 vídeos.",
+    "concorrentes": "Só bancos vendendo produto; o guia neutro da jornada inteira é o ângulo livre."
+  },
+  "serpImpact": [
+    {
+      "dado": "Autocompletar 'bolsa família', 'caixa tem', 'conta de luz', 'clt', 'carteira de trabalho', 'fgts', 'reforma casa brasil', 'mei', 'consignado pelo inss'",
+      "efeito": "Atalhos por perfil ampliados (Bolsa Família, FGTS, conta de luz, programas do governo, MEI)."
+    },
+    {
+      "dado": "PAA 'Tem como pegar empréstimo só com o CPF?'",
+      "efeito": "FAQ com a Circular BCB 3.978."
+    },
+    {
+      "dado": "Outras pesquisas 'sendo de menor'",
+      "efeito": "FAQ com o Código Civil (arts. 4º, 5º, 588 e 589)."
+    },
+    {
+      "dado": "PAA 'Qual o banco mais fácil?'",
+      "efeito": "FAQ sem indicar banco, com link para empréstimo mais fácil de aprovar."
+    },
+    {
+      "dado": "PAA 'Quanto fica um empréstimo de 20 mil?'; 'como conseguir 10 mil urgentemente'",
+      "efeito": "Já cobertos pela calculadora (etapa 2) e por dinheiro urgente."
+    },
+    {
+      "dado": "Visão de IA (conferir CET antes de assinar)",
+      "efeito": "Etapa 3 com a Res. CMN 4.881; etapa 5 com o CDC art. 52, § 2º."
+    },
+    {
+      "dado": "Outras pesquisas por banco (Nubank, Caixa, Inter, PicPay, Mercado Pago, BB)",
+      "efeito": "Não entraram: marca."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-18",
+      "tipo": "revisão com pesquisa (rotina diária, parte 4 da pauta)",
+      "mudancas": [
+        "Atalhos por perfil ampliados",
+        "CET com a Res. CMN 4.881; quitação com o CDC art. 52, § 2º",
+        "Três FAQs: só com o CPF, menor de idade, banco mais fácil"
+      ],
+      "tituloDescricao": "sem mudança"
+    }
+  ]
 }

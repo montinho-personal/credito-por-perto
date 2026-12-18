@@ -3,12 +3,12 @@
   "claims": [
     {
       "claimId": "cet-obrigatorio",
-      "claimText": "As instituições são obrigadas a informar o Custo Efetivo Total (CET) das operações de crédito a pessoas físicas antes da contratação, conforme regulamentação do CMN/Banco Central.",
-      "sourceOrganization": "Banco Central do Brasil",
-      "sourceTitle": "Custo Efetivo Total (CET) — regulamentação",
-      "sourceLocation": "https://www.bcb.gov.br",
+      "claimText": "Res. CMN 4.881/2020: instituições financeiras informam o CET na oferta e na contratação de crédito com pessoas naturais (art. 1º), abrangendo juros, tarifas, tributos, seguros e outras despesas (art. 3º), em taxa percentual anual.",
+      "sourceOrganization": "Conselho Monetário Nacional",
+      "sourceTitle": "Resolução CMN nº 4.881, de 23/12/2020",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4881",
       "sourceType": "official",
-      "accessedAt": "2026-08-16"
+      "accessedAt": "2026-12-18"
     },
     {
       "claimId": "autorizacao-bc",
@@ -17,7 +17,7 @@
       "sourceTitle": "Encontre uma instituição",
       "sourceLocation": "https://www.bcb.gov.br/meubc/encontreinstituicao",
       "sourceType": "official",
-      "accessedAt": "2026-08-16"
+      "accessedAt": "2026-12-18"
     },
     {
       "claimId": "arrependimento-cdc",
@@ -26,7 +26,7 @@
       "sourceTitle": "Lei nº 8.078/1990 (Código de Defesa do Consumidor), art. 49",
       "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
       "sourceType": "official",
-      "accessedAt": "2026-08-16"
+      "accessedAt": "2026-12-18"
     },
     {
       "claimId": "taxas-medias-publicas",
@@ -35,7 +35,34 @@
       "sourceTitle": "Taxas de juros de operações de crédito",
       "sourceLocation": "https://www.bcb.gov.br/estatisticas/txjuros",
       "sourceType": "official",
-      "accessedAt": "2026-08-16"
+      "accessedAt": "2026-12-18"
+    },
+    {
+      "claimId": "cdc-52-2",
+      "claimText": "CDC, art. 52, § 2º: assegurada a liquidação antecipada do débito, total ou parcial, com redução proporcional dos juros e demais acréscimos.",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 8.078/1990 (CDC) — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-18"
+    },
+    {
+      "claimId": "circ-3978",
+      "claimText": "Circular BCB 3.978/2020, art. 16, § 2º, I: identificação com nome completo, endereço residencial e CPF; art. 18, § 1º: informações para avaliar a capacidade financeira, incluindo a renda.",
+      "sourceOrganization": "Banco Central do Brasil",
+      "sourceTitle": "Circular nº 3.978, de 23/1/2020",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3978",
+      "sourceType": "official",
+      "accessedAt": "2026-12-18"
+    },
+    {
+      "claimId": "cc-588-589",
+      "claimText": "Código Civil, arts. 4º, I, e 5º: maiores de 16 e menores de 18 são relativamente incapazes; a menoridade cessa aos 18. Art. 588: o mútuo feito a menor sem prévia autorização de quem tem a guarda não pode ser reavido do mutuário nem dos fiadores; art. 589: exceções (ratificação posterior, alimentos habituais, bens ganhos com o trabalho, benefício ao menor, entre outras).",
+      "sourceOrganization": "Presidência da República (Planalto)",
+      "sourceTitle": "Lei nº 10.406/2002 (Código Civil) — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-18"
     }
   ]
 }
