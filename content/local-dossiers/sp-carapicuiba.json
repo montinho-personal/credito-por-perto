@@ -18,24 +18,24 @@
       "documentTitle": "Procon — Defesa do Consumidor (carta de serviços)",
       "sourceLocation": "https://www.carapicuiba.sp.gov.br/servico/view/47/procon-defesa-do-consumidor",
       "checkedAt": "2026-08-16",
-      "extractedFact": "O Procon municipal atende no Ganha Tempo de Carapicuíba (Ernestina Vieira, 149), em dias úteis em horário estendido.",
+      "extractedFact": "O Procon municipal atende no Ganha Tempo de Carapicuíba (Ernestina Vieira, 149), em dias úteis em horário estendido. Em 19/12/2026 a página respondeu 404 (removida); substituída pelo cadastro do Procon-SP.",
       "relevanceToReader": "É o canal presencial da cidade para reclamações de crédito e consumo, dentro do polo de serviços municipal."
     },
     {
       "organization": "Procon-SP",
       "documentTitle": "Municípios conveniados — Carapicuíba",
       "sourceLocation": "https://www.procon.sp.gov.br/carapicuiba/",
-      "checkedAt": "2026-08-16",
-      "extractedFact": "Carapicuíba integra a rede de Procons municipais conveniados ao Procon-SP.",
+      "checkedAt": "2026-12-19",
+      "extractedFact": "Cadastro Procon-SP (19/12/2026): Procon Carapicuíba, Estrada Ernestina Vieira, 149 – Subsolo (Piso G5 – UNIVESP), CEP 06382-260; fone (11) 4167-6273 ramal 224; procon@carapicuiba.sp.gov.br; segunda a sexta das 8h às 14h30, com 50 senhas diárias para abertura de reclamação até as 15h.",
       "relevanceToReader": "Confirma o vínculo institucional do atendimento local."
     }
   ],
   "consumerProtectionResources": [
     {
       "organization": "Procon Carapicuíba",
-      "service": "Estrada Ernestina Vieira, 149 — Ganha Tempo; segunda a sexta das 8h às 14h30, com 50 senhas diárias para abertura de reclamação distribuídas até as 15h; e-mail procon@carapicuiba.sp.gov.br",
+      "service": "Estrada Ernestina Vieira, 149 — Subsolo (Piso G5, Univesp), Ganha Tempo; segunda a sexta das 8h às 14h30, 50 senhas diárias até as 15h; (11) 4167-6273 ramal 224; procon@carapicuiba.sp.gov.br",
       "officialSource": "https://www.procon.sp.gov.br/carapicuiba/",
-      "checkedAt": "2026-09-12"
+      "checkedAt": "2026-12-19"
     },
     {
       "organization": "Consumidor.gov.br (plataforma federal)",
@@ -73,7 +73,155 @@
     "O consignado CLT independe da cidade do empregador — direito que muitos moradores desconhecem"
   ],
   "pendingVerification": [
-    "Horários vigentes e regras de senha do atendimento do Procon no Ganha Tempo",
-    "Tipo de logradouro do Ganha Tempo: a página do Banco do Povo da Prefeitura usa 'Estrada Ernestina Vieira, 149'; registro anterior da página do Procon usava 'Rua'. O guia segue 'Estrada' (página do Banco do Povo) — conferir na próxima revisão."
+    "Banco do Povo de Carapicuíba: a página da Prefeitura (servico/view/45) respondeu 404 em 19/12/2026; endereço, horário e telefone vêm da conferência de 29/08/2026. Reconfirmar em nova página oficial ou no portal do Banco do Povo Paulista."
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo carapicuíba",
+      "data": "2026-12-19",
+      "aparelho": "mobile",
+      "local": "Carapicuiba,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "empréstimo consignado carapicuíba",
+        "emprestimo carapicuíba",
+        "emprestimo carapicuiba"
+      ],
+      "pessoasTambemPerguntam": [
+        "Onde consigo fazer empréstimo urgente?",
+        "Como conseguir 2.000 reais urgentemente?",
+        "Como conseguir R$ 500 urgentemente?",
+        "Como conseguir 10.000 reais urgentemente?"
+      ],
+      "outrasPesquisas": [
+        "Empréstimo para negativado",
+        "Empréstimo pessoal",
+        "Piki empréstimo na conta de água",
+        "Empréstimo na hora",
+        "Empréstimo na conta de água pelo WhatsApp",
+        "Empréstimo Sabesp",
+        "Empréstimo para negativado liberado na hora",
+        "Empréstimo simular",
+        "Agiota empréstimo",
+        "COOPERFORTE empréstimo",
+        "Empréstimo 50",
+        "Crefisa empréstimo"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "Cred Rápido - Empréstimos SP",
+          "Você busca empréstimo consignado , crédito pessoal ou , e prefere atendimento presencial ou simulação online ?"
+        ],
+        "fontes": []
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Banco Mercantil - Av Gov Mario Covas / Carapicuiba",
+          "link": "https://encontre.bancomercantil.com.br/sao-paulo/carapicuiba/carapicuiba-1/banco-mercantil"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Empréstimos | SABESPREV",
+          "link": "https://www.sabesprev.com.br/pt-br/emprestimos"
+        },
+        {
+          "posicao": 3,
+          "titulo": "ACCredito",
+          "link": "https://www.aciccarapicuiba.com.br/accredito"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Crefisa, Contrate agora mesmo seu empréstimo com responsabilidade.",
+          "link": "https://www.crefisa.com.br/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Cred Rápido - Empréstimos SP (@credrapidosp) · Carapicuíba, SP",
+          "link": "https://www.instagram.com/credrapidosp/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Crédito | COOPERFORTE",
+          "link": "https://www.cf.coop.br/produtos-e-diferenciais/credito/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Empréstimo Pessoal na Zema Financeira | Vantagens, Dúvidas e mais",
+          "link": "https://www.zemafinanceira.com/emprestimo-pessoal"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Empréstimos | Valia Institucional",
+          "link": "https://www.valia.com.br/emprestimos"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Agibank - Conta, Cartão, empréstimo e muito mais!",
+          "link": "https://agibank.com.br/"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Desenvolve SP",
+          "link": "https://www.desenvolvesp.com.br/"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": null,
+          "tipo": null,
+          "nota": null,
+          "avaliacoes": null
+        },
+        {
+          "posicao": 2,
+          "titulo": "Cred Rápido - Empréstimos SP",
+          "tipo": "Agência de empréstimos",
+          "nota": 5,
+          "avaliacoes": 56
+        },
+        {
+          "posicao": 3,
+          "titulo": "Credfácil Carapicuiba",
+          "tipo": "Escritório da empresa",
+          "nota": 5,
+          "avaliacoes": 20
+        },
+        {
+          "posicao": 4,
+          "titulo": "Help! loja de crédito",
+          "tipo": "Instituição financeira",
+          "nota": 5,
+          "avaliacoes": 27
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Busca local com mapa (agência de empréstimos, escritório de correspondente, loja de crédito); visão de IA em duas etapas, só com o nome de uma loja e uma pergunta. Orgânicos: agência de banco, fundos de pensão (Sabesprev, Valia), associação comercial, financeiras, cooperativa, Instagram, Desenvolve SP.",
+    "visaoDeIA": "Cita uma loja do mapa e pergunta a modalidade; sem fontes.",
+    "concorrentes": "Nenhum guia local; o do site cobre o que o mapa mostra sem citar marcas."
+  },
+  "serpImpact": [
+    {
+      "dado": "Outras pesquisas 'empréstimo na conta de água', 'pelo WhatsApp', 'agiota empréstimo'",
+      "efeito": "Parágrafo novo sobre conta de água (link para conta de luz) e agiota."
+    },
+    {
+      "dado": "PAA urgente (R$ 500, R$ 2.000, R$ 10.000) e 'onde consigo empréstimo urgente'",
+      "efeito": "Já coberto (links para negativado e dinheiro urgente)."
+    },
+    {
+      "dado": "Autocompletar 'empréstimo consignado carapicuíba'",
+      "efeito": "Já coberto pelas seções de consignado CLT e INSS."
+    },
+    {
+      "dado": "Outras pesquisas e orgânicos com marcas (Piki, Sabesp, Cooperforte, Crefisa, Sabesprev, Valia, Agibank)",
+      "efeito": "Não entraram: marca."
+    },
+    {
+      "dado": "Conferência oficial",
+      "efeito": "Procon reconfirmado (subsolo, piso G5, telefone e e-mail); páginas de serviço da Prefeitura removidas (404): links trocados e Banco do Povo com data declarada."
+    }
   ]
 }
