@@ -20,14 +20,30 @@
       "checkedAt": "2026-08-16",
       "extractedFact": "O atendimento presencial do Procon de Itapevi é feito no Resolve Fácil (Rua José Michelotti, 347 — Cidade Saúde), em dias úteis, com agendamento on-line pela prefeitura; reclamações também são recebidas pelo e-mail procon@itapevi.sp.gov.br.",
       "relevanceToReader": "A cidade centraliza os serviços públicos, incluindo defesa do consumidor, em um único polo com agendamento — muda o jeito de acessar o atendimento."
+    },
+    {
+      "organization": "Procon-SP",
+      "documentTitle": "Municípios conveniados — Itapevi",
+      "sourceLocation": "https://www.procon.sp.gov.br/itapevi/",
+      "checkedAt": "2026-12-20",
+      "extractedFact": "Procon Itapevi: Rua José Michelotti, 88, Térreo – Cidade Saúde (dentro do Resolve Fácil), CEP 06693-005; fone (11) 4143-9200 ramal 4; segunda a sexta das 8h às 17h.",
+      "relevanceToReader": "Endereço e telefone do Procon; diverge do número 347 da notícia da Prefeitura."
+    },
+    {
+      "organization": "Prefeitura de Itapevi",
+      "documentTitle": "Portal de Atendimento — Banco do Povo, solicitação de crédito",
+      "sourceLocation": "https://itapevidigital.itapevi.sp.gov.br/atendimento/servico-info/169",
+      "checkedAt": "2026-12-20",
+      "extractedFact": "Banco do Povo: Rua Agostinho Ferreira Campos, 752, Vila Nova (Secretaria de Desenvolvimento Econômico); (11) 4143-9200 ramal 1938; itapevi@bancodopovo.sp.gov.br; segunda a sexta 8h–17h.",
+      "relevanceToReader": "Endereço atual do microcrédito público."
     }
   ],
   "consumerProtectionResources": [
     {
       "organization": "Procon Itapevi",
-      "service": "Resolve Fácil, Rua José Michelotti, 347 — Cidade Saúde; segunda a sexta das 8h às 17h; telefone (11) 4143-9200; agendamento pelo portal do Resolve Fácil; e-mail procon@itapevi.sp.gov.br",
+      "service": "Dentro do Resolve Fácil, Rua José Michelotti, 88, térreo — Cidade Saúde (cadastro Procon-SP; notícia da Prefeitura usa 347); segunda a sexta 8h–17h; (11) 4143-9200 ramal 4; agendamento pelo portal; procon@itapevi.sp.gov.br",
       "officialSource": "https://www.procon.sp.gov.br/itapevi/",
-      "checkedAt": "2026-09-12"
+      "checkedAt": "2026-12-20"
     },
     {
       "organization": "Consumidor.gov.br (plataforma federal)",
@@ -39,9 +55,9 @@
   "verifiedLocalPrograms": [
     {
       "program": "Banco do Povo Paulista — Itapevi",
-      "detail": "Atendimento dentro do Resolve Fácil, Rua José Michelotti, 347 — Cidade da Saúde, de segunda a sexta das 8h às 17h; telefone (11) 4143-9200, ramal 1938; e-mail itapevi@bancodopovo.sp.gov.br.",
-      "officialSource": "https://itapevidigital.itapevi.sp.gov.br/atendimento/servico-info/171",
-      "checkedAt": "2026-08-29"
+      "detail": "Secretaria de Desenvolvimento Econômico, Rua Agostinho Ferreira Campos, 752 — Vila Nova; segunda a sexta 8h–17h; (11) 4143-9200 ramal 1938; itapevi@bancodopovo.sp.gov.br.",
+      "officialSource": "https://itapevidigital.itapevi.sp.gov.br/atendimento/servico-info/169",
+      "checkedAt": "2026-12-20"
     }
   ],
   "verifiedServiceInformation": [
@@ -65,6 +81,162 @@
     "O consignado CLT dá aos trabalhadores do polo local acesso a juros menores que o crédito pessoal comum"
   ],
   "pendingVerification": [
-    "Horários vigentes do Resolve Fácil e regras atuais de agendamento do Procon"
+    "Número do Resolve Fácil: cadastro do Procon-SP (88, térreo) x notícia da Prefeitura (347). Confirmar em página de serviço da Prefeitura."
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo itapevi",
+      "data": "2026-12-20",
+      "aparelho": "mobile",
+      "local": "Itapevi,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "emprestimo pessoal itapevi",
+        "emprestimo em itapevi",
+        "emprestimos em itapevi"
+      ],
+      "pessoasTambemPerguntam": [
+        "Onde posso fazer um empréstimo urgente?",
+        "Como conseguir 2.000 reais urgentemente?",
+        "Como conseguir R$ 500 urgentemente?",
+        "Como conseguir 10000 reais urgentemente?"
+      ],
+      "outrasPesquisas": [
+        "Agiota itapevi",
+        "Rua agostinho Ferreira Campos 752 Itapevi",
+        "Secretaria de desenvolvimento econômico Itapevi",
+        "Resolve Fácil Itapevi telefone",
+        "Site Resolve Fácil Itapevi",
+        "Resolve Fácil Itapevi agendamento online",
+        "Resolve Fácil Itapevi agendamento RG",
+        "Secretaria de desenvolvimento econômico de itapevi rua agostinho ferreira campos 752",
+        "Sebrae Itapevi",
+        "Poupatempo Itapevi",
+        "Rua Agostinho Ferreira Campos 675 Vila Nova Itapevi"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "DB Financeira FGTS, AM Crédito Empréstimos e Cimocred representam agências de crédito locais em Itapevi, enquanto o Banco do Povo Paulista oferta linhas de microcrédito público para empreendedores formais e informais no município.",
+          "Qual tipo de crédito você busca (como FGTS, ou microcrédito) e qual faixa de valor ou prazo de pagamento pretende simular?"
+        ],
+        "fontes": [
+          {
+            "fonte": "Prefeitura de Itapevi",
+            "link": "https://itapevidigital.itapevi.sp.gov.br/atendimento/servico-info/169"
+          },
+          {
+            "fonte": "Prefeitura de Itapevi",
+            "link": "https://noticias.itapevi.sp.gov.br/banco-do-povo-em-itapevi-facilita-a-vida-do-cidadao/"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "banco do povo - solicitação de crédito - Requisição do Serviço - Portal de Atendimento - Prefeitura Municipal de Itapevi",
+          "link": "https://itapevidigital.itapevi.sp.gov.br/atendimento/servico-info/169"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Boa notícia para os associados e associados que estão à procura de empréstimo consignado com segurança e taxa de 1.51% ao mês. O correspondente Caixa Econômica voltou a oferecer este",
+          "link": "https://www.facebook.com/afupi.Itapevi/videos/boa-not%C3%ADcia-para-os-associados-e-associados-que-est%C3%A3o-%C3%A0-procura-de-empr%C3%A9stimo-co/1410432826295205/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Banco do Povo em Itapevi facilita a vida do cidadão",
+          "link": "https://noticias.itapevi.sp.gov.br/banco-do-povo-em-itapevi-facilita-a-vida-do-cidadao/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Empréstimo Pessoal | Peça Online e Simule | Itaú",
+          "link": "https://www.itau.com.br/emprestimos-financiamentos/emprestimo-pessoal"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Consicred | Itapevi SP",
+          "link": "https://www.facebook.com/ConsicredItapevi/?locale=pt_BR"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Empréstimos | SABESPREV",
+          "link": "https://www.sabesprev.com.br/pt-br/emprestimos"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Desenvolve SP",
+          "link": "https://www.desenvolvesp.com.br/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Portal Itapeva - Recuperação de Crédito",
+          "link": "https://www.itapevarec.com.br/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Empréstimo Pessoal",
+          "link": "https://www.caixa.gov.br/voce/credito-financiamento/emprestimo/emprestimo-pessoal/Paginas/default.aspx"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": null,
+          "tipo": null,
+          "nota": null,
+          "avaliacoes": null
+        },
+        {
+          "posicao": 2,
+          "titulo": "DB Financeira FGTS",
+          "tipo": "Agência de empréstimos",
+          "nota": 5,
+          "avaliacoes": 5
+        },
+        {
+          "posicao": 3,
+          "titulo": "AM Crédito Empréstimos",
+          "tipo": "Agência de empréstimos",
+          "nota": 5,
+          "avaliacoes": 2
+        },
+        {
+          "posicao": 4,
+          "titulo": "Cimocred",
+          "tipo": "Agência de empréstimos",
+          "nota": 5,
+          "avaliacoes": 3
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Busca local com mapa (três agências de empréstimo, uma com FGTS no nome); visão de IA em duas etapas. 1º orgânico: Portal de Atendimento da Prefeitura (Banco do Povo); 3º: notícia da Prefeitura sobre o Banco do Povo.",
+    "visaoDeIA": "Cita as agências do mapa e o Banco do Povo, com as duas páginas da Prefeitura como fonte; pergunta o tipo de crédito.",
+    "concorrentes": "Prefeitura no topo; depois redes sociais de correspondentes e associação, bancos e fundos. Nenhum guia local."
+  },
+  "serpImpact": [
+    {
+      "dado": "1º orgânico e visão de IA: Banco do Povo no Portal de Atendimento",
+      "efeito": "Seção nova do Banco do Povo com o endereço atual (Rua Agostinho Ferreira Campos, 752)."
+    },
+    {
+      "dado": "Outras pesquisas 'Secretaria de desenvolvimento econômico', 'Rua Agostinho Ferreira Campos 752'",
+      "efeito": "Mesmo endereço no texto do Banco do Povo."
+    },
+    {
+      "dado": "Outras pesquisas 'Resolve Fácil telefone', 'agendamento online', 'site'",
+      "efeito": "Procon com telefone e ramal; divergência de número (88 x 347) declarada."
+    },
+    {
+      "dado": "Outras pesquisas 'Agiota itapevi'",
+      "efeito": "Já coberto (Lei 1.521/1951)."
+    },
+    {
+      "dado": "PAA urgente (R$ 500, R$ 2.000, R$ 10.000)",
+      "efeito": "Já coberto pelos links de negativado e dinheiro urgente."
+    },
+    {
+      "dado": "Outras pesquisas 'Sebrae Itapevi', 'Poupatempo Itapevi'; orgânicos com marcas",
+      "efeito": "Não entraram: fora do tema de crédito ou marca."
+    }
   ]
 }
