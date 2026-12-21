@@ -17,9 +17,17 @@
       "organization": "Procon-SP",
       "documentTitle": "Municípios conveniados — Jandira",
       "sourceLocation": "https://www.procon.sp.gov.br/jandira/",
-      "checkedAt": "2026-08-16",
+      "checkedAt": "2026-12-21",
       "extractedFact": "O Procon de Jandira atende na Via Expressa Mauri Sebastião Barufi, 1570 — Vila Mercedes, de segunda a quinta em horário comercial, com sextas-feiras reservadas a audiências.",
       "relevanceToReader": "Canal presencial da cidade para reclamações de crédito e consumo — com a particularidade do calendário de atendimento."
+    },
+    {
+      "organization": "Prefeitura de Jandira",
+      "documentTitle": "Banco do Povo de Jandira alerta: não caia em golpes! (04/03/2022)",
+      "sourceLocation": "https://www.jandira.sp.gov.br/noticia_completa.php?id=497",
+      "checkedAt": "2026-12-21",
+      "extractedFact": "Unidade do Banco do Povo na Casa do Trabalhador (Rua Rubens Lopes da Silva, 333 - Centro), segunda a sexta das 8h às 17h; contatos (11) 4707-6025 (WhatsApp) e (11) 98575-4682; o programa não oferece empréstimos por telefone, WhatsApp, e-mail; primeiro contato presencial. Prefeitura: Rua Elton Silva, 1000, tel. (11) 4619-8200.",
+      "relevanceToReader": "Única página oficial localizada com o endereço do Banco do Povo em Jandira; data antiga declarada no guia."
     }
   ],
   "consumerProtectionResources": [
@@ -27,7 +35,7 @@
       "organization": "Procon Jandira",
       "service": "Via Expressa Mauri S. Barufi, 1570 — Vila Mercedes (CEP 06626-170); segunda a quinta das 8h às 12h e das 13h às 17h, com orientação de chegar 40 minutos antes do almoço e do fechamento; sexta reservada a audiências; telefone (11) 4707-6025",
       "officialSource": "https://www.procon.sp.gov.br/jandira/",
-      "checkedAt": "2026-09-12"
+      "checkedAt": "2026-12-21"
     },
     {
       "organization": "Consumidor.gov.br (plataforma federal)",
@@ -36,7 +44,14 @@
       "checkedAt": "2026-08-16"
     }
   ],
-  "verifiedLocalPrograms": [],
+  "verifiedLocalPrograms": [
+    {
+      "program": "Banco do Povo Paulista — Jandira",
+      "detail": "Casa do Trabalhador, Rua Rubens Lopes da Silva, 333 — Centro; segunda a sexta 8h–17h (notícia da Prefeitura de 04/03/2022; reconfirmar).",
+      "officialSource": "https://www.jandira.sp.gov.br/noticia_completa.php?id=497",
+      "checkedAt": "2026-12-21"
+    }
+  ],
   "verifiedServiceInformation": [],
   "uniqueLocalQuestions": [
     "Onde e em quais dias o morador de Jandira consegue atendimento do Procon?",
@@ -51,7 +66,136 @@
     "A comparação digital amplia as opções de quem tem poucas agências na cidade"
   ],
   "pendingVerification": [
-    "Horários vigentes e telefone atual do Procon municipal",
-    "Banco do Povo no município: não localizado em página oficial de serviço com endereço próprio. Confirmar por telefone na prefeitura antes de publicar."
+    "Banco do Povo: endereço vem de notícia de 04/03/2022; buscar página de serviço atual ou confirmar pelo telefone da Prefeitura."
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo jandira",
+      "data": "2026-12-21",
+      "aparelho": "mobile",
+      "local": "Jandira,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "emprestimo jandira",
+        "empréstimo em jandira",
+        "empréstimo jardinópolis",
+        "empréstimo já"
+      ],
+      "pessoasTambemPerguntam": [
+        "Onde posso fazer um empréstimo urgente?",
+        "Como conseguir 2.000 reais urgentemente?",
+        "Como conseguir R$ 500 urgentemente?",
+        "Como conseguir 10.000 reais urgentemente?"
+      ],
+      "outrasPesquisas": [
+        "Emprestimo pessoal",
+        "Agiota"
+      ],
+      "visaoDeIA": {
+        "texto": [],
+        "fontes": []
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Empréstimo Accredito",
+          "link": "https://www.acejandira.org.br/emprestimo-accredito"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Vagas de emprego de Emprestimo em Jandira, SP",
+          "link": "https://www.catho.com.br/vagas/emprestimo/jandira-sp/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Compre Grana Jandira (@compregranajandira)",
+          "link": "https://www.instagram.com/compregranajandira/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Banco do Povo de Jandira alerta: não caia em golpes!",
+          "link": "https://www.jandira.sp.gov.br/noticia_completa.php?id=497"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Desenvolve SP",
+          "link": "https://www.desenvolvesp.com.br/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Crefisa: emprestimo negativado em JANDIRA SP - Av. Conceição Sammartino, 202",
+          "link": "https://jandira.mylinq.com.br/crefisa-jandira-telelista-142809.htm"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Faça já seu empréstimo sem burocracia",
+          "link": "https://www.facebook.com/jandiradepressao/posts/fa%C3%A7a-j%C3%A1-seu-empr%C3%A9stimo-sem-burocracia/1394212986072231/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Crédito simples em Jandira, SP - CredBrasil",
+          "link": "https://www.credbrasil.coop.br/credito-simples-jandira-sp"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Empresta Capital | Crédito fácil, rápido e sem burocracias.",
+          "link": "https://emprestacapital.com.br/"
+        },
+        {
+          "posicao": 10,
+          "titulo": "help! Loja de Crédito - Jandira/SP (@helpjandira)",
+          "link": "https://www.instagram.com/helpjandira/"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": "alcredfacil emprestimo consignado e pessoal",
+          "tipo": "Instituição financeira",
+          "nota": 5,
+          "avaliacoes": 1
+        },
+        {
+          "posicao": 2,
+          "titulo": "Mirante Crédito Fácil",
+          "tipo": "Instituição financeira",
+          "nota": null,
+          "avaliacoes": null
+        },
+        {
+          "posicao": 3,
+          "titulo": "Banco BMG Empréstimos Consignado",
+          "tipo": "Agência de empréstimos",
+          "nota": 5,
+          "avaliacoes": 2
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Busca local com mapa (duas 'instituições financeiras' e uma agência de empréstimo consignado); sem visão de IA. Orgânicos: associação comercial (Accredito), vagas de emprego, Instagram de lojas, notícia da Prefeitura sobre o Banco do Povo (2022), Desenvolve SP, listas comerciais, cooperativa.",
+    "visaoDeIA": "Não apareceu.",
+    "concorrentes": "Nenhum guia local; o 4º resultado é a notícia oficial que fechou a pendência do Banco do Povo."
+  },
+  "serpImpact": [
+    {
+      "dado": "4º orgânico: notícia da Prefeitura sobre o Banco do Povo",
+      "efeito": "Pendência fechada com data declarada: unidade na Casa do Trabalhador e alerta de que o programa não oferece crédito por telefone ou WhatsApp."
+    },
+    {
+      "dado": "Outras pesquisas 'Agiota', PAA urgente",
+      "efeito": "Já cobertos (links de dinheiro urgente; agiota)."
+    },
+    {
+      "dado": "Orgânicos de lojas no Instagram e Facebook",
+      "efeito": "Já cobertos pela seção de lojas e Instagram."
+    },
+    {
+      "dado": "Autocompletar 'jardinópolis', 'já'",
+      "efeito": "Não entraram: outra cidade e busca genérica."
+    },
+    {
+      "dado": "Conferência do Procon",
+      "efeito": "Sem mudança (21/12/2026)."
+    }
   ]
 }
