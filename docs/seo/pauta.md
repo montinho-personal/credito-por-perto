@@ -108,7 +108,7 @@ Já revisadas com SerpApi (fora da contagem):
 | ~~27~~ | ~~16/08/2026~~ | ~~Empréstimo em Carapicuíba (SP): opções, Procon e contratação segura — `sp-carapicuiba`~~ — revisado com pesquisa em 19/12/2026 (páginas de serviço da Prefeitura removidas; Banco do Povo a reconfirmar) | guia de cidade | Carapicuíba (cidade da página) |
 | ~~28~~ | ~~16/08/2026~~ | ~~Empréstimo em Itapevi (SP): guia do trabalhador e canais da cidade — `sp-itapevi`~~ — revisado com pesquisa em 20/12/2026 (Banco do Povo na Rua Agostinho Ferreira Campos; número do Resolve Fácil divergente) | guia de cidade | Itapevi (cidade da página) |
 | ~~29~~ | ~~16/08/2026~~ | ~~Empréstimo em Jandira (SP): onde comparar, contratar e reclamar — `sp-jandira`~~ — revisado com pesquisa em 21/12/2026 | guia de cidade | Jandira (cidade da página) |
-| 30 | 16/08/2026 | Empréstimo em Cotia (SP): guia para toda a cidade — do centro a Caucaia — `sp-cotia` | guia de cidade | Cotia (cidade da página) |
+| ~~30~~ | ~~16/08/2026~~ | ~~Empréstimo em Cotia (SP): guia para toda a cidade — do centro a Caucaia — `sp-cotia`~~ — revisado com pesquisa em 22/12/2026 (Procon sede mudou de andar e telefone; Caucaia com endereço divergente; Banco do Povo achado) | guia de cidade | Cotia (cidade da página) |
 | 31 | 16/08/2026 | Empréstimo em Caieiras (SP): como contratar bem entre a serra e a capital — `sp-caieiras` | guia de cidade | Caieiras (cidade da página) |
 | 32 | 16/08/2026 | Empréstimo em Franco da Rocha (SP): guia do polo da região norte — `sp-franco-da-rocha` | guia de cidade | Franco da Rocha (cidade da página) |
 | 33 | 16/08/2026 | Empréstimo em Mairiporã (SP): crédito e proteção na cidade da serra — `sp-mairipora` | guia de cidade | Mairiporã (cidade da página) |

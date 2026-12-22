@@ -17,48 +17,63 @@
       "organization": "Prefeitura de Cotia",
       "documentTitle": "Procon-SP Cotia — página oficial",
       "sourceLocation": "https://cotia.sp.gov.br/proconsp-cotia/",
-      "checkedAt": "2026-08-16",
-      "extractedFact": "O Procon de Cotia atende na Rua Jorge Caixe, 306 — Portão, com e-mail procon@cotia.sp.gov.br, e mantém um segundo posto de atendimento em Caucaia do Alto (Rua Manoel Carlos Ferraz de Almeida, 38 — 1º andar).",
+      "checkedAt": "2026-12-22",
+      "extractedFact": "Página do Procon na Prefeitura (22/12/2026): CAC – R. Jorge Caixe, 306A, 3º andar – Jardim Nomura, tel. (11) 4616-0466 ramal 7468; Caucaia do Alto – Rua Manoel Ferraz de Almeida, 38, tel. (11) 4242-3759; atendimento presencial seg. a sex. 9h–16h.",
       "relevanceToReader": "A cidade é extensa: saber que existem dois postos (sede e Caucaia do Alto) evita deslocamentos longos desnecessários."
     },
     {
       "organization": "Procon-SP",
       "documentTitle": "Municípios conveniados — Cotia",
       "sourceLocation": "https://www.procon.sp.gov.br/cotia/",
-      "checkedAt": "2026-08-16",
-      "extractedFact": "Cotia integra a rede de Procons municipais conveniados ao Procon-SP.",
+      "checkedAt": "2026-12-22",
+      "extractedFact": "Cadastro Procon-SP (22/12/2026): Unidade Cotia – Rua Jorge Caixe, 306 – Portão; Unidade Caucaia do Alto – Rua Benedito Pires da Silva Sobrinho, 157 – Jardim Planalto, tel. (11) 4242-3759; só presencial, 9h–16h; e-mail procon@cotia.sp.gov.br.",
       "relevanceToReader": "Confirma o vínculo institucional do atendimento local."
     },
     {
       "organization": "Cotiaprev (regime próprio de previdência de Cotia)",
-      "documentTitle": "Convênios de empréstimos consignados",
-      "sourceLocation": "https://cotiaprev.sp.gov.br",
-      "checkedAt": "2026-10-05",
-      "extractedFact": "A Cotiaprev mantém em seu site uma página de convênios de empréstimos consignados, modalidade com parcelas descontadas diretamente do benefício previdenciário. Observado no resultado de busca exibido para o domínio oficial; a lista de instituições conveniadas não foi conferida.",
+      "documentTitle": "Atualização importante: convênios de empréstimos consignados",
+      "sourceLocation": "https://cotiaprev.sp.gov.br/atualizacao-importante-convenios-de-emprestimos-consignados/",
+      "checkedAt": "2026-12-22",
+      "extractedFact": "Consignado de aposentados e pensionistas da Cotiaprev por convênio com plataforma digital de simulação, contratação e acompanhamento; cadastro com dados, e-mail, telefone e senha do beneficiário.",
       "relevanceToReader": "Aposentados e pensionistas do regime próprio do município seguem os convênios da Cotiaprev, não as regras do INSS."
+    },
+    {
+      "organization": "Prefeitura de Cotia",
+      "documentTitle": "Banco do Povo (página e notícia de 20/10/2025)",
+      "sourceLocation": "https://cotia.sp.gov.br/banco-do-povo/",
+      "checkedAt": "2026-12-22",
+      "extractedFact": "Banco do Povo no CAC, Rua Jorge Caixe, 306A, térreo, Jardim Nomura; seg. a sex. 8h–17h; cotia@bancodopovo.sp.gov.br. Notícia de 20/10/2025: até R$ 8 mil (1º crédito), até R$ 15 mil (2º, inclusive sem CNPJ), até R$ 12 mil (CNPJ < 1 ano), até R$ 21 mil (CNPJ > 1 ano); prazos 24/30 meses (Empreenda Rápido), 30/36 meses (Afro e Mulher); carência 60/90 dias; requisitos sem restrição Serasa/Cadin.",
+      "relevanceToReader": "Fecha a pendência do Banco do Povo em Cotia."
     }
   ],
   "consumerProtectionResources": [
     {
-      "organization": "Procon Cotia — sede",
-      "service": "Duas unidades, ambas de segunda a sexta das 9h às 16h: sede no Portão (Rua Jorge Caixe, 306A, térreo, CEP 06716-690, telefone (11) 4703-3473) e posto de Caucaia do Alto (Rua Manoel Carlos Ferraz de Almeida, 38, telefone (11) 4242-3759), este transferido para o térreo para melhorar a acessibilidade; e-mail procon@cotia.sp.gov.br",
-      "officialSource": "https://www.procon.sp.gov.br/cotia/",
-      "checkedAt": "2026-09-12"
+      "organization": "Procon Cotia — sede (CAC)",
+      "service": "Rua Jorge Caixe, 306A, 3º andar — Jardim Nomura; seg. a sex. 9h–16h, só presencial; (11) 4616-0466 ramal 7468; procon@cotia.sp.gov.br",
+      "officialSource": "https://cotia.sp.gov.br/proconsp-cotia/",
+      "checkedAt": "2026-12-22"
     },
     {
       "organization": "Procon Cotia — posto Caucaia do Alto",
-      "service": "Posto de atendimento na Rua Manoel Carlos Ferraz de Almeida, 38 (atendimento no térreo), para moradores do distrito",
-      "officialSource": "https://cotia.sp.gov.br/proconsp-cotia/",
-      "checkedAt": "2026-08-16"
+      "service": "Endereço divergente: Prefeitura (Rua Manoel Ferraz de Almeida, 38) x Procon-SP (Rua Benedito Pires da Silva Sobrinho, 157 — Jardim Planalto); tel. (11) 4242-3759; seg. a sex. 9h–16h",
+      "officialSource": "https://www.procon.sp.gov.br/cotia/",
+      "checkedAt": "2026-12-22"
     },
     {
       "organization": "Consumidor.gov.br (plataforma federal)",
-      "service": "Reclamação on-line contra bancos e financeiras, com resposta monitorada — disponível a moradores de qualquer município",
+      "service": "Reclamação on-line contra bancos e financeiras, com resposta monitorada",
       "officialSource": "https://www.consumidor.gov.br",
       "checkedAt": "2026-08-16"
     }
   ],
-  "verifiedLocalPrograms": [],
+  "verifiedLocalPrograms": [
+    {
+      "program": "Banco do Povo Paulista — Cotia",
+      "detail": "CAC, Rua Jorge Caixe, 306A, térreo — Jardim Nomura; seg. a sex. 8h–17h; cotia@bancodopovo.sp.gov.br.",
+      "officialSource": "https://cotia.sp.gov.br/banco-do-povo/",
+      "checkedAt": "2026-12-22"
+    }
+  ],
   "verifiedServiceInformation": [],
   "uniqueLocalQuestions": [
     "Moro em Caucaia do Alto: preciso ir até o centro de Cotia para reclamar no Procon?",
@@ -73,8 +88,152 @@
     "A contratação digital iguala o acesso de quem mora longe do centro"
   ],
   "pendingVerification": [
-    "Horários vigentes e telefones dos dois postos do Procon",
-    "Programas municipais/estaduais de crédito (ex.: Banco do Povo) ativos na cidade",
-    "Lista vigente de instituições conveniadas da Cotiaprev para consignado (a página foi vista apenas no resultado de busca em 05/10/2026)"
+    "Endereço do posto do Procon em Caucaia do Alto: Prefeitura x Procon-SP divergem (22/12/2026).",
+    "Limites do Banco do Povo vêm de notícia de 20/10/2025; reconfirmar."
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo cotia",
+      "data": "2026-12-22",
+      "aparelho": "mobile",
+      "local": "Cotia,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "empréstimo pessoal cotia",
+        "emprestimo agiota cotia",
+        "emprestimo consignado cotia",
+        "emprestimo cotia",
+        "emprestimos em cotia"
+      ],
+      "pessoasTambemPerguntam": [
+        "Onde posso fazer um empréstimo urgente?",
+        "Como conseguir 2.000 reais urgentemente?",
+        "Como conseguir R$ 500 urgentemente?",
+        "Como conseguir 3 mil reais urgentemente?"
+      ],
+      "outrasPesquisas": [
+        "Agiota Cotia",
+        "Banco do Povo Cotia",
+        "Banco do povo vargem grande paulista",
+        "Empréstimo pessoal",
+        "Banco do Povo empréstimo",
+        "Empréstimo para negativado",
+        "Bico em Cotia",
+        "Empréstimo",
+        "Prefeitura de Cotia",
+        "Banco do Povo empréstimo MEI",
+        "Sine Cotia",
+        "PAT Cotia"
+      ],
+      "visaoDeIA": {
+        "texto": [],
+        "fontes": []
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Banco do Povo",
+          "link": "https://cotia.sp.gov.br/banco-do-povo/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Paulista Cred · Correspondente CAIXA AQUI em Cotia, SP",
+          "link": "https://www.paulistacred.com.br/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Cotia MaisCredito (@cotiamaiscredito) · Cotia, SP",
+          "link": "https://www.instagram.com/cotiamaiscredito/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "ATUALIZAÇÃO IMPORTANTE: CONVÊNIOS DE EMPRÉSTIMOS CONSIGNADOS - Cotiaprev - Instituto de Previdência dos Servidores Públicos do Município de Cotia - SP",
+          "link": "https://cotiaprev.sp.gov.br/atualizacao-importante-convenios-de-emprestimos-consignados/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Banco do Povo de Cotia disponibiliza créditos de até R$ 21 mil para empreendedores",
+          "link": "https://cotia.sp.gov.br/banco-do-povo-de-cotia-disponibiliza-creditos-de-ate-r-21-mil-para-empreendedores/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Crefisa, Contrate agora mesmo seu empréstimo com responsabilidade.",
+          "link": "https://www.crefisa.com.br/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Empréstimos | Valia Institucional",
+          "link": "https://www.valia.com.br/emprestimos"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Desenvolve SP",
+          "link": "https://www.desenvolvesp.com.br/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Creditas: Empréstimo com a menor taxa do mercado",
+          "link": "https://www.creditas.com/"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Empréstimo para Condomínios | Financia Tudo em Cotia - SP",
+          "link": "https://financiatudo.com.br/emprestimo-condominios/cotia-sp"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": "Alluzcred Financeira COTIA/SP",
+          "tipo": "Agência de empréstimos",
+          "nota": 5,
+          "avaliacoes": 264
+        },
+        {
+          "posicao": 2,
+          "titulo": "PG CREDI SOLUÇÕES FINANCEIRAS",
+          "tipo": "Instituição financeira",
+          "nota": 5,
+          "avaliacoes": 2
+        },
+        {
+          "posicao": 3,
+          "titulo": "Cred Fácil",
+          "tipo": "Agência de empréstimos",
+          "nota": 3.5,
+          "avaliacoes": 6
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Busca local com mapa (agências de empréstimo e uma 'instituição financeira'); sem visão de IA. 1º orgânico: página do Banco do Povo da Prefeitura; 4º: comunicado da Cotiaprev sobre consignado; 5º: notícia do Banco do Povo (R$ 21 mil).",
+    "visaoDeIA": "Não apareceu.",
+    "concorrentes": "Prefeitura e Cotiaprev no topo; depois correspondentes e financeiras. Nenhum guia local."
+  },
+  "serpImpact": [
+    {
+      "dado": "1º e 5º orgânicos (Banco do Povo); outras pesquisas 'Banco do Povo Cotia', 'empréstimo MEI'",
+      "efeito": "Pendência fechada: endereço, horário, limites (notícia de 2025, data declarada) e requisitos."
+    },
+    {
+      "dado": "4º orgânico: comunicado da Cotiaprev",
+      "efeito": "Item do aposentado municipal reescrito (plataforma digital conveniada)."
+    },
+    {
+      "dado": "Conferência do Procon",
+      "efeito": "Sede mudou para o 3º andar do CAC com telefone novo; endereço de Caucaia diverge entre Prefeitura e Procon-SP (declarado)."
+    },
+    {
+      "dado": "Autocompletar 'agiota cotia'; outras pesquisas 'Agiota Cotia'",
+      "efeito": "Já coberto (Lei 1.521/1951)."
+    },
+    {
+      "dado": "PAA urgente (R$ 500, R$ 2.000, R$ 3 mil)",
+      "efeito": "Já coberto pelos links de urgência."
+    },
+    {
+      "dado": "Outras pesquisas 'Bico', 'Sine', 'PAT', 'Prefeitura'; orgânicos com marcas",
+      "efeito": "Não entraram: fora do tema de crédito ou marca."
+    }
   ]
 }
