@@ -17,9 +17,25 @@
       "organization": "Procon-SP",
       "documentTitle": "Municípios conveniados — Caieiras",
       "sourceLocation": "https://www.procon.sp.gov.br/caieiras/",
-      "checkedAt": "2026-08-16",
+      "checkedAt": "2026-12-23",
       "extractedFact": "O Procon de Caieiras atende na Avenida Professor Carvalho Pinto, 207 — região do complexo administrativo municipal, em dias úteis, com horários reduzidos em parte dos dias.",
       "relevanceToReader": "Canal presencial da cidade para reclamações de crédito e consumo, no mesmo endereço da administração municipal."
+    },
+    {
+      "organization": "Câmara Municipal de Caieiras",
+      "documentTitle": "Banco do Povo disponibiliza Linhas de Crédito",
+      "sourceLocation": "https://www.camaracaieiras.sp.gov.br/conteudo/7",
+      "checkedAt": "2026-12-23",
+      "extractedFact": "Posto do Banco do Povo na Av. Carvalho Pinto, 207, Paço Municipal, 1º andar, Centro; telefone (11) 4445-9171; e-mail caieiras@bancodopovo.sp.gov.br; Empreenda Rápido com prazo de até 36 meses (PJ) e 24 meses (PF).",
+      "relevanceToReader": "Confirma o contato atual do Banco do Povo na cidade."
+    },
+    {
+      "organization": "Secretaria de Desenvolvimento Econômico do Estado de São Paulo",
+      "documentTitle": "Banco do Povo — unidades e acesso às linhas",
+      "sourceLocation": "https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/institucional/Programas/banco_do_povo",
+      "checkedAt": "2026-12-23",
+      "extractedFact": "Unidade de Caieiras: Avenida Professor Carvalho Pinto, 207, 1º andar, sala 06, Centro, CEP 07700-210, (11) 4445-9171. Acesso a qualquer linha exige certificado de curso de qualificação empreendedora (Qualifica SP ou Sebrae).",
+      "relevanceToReader": "Fonte estadual do endereço, telefone e requisito do curso."
     }
   ],
   "consumerProtectionResources": [
@@ -27,7 +43,7 @@
       "organization": "Procon Caieiras",
       "service": "Av. Prof. Carvalho Pinto, 207 — Centro (CEP 07700-210); segunda a sexta das 9h às 17h; manhãs de terça e quinta para atendimento preliminar de assunto financeiro, manhãs de segunda, quarta e sexta para telefonia e TV por assinatura; tardes para CIP, formalização e audiências; telefones (11) 4445-9174, 4445-9175 e 4445-9183; e-mail proconcaieiras@gmail.com",
       "officialSource": "https://www.procon.sp.gov.br/caieiras/",
-      "checkedAt": "2026-09-12"
+      "checkedAt": "2026-12-23"
     },
     {
       "organization": "Consumidor.gov.br (plataforma federal)",
@@ -39,9 +55,9 @@
   "verifiedLocalPrograms": [
     {
       "program": "Banco do Povo Paulista — Caieiras",
-      "detail": "Atendimento na Avenida Professor Carvalho Pinto, 207, 1º andar — Centro, das 8h às 14h; telefone (11) 4445-9179. Fica no mesmo endereço do Procon municipal.",
-      "officialSource": "https://www.caieiras.sp.gov.br/?id=servicos-cidadao&pag=taxas",
-      "checkedAt": "2026-08-29"
+      "detail": "Avenida Professor Carvalho Pinto, 207, 1º andar, sala 06 — Centro (Paço Municipal, mesmo prédio do Procon); telefone (11) 4445-9171; e-mail caieiras@bancodopovo.sp.gov.br. Horário não publicado nas fontes atuais (a página de serviços da Prefeitura dizia 8h às 14h e ramal 4445-9179 em 29/08/2026; em 23/12/2026 não mostrava mais essa informação). Prazo: até 36 meses (PJ) e 24 meses (PF), conforme a Câmara Municipal.",
+      "officialSource": "https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/institucional/Programas/banco_do_povo",
+      "checkedAt": "2026-12-23"
     }
   ],
   "verifiedServiceInformation": [],
@@ -58,7 +74,262 @@
     "A contratação digital amplia a concorrência para além das opções do centro"
   ],
   "pendingVerification": [
-    "Horários vigentes por dia da semana e telefones do Procon municipal",
-    "Banco do Povo — linhas: notícia da Câmara Municipal (camaracaieiras.sp.gov.br), vista apenas no resultado de busca em 05/10/2026, cita linhas do Empreenda Rápido para MEI, ME, EPP e potenciais empreendedores; o guia não repete valores"
+    "Horário de atendimento do Banco do Povo de Caieiras (não publicado nas fontes atuais; confirmar por telefone)",
+    "Limites e taxas vigentes do Banco do Povo (a tabela do Estado é imagem); o guia não repete valores"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo caieiras",
+      "data": "2026-12-23",
+      "aparelho": "mobile",
+      "local": "Caieiras,State of Sao Paulo,Brazil",
+      "autocompletar": [],
+      "pessoasTambemPerguntam": [
+        "Onde posso fazer um empréstimo urgente?",
+        "O programa REFIS caieiras estará disponível em 2026?",
+        "Qual banco libera empréstimo mesmo com o nome sujo?",
+        "Como faço para fazer um empréstimo urgente?"
+      ],
+      "outrasPesquisas": [
+        "PAT Caieiras",
+        "Faculdade de Caieiras",
+        "EDESP Caieiras",
+        "NEC Caieiras",
+        "Habitação caieiras",
+        "Emac Caieiras",
+        "Cmas caieiras",
+        "Secretaria de caieiras",
+        "CCI Caieiras",
+        "Multas Caieiras",
+        "GINÁSIO Caieiras",
+        "IPREM CAIEIRAS"
+      ],
+      "visaoDeIA": {
+        "texto": [],
+        "fontes": []
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Banco do Povo disponibiliza Linhas de Crédito",
+          "link": "https://www.camaracaieiras.sp.gov.br/conteudo/7"
+        },
+        {
+          "posicao": 2,
+          "titulo": "O Banco do Povo disponibiliza linhas de crédito do programa Empreenda Rápido, em ...",
+          "link": "https://www.facebook.com/prefeituradecaieiras/posts/o-banco-do-povo-disponibiliza-linhas-de-cr%C3%A9dito-do-programa-empreenda-r%C3%A1pido-em-/4074641539252348/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "aqui é possível sonhar, recomeçar e vencer!",
+          "link": "https://www.caieiras.sp.gov.br/?id=noticia-interna"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Desenvolve SP",
+          "link": "https://www.desenvolvesp.com.br/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Sicredi Fronteiras celebra inauguração da agência em Caieiras/SP",
+          "link": "https://www.sicredi.com.br/coop/fronteiras/noticias/institucional/caieiras-inauguracao/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "DayCred - Empréstimos, Financiamentos",
+          "link": "https://www.daycred.com.br/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Empréstimos | SABESPREV",
+          "link": "https://www.sabesprev.com.br/pt-br/emprestimos"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Crédito",
+          "link": "https://www.sicoob.com.br/web/sicoobcentralsp/credito-voce"
+        },
+        {
+          "posicao": 9,
+          "titulo": "CrediPaulista: Cooperativa de Crédito Funcionário Público SP",
+          "link": "https://www.credipaulista.com.br/"
+        },
+        {
+          "posicao": 10,
+          "titulo": "Empréstimo Pessoal",
+          "link": "https://www.caixa.gov.br/voce/credito-financiamento/emprestimo/emprestimo-pessoal/Paginas/default.aspx"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": "AF. Empréstimos e Investimento",
+          "tipo": "Instituição financeira"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Banco BMG",
+          "tipo": "Agência de empréstimos"
+        },
+        {
+          "posicao": 3,
+          "titulo": "help! Loja de Crédito",
+          "tipo": "Instituição financeira"
+        }
+      ]
+    },
+    {
+      "busca": "banco do povo caieiras",
+      "data": "2026-12-23",
+      "aparelho": "mobile",
+      "local": "Caieiras,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "banco do povo caieiras telefone",
+        "banco do povo caiabu",
+        "banco do povo caixa"
+      ],
+      "pessoasTambemPerguntam": [
+        "Como faço para pegar um empréstimo no Banco do Povo?",
+        "Qual o valor máximo de empréstimo do Banco do Povo?",
+        "Como funciona o Banco do Povo para empréstimo?",
+        "Quanto tempo demora para sair o empréstimo do Banco do Povo?"
+      ],
+      "outrasPesquisas": [
+        "Banco do Povo simulação",
+        "Banco do Povo WhatsApp",
+        "Banco do Povo empréstimo MEI",
+        "Banco do Povo Paulista",
+        "Banco do Povo telefone",
+        "Banco do Povo entrar",
+        "Banco do Povo digital",
+        "Banco do Povo telefone 0800",
+        "Banco do Povo empréstimo CNPJ",
+        "Aplicativo Banco do Povo",
+        "Sebrae Banco do Povo",
+        "Como funciona o Banco do Povo"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "O posto do Banco do Povo em Caieiras funciona no Paço Municipal, na Av. Carvalho Pinto, 207 (1º andar), Centro .",
+          "Contato e atendimento",
+          "- Endereço: Av. Carvalho Pinto, 207 — Paço Municipal (1º andar), Centro, Caieiras - SP",
+          "- Telefone: (11) 4445-9171",
+          "- E-mail: caieiras@bancodopovo.sp.gov.br",
+          "- Informações e linhas de crédito: Disponíveis na Câmara Municipal de Caieiras e na página da Secretaria de Desenvolvimento Econômico.",
+          "Como funcionam as linhas de crédito",
+          "O programa oferece microcrédito produtivo orientado para empreendedores formais (MEI, ME, EPP e cooperativas) e informais, com foco em capital de giro, compra de equipamentos, estoque/matéria-prima ou pequenas reformas:",
+          "- Valores: Geralmente de R$ 200 a R$ 21.000 nas linhas tradicionais (como Empreenda Rápido, Empreenda Mulher e Empreenda Afro), podendo chegar a valores maiores em modalidades específicas como cooperativas.",
+          "- Juros: A partir de 0,35% ao mês (com eventual Tarifa de Sustentabilidade do Fundo conforme a linha).",
+          "- Prazos: Pagamento em até 36 meses (conforme a linha e o perfil do tomador).",
+          "O que costuma ser pedido",
+          "Para dar entrada na solicitação, normalmente é necessário concluir um curso de capacitação (como Qualifica SP ou Sebrae), apresentar plano de negócios, documentos pessoais/do negócio e orçamento ou descrição do que será financiado. Como os horários de atendimento e listas de documentos podem passar por atualizações, vale confirmar diretamente com o posto antes de ir.",
+          "Se você quiser orientações mais diretas, me conte:",
+          "- Seu perfil (MEI, empresa formalizada, autônomo/informal ou começando agora)",
+          "- Objetivo do crédito (capital de giro, equipamentos, estoque ou reforma)",
+          "- Valor aproximado que você precisa",
+          "Assim eu te ajudo a organizar o passo a passo e os documentos mais indicados."
+        ],
+        "fontes": [
+          {
+            "titulo": "Banco do Povo disponibiliza Linhas de Crédito",
+            "link": "https://www.camaracaieiras.sp.gov.br/conteudo/7"
+          },
+          {
+            "titulo": "Banco do Povo - Secretaria de Desenvolvimento Econômico",
+            "link": "https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/institucional/Programas/banco_do_povo"
+          },
+          {
+            "titulo": "Portal de Serviços do Estado de São Paulo",
+            "link": "https://servicos.sp.gov.br/fcarta/7113B9A5-BF37-4CB9-A48F-4DD7CF4ED8F3"
+          },
+          {
+            "titulo": "Banco do Povo",
+            "link": "https://portal.varzeapaulista.sp.gov.br/governo/unidades-gestoras-municipais/desenvolvimento-economico/empreenda/banco-do-povo/"
+          },
+          {
+            "titulo": "SP POD: Banco do Povo offers credit to entrepreneurs; learn how to apply",
+            "link": "https://www.youtube.com/watch?t=74&v=GeMl6qovlQ4"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Banco do Povo disponibiliza Linhas de Crédito",
+          "link": "https://www.camaracaieiras.sp.gov.br/conteudo/7"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Banco do Povo",
+          "link": "https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/institucional/Programas/banco_do_povo"
+        },
+        {
+          "posicao": 3,
+          "titulo": "O Banco do Povo disponibiliza linhas de crédito do programa Empreenda Rápido, em ...",
+          "link": "https://www.facebook.com/prefeituradecaieiras/posts/o-banco-do-povo-disponibiliza-linhas-de-cr%C3%A9dito-do-programa-empreenda-r%C3%A1pido-em-/4074641539252348/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Banco do Povo – Prefeitura de Várzea Paulista",
+          "link": "https://portal.varzeapaulista.sp.gov.br/governo/unidades-gestoras-municipais/desenvolvimento-economico/empreenda/banco-do-povo/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "aqui é possível sonhar, recomeçar e vencer!",
+          "link": "https://www.caieiras.sp.gov.br/?id=noticia-interna"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Banco do Povo Paulista",
+          "link": "https://servicos.sp.gov.br/fcarta/7113B9A5-BF37-4CB9-A48F-4DD7CF4ED8F3"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Banco do Povo Paulista | São Paulo SP",
+          "link": "https://www.facebook.com/BancodoPovoPaulista/?locale=pt_BR"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Banco do Povo Paulista",
+          "link": "https://www.instagram.com/banco.do.povo.paulista/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Banco do Povo",
+          "link": "https://cacapava.sp.gov.br/industria-comercio-e-agricultura/banco-do-povo"
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Busca local com mapa (três lojas de crédito, uma delas correspondente de banco); sem visão de IA e sem autocompletar na busca principal. 1º orgânico: página da Câmara Municipal sobre o Banco do Povo; 2º: post da Prefeitura no Facebook; 3º: notícia da Prefeitura (R$ 470 mil em crédito do Banco do Povo em 2025, só no trecho do resultado).",
+    "visaoDeIA": "Só na busca secundária 'banco do povo caieiras': resposta em lista (endereço, telefone 4445-9171, e-mail, valores de R$ 200 a R$ 21 mil, juros a partir de 0,35% ao mês, prazo de até 36 meses, curso obrigatório). Cita a Câmara de Caieiras, a Secretaria de Desenvolvimento Econômico e páginas do Banco do Povo de outras cidades. Não cita este site.",
+    "concorrentes": "Câmara e Prefeitura no topo; depois Desenvolve SP, cooperativas, financeiras e fundo de pensão. Nenhum guia local."
+  },
+  "serpImpact": [
+    {
+      "dado": "1º orgânico (Câmara) e lista de unidades do Estado (2º orgânico da busca secundária)",
+      "efeito": "Telefone do Banco do Povo corrigido para (11) 4445-9171, com sala 06 e e-mail; o ramal 4445-9179 e o horário das 8h às 14h sumiram da página da Prefeitura (declarado)."
+    },
+    {
+      "dado": "Visão de IA: prazo e curso obrigatório",
+      "efeito": "Entrou o prazo de 36 meses (PJ) e 24 meses (PF) da página da Câmara e o curso exigido pelo Estado. Valores e juros da visão de IA não entraram: a tabela do Estado é imagem, sem texto conferível."
+    },
+    {
+      "dado": "3º orgânico: R$ 470 mil liberados em 2025",
+      "efeito": "Não entrou: a notícia da Prefeitura não abre (só o trecho do resultado)."
+    },
+    {
+      "dado": "Conferência do Procon no Procon-SP",
+      "efeito": "Sem mudança: endereço, telefones, e-mail e grade por assunto iguais."
+    },
+    {
+      "dado": "PAA 'nome sujo' e 'empréstimo urgente'",
+      "efeito": "Já coberto pela seção 'Nome sujo, na hora'."
+    },
+    {
+      "dado": "PAA 'REFIS Caieiras 2026'; outras pesquisas 'PAT', 'Faculdade', 'Habitação', 'IPREM', 'Multas'",
+      "efeito": "Não entraram: dívida de tributo municipal, fora do tema de crédito, ou serviço sem relação."
+    }
   ]
 }
