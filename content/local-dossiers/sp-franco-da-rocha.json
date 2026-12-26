@@ -17,7 +17,7 @@
       "organization": "Prefeitura de Franco da Rocha",
       "documentTitle": "Procon — carta de serviços",
       "sourceLocation": "https://www.francodarocha.sp.gov.br/servicos/procon/",
-      "checkedAt": "2026-08-16",
+      "checkedAt": "2026-12-26",
       "extractedFact": "O Procon municipal atende na Avenida dos Expedicionários, 77 — Centro (junto ao estacionamento do Shopping Franco da Rocha), pela manhã, mediante distribuição de senhas.",
       "relevanceToReader": "Canal presencial da cidade para reclamações de crédito e consumo; o detalhe das senhas matinais evita viagem perdida."
     },
@@ -25,17 +25,25 @@
       "organization": "Procon-SP",
       "documentTitle": "Municípios conveniados — Franco da Rocha",
       "sourceLocation": "https://www.procon.sp.gov.br/franco-da-rocha/",
-      "checkedAt": "2026-08-16",
+      "checkedAt": "2026-12-26",
       "extractedFact": "Franco da Rocha integra a rede de Procons municipais conveniados ao Procon-SP.",
       "relevanceToReader": "Confirma o vínculo institucional do atendimento local."
+    },
+    {
+      "organization": "Secretaria de Desenvolvimento Econômico do Estado de São Paulo",
+      "documentTitle": "Banco do Povo — unidades e acesso às linhas",
+      "sourceLocation": "https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/institucional/Programas/banco_do_povo",
+      "checkedAt": "2026-12-23",
+      "extractedFact": "Unidade de Franco da Rocha: Avenida dos Expedicionários, 77, Centro, CEP 07803-010, (11) 4800-5106. Acesso a qualquer linha exige certificado de curso de qualificação empreendedora (Qualifica SP ou Sebrae).",
+      "relevanceToReader": "Fonte estadual do endereço e telefone do Banco do Povo na cidade."
     }
   ],
   "consumerProtectionResources": [
     {
       "organization": "Procon Franco da Rocha",
-      "service": "Av. dos Expedicionários, 77 — Centro (CEP 07802-190), junto ao estacionamento do Shopping Franco da Rocha; segunda a sexta das 9h às 12h; senhas distribuídas das 8h às 9h, em quantidade limitada por dia; telefones (11) 4800-5593 e 4800-5594",
+      "service": "Av. dos Expedicionários, 77 — Centro (CEP 07802-190), junto ao estacionamento do Shopping Franco da Rocha; só de manhã, de segunda a sexta. Fontes divergem: Procon-SP diz 9h às 12h mediante agendamento pelo site do Poupatempo, telefones (11) 4800-5593 e 4800-5594; a carta de serviços da Prefeitura diz 8h às 13h, com senhas distribuídas das 8h às 9h e limite diário, telefones 4800-5593, 4800-5594 e 4800-5595.",
       "officialSource": "https://www.procon.sp.gov.br/franco-da-rocha/",
-      "checkedAt": "2026-09-12"
+      "checkedAt": "2026-12-26"
     },
     {
       "organization": "Consumidor.gov.br (plataforma federal)",
@@ -44,7 +52,14 @@
       "checkedAt": "2026-08-16"
     }
   ],
-  "verifiedLocalPrograms": [],
+  "verifiedLocalPrograms": [
+    {
+      "program": "Banco do Povo Paulista — Franco da Rocha",
+      "detail": "Avenida dos Expedicionários, 77 — Centro, CEP 07803-010; telefone (11) 4800-5106; e-mail francorocha@bancodopovo.sp.gov.br. Horário não publicado nas fontes oficiais atuais. A Prefeitura só tem notícias antigas (a mais recente de 02/04/2020).",
+      "officialSource": "https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/institucional/Programas/banco_do_povo",
+      "checkedAt": "2026-12-23"
+    }
+  ],
   "verifiedServiceInformation": [],
   "uniqueLocalQuestions": [
     "Onde e em que horário o morador de Franco da Rocha consegue senha para o Procon?",
@@ -59,8 +74,139 @@
     "A comparação digital amplia as opções de quem depende do comércio central"
   ],
   "pendingVerification": [
-    "Horários vigentes e regras de senha do Procon municipal",
-    "Banco do Povo no município: localizado apenas em notícia da prefeitura de 2017, antiga demais para sustentar endereço e horário vigentes. Reconfirmar em página de serviço ou por telefone antes de publicar.",
-    "Banco do Povo: resultado de busca em 05/10/2026 mostra post da Prefeitura no Facebook de cerca de 2020 sobre linha especial (valor máximo e carência daquela época); não é fonte de serviço vigente — o guia cita o post sem repetir os números e declara que não há página de serviço atual localizada"
+    "Procon: formato vigente (senha na hora ou agendamento pelo Poupatempo) — as fontes oficiais divergem em 26/12/2026",
+    "Horário de atendimento do Banco do Povo (não publicado)"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo franco da rocha",
+      "data": "2026-12-26",
+      "aparelho": "mobile",
+      "local": "Franco da Rocha,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "emprestimo consignado franco da rocha",
+        "emprestimo franco da rocha",
+        "empréstimo consignado franco da rocha",
+        "empréstimo pessoal em franco da rocha"
+      ],
+      "pessoasTambemPerguntam": [
+        "Onde posso fazer um empréstimo urgente?",
+        "Como conseguir 2.000 reais urgentemente?",
+        "Como conseguir R$ 1.000 emprestado?",
+        "Como conseguir R$ 500 urgentemente?"
+      ],
+      "outrasPesquisas": [
+        "Help empréstimo whatsapp bolsa família",
+        "Lojas help whatsapp",
+        "Bmg help empréstimo pessoal",
+        "Lojas help telefone abertos agora",
+        "Empréstimo help para negativado",
+        "Help Bmg"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "CLT Crédito e Gss Consignados lideram as avaliações locais entre as agências de empréstimos em Franco da Rocha, enquanto KN Crédito aparece com avaliação mais baixa no bairro Vila Zanela.",
+          "Quer comparar modalidades de empréstimo, verificar opções de crédito para o seu perfil ou consultar condições com as agências da cidade?"
+        ],
+        "fontes": []
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "O Banco do Povo abriu uma linha de crédito especial para empreendedores que oferecerá ...",
+          "link": "https://www.facebook.com/prefeituradefranco/posts/o-banco-do-povo-abriu-uma-linha-de-cr%C3%A9dito-especial-para-empreendedores-que-ofer/3369965756353256/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Alexandra Cred Empréstimos Pessoais: emprestimo negativado em FRANCO DA ROCHA SP - Praça Caieiras",
+          "link": "https://francodarocha.mylinq.com.br/alexandra-cred-empr%C3%A9stimos-pessoais-franco-da-rocha-telelista-13388.htm"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Loja de Crédito help! | Empréstimo, Cartões, Empréstimo FGTS e Mais",
+          "link": "https://www.help.com.br/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Desenrola - Empréstimo Rápido e Humano",
+          "link": "https://desenrolacred.com.br/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Empréstimo em Franco da Rocha: consignado e negativado - Crédito por Perto",
+          "link": "https://www.creditoporperto.com/emprestimos/sp/franco-da-rocha/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Empréstimo Consignado Auxílio Brasil em Franco da Rocha SP",
+          "link": "https://mais.lincredfacil.com.br/produto/emprestimo-consignado-auxilio-brasil-franco-da-rocha-sp/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "KN Crédito em Franco da Rocha, SP | Diversos",
+          "link": "https://www.solutudo.com.br/empresas/sp/franco-rocha/diversos/kn-credito-23022827"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Help Franco da Rocha é Enganação - help! Loja de Crédito",
+          "link": "https://www.reclameaqui.com.br/help-loja-de-credito/help-franco-da-rocha-e-enganacao_qlH7Eq-MdN24Wkf8/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Faça seu Emprestimo Pessoal sem consulta ao SPC SERASA em FRANCO DA ROCHA SP",
+          "link": "https://francodarocha.mylinq.com.br/emprestimo-pessoal-franco-da-rocha-myc-4359.htm"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": "CLT Crédito",
+          "tipo": "Agência de empréstimos",
+          "nota": 5,
+          "avaliacoes": 4
+        },
+        {
+          "posicao": 2,
+          "titulo": "KN Crédito",
+          "tipo": "Agência de empréstimos",
+          "nota": 1,
+          "avaliacoes": 1
+        },
+        {
+          "posicao": 3,
+          "titulo": "Gss Consignados",
+          "tipo": "Agência de empréstimos",
+          "nota": 5,
+          "avaliacoes": 19
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Busca local com mapa (três agências de empréstimo/consignado). 1º orgânico: post da Prefeitura de 2020 sobre o Banco do Povo; este guia em 5º; o resto são lojas de crédito, diretórios e uma reclamação no Reclame Aqui.",
+    "visaoDeIA": "Resposta curta (2 frases) que só ranqueia as agências do mapa pelas avaliações e oferece comparar modalidades. Não cita fonte nem este site.",
+    "concorrentes": "Fracos: rede social (post de 2020), diretórios (mylinq, solutudo), lojas e financeiras. O guia já aparece em 5º."
+  },
+  "serpImpact": [
+    {
+      "dado": "1º orgânico: post do Banco do Povo de 2020",
+      "efeito": "Seção do Banco do Povo reescrita com a unidade da lista do Estado (Av. dos Expedicionários, 77; (11) 4800-5106) e o curso obrigatório; o post segue citado como não vigente."
+    },
+    {
+      "dado": "Conferência do Procon",
+      "efeito": "Prefeitura (8h às 13h, senhas das 8h às 9h, 3 telefones) e Procon-SP (9h às 12h com agendamento no Poupatempo) divergem; as duas versões entraram, com orientação de ligar antes."
+    },
+    {
+      "dado": "Autocompletar 'empréstimo consignado / pessoal'; PAA urgente (R$ 500, R$ 1.000, R$ 2.000)",
+      "efeito": "Já coberto pela seção 'Lojas de consignado, na hora via Pix e WhatsApp'."
+    },
+    {
+      "dado": "Outras pesquisas 'Help empréstimo whatsapp bolsa família'",
+      "efeito": "Já coberto (WhatsApp e Bolsa Família)."
+    },
+    {
+      "dado": "Outras pesquisas com nome de loja e banco; visão de IA que ranqueia agências",
+      "efeito": "Não entraram: marca e avaliação de loja, fora da voz do site."
+    }
   ]
 }
