@@ -17,25 +17,33 @@
       "organization": "Prefeitura de Mairiporã",
       "documentTitle": "Procon — página oficial",
       "sourceLocation": "https://www.mairipora.sp.gov.br/procon/",
-      "checkedAt": "2026-08-16",
-      "extractedFact": "O Procon de Mairiporã atende na Avenida Tibiriçá, 374 — Centro (na Central Agiliza), com atendimento ao público de segunda a quarta-feira e audiências de conciliação às quintas e sextas; recebe reclamações pelo e-mail procon@mairipora.sp.gov.br.",
+      "checkedAt": "2026-12-27",
+      "extractedFact": "Em 27/12/2026, a página do Procon informa atendimento no Terminal Rodoviário 'Cidade Bonita' Siguemi Aiacyda (Av. Tabelião Passarela, Centro), segunda a quarta das 8h às 11h e das 13h às 15h; quinta e sexta, audiências de conciliação.",
       "relevanceToReader": "O calendário (atendimento seg–qua; audiências qui–sex) evita deslocamento perdido, relevante numa cidade extensa."
     },
     {
       "organization": "Procon-SP",
       "documentTitle": "Municípios conveniados — Mairiporã",
       "sourceLocation": "https://www.procon.sp.gov.br/mairipora/",
-      "checkedAt": "2026-08-16",
+      "checkedAt": "2026-12-27",
       "extractedFact": "Mairiporã integra a rede de Procons municipais conveniados ao Procon-SP.",
       "relevanceToReader": "Confirma o vínculo institucional do atendimento local."
+    },
+    {
+      "organization": "Secretaria de Desenvolvimento Econômico do Estado de São Paulo",
+      "documentTitle": "Banco do Povo — unidades e acesso às linhas",
+      "sourceLocation": "https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/institucional/Programas/banco_do_povo",
+      "checkedAt": "2026-12-23",
+      "extractedFact": "Unidade de Mairiporã: Rua XV de Novembro, 101, Centro, CEP 07600-057, (11) 4604-0180, mairipora@bancodopovo.sp.gov.br. Acesso exige certificado de curso de qualificação empreendedora.",
+      "relevanceToReader": "Endereço e telefone do Banco do Povo na cidade."
     }
   ],
   "consumerProtectionResources": [
     {
       "organization": "Procon Mairiporã",
-      "service": "Central Agiliza, Av. Tibiriçá, 374 — Centro (CEP 07600-084); segunda, terça e quarta das 8h às 11h e das 13h às 16h; quinta e sexta para audiências e fiscalização, sem atendimento presencial; e-mail procon@mairipora.sp.gov.br",
+      "service": "Fontes divergem (27/12/2026): Prefeitura — Terminal Rodoviário 'Cidade Bonita' Siguemi Aiacyda, Av. Tabelião Passarela, Centro (CEP 07600-084), segunda a quarta das 8h às 11h e das 13h às 15h; Procon-SP — Av. Tibiriçá, 374, Centro, segunda a quarta das 8h às 11h e das 13h às 16h, agendamento pelo Poupatempo. Quinta e sexta: audiências de conciliação. E-mail procon@mairipora.sp.gov.br.",
       "officialSource": "https://www.mairipora.sp.gov.br/procon/",
-      "checkedAt": "2026-09-12"
+      "checkedAt": "2026-12-27"
     },
     {
       "organization": "Consumidor.gov.br (plataforma federal)",
@@ -44,7 +52,14 @@
       "checkedAt": "2026-08-16"
     }
   ],
-  "verifiedLocalPrograms": [],
+  "verifiedLocalPrograms": [
+    {
+      "program": "Banco do Povo Paulista — Mairiporã",
+      "detail": "Rua XV de Novembro, 101 — Centro, CEP 07600-057; telefone (11) 4604-0180; e-mail mairipora@bancodopovo.sp.gov.br. Horário não publicado.",
+      "officialSource": "https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/institucional/Programas/banco_do_povo",
+      "checkedAt": "2026-12-23"
+    }
+  ],
   "verifiedServiceInformation": [
     {
       "institution": "Prefeitura de Mairiporã — Central Agiliza",
@@ -66,7 +81,136 @@
     "Os canais digitais igualam o acesso de quem mora afastado do Centro"
   ],
   "pendingVerification": [
-    "Horários vigentes do atendimento na Central Agiliza",
-    "Banco do Povo no município: programa citado pela prefeitura, mas sem página de serviço com endereço e horário próprios. Confirmar por telefone antes de publicar."
+    "Endereço vigente do Procon: Prefeitura (Terminal Rodoviário, Av. Tabelião Passarela) e Procon-SP (Av. Tibiriçá, 374) divergem em 27/12/2026",
+    "Horário do Banco do Povo (não publicado)"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo mairiporã",
+      "data": "2026-12-27",
+      "aparelho": "mobile",
+      "local": "Mairipora,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "emprestimo mairipora",
+        "emprestimo mairinque",
+        "empréstimo em mairinque",
+        "empréstimo maiobao",
+        "empréstimo mail"
+      ],
+      "pessoasTambemPerguntam": [
+        "Onde posso fazer um empréstimo urgente?",
+        "Como conseguir R$ 500 urgentemente?",
+        "Como conseguir 2.000 reais urgentemente?",
+        "Como conseguir R$ 300 urgentemente?"
+      ],
+      "outrasPesquisas": [
+        "Empréstimo pessoal",
+        "Empréstimo para negativado",
+        "Empréstimo para negativado liberado na hora",
+        "Empréstimo na hora",
+        "Empréstimo Crefisa",
+        "Agiota empréstimo",
+        "Empréstimo na conta de luz",
+        "Empréstimo online",
+        "Empréstimo para negativado liberado na hora online",
+        "Empréstimo fácil",
+        "Empréstimo na hora via Pix para negativado",
+        "Creditas financiamento WhatsApp"
+      ],
+      "visaoDeIA": {
+        "texto": [],
+        "fontes": []
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Empresta Capital | Crédito fácil, rápido e sem burocracias.",
+          "link": "https://emprestacapital.com.br/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Crefisa, Contrate agora mesmo seu empréstimo com responsabilidade.",
+          "link": "https://www.crefisa.com.br/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Creditas: Empréstimo com a menor taxa do mercado",
+          "link": "https://www.creditas.com/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Casa do Crédito | Soluções financeiras completas",
+          "link": "https://casadocredito.com.br/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Crédito acessível, Banco do Povo impulsiona empreendedores de Mairinque",
+          "link": "https://www.mairinque.sp.gov.br/portal/noticias/0/3/3196/credito-acessivel-banco-do-povo-impulsiona-empreendedores-de-mairinque"
+        },
+        {
+          "posicao": 6,
+          "titulo": "ACCredito - empréstimos facilitados.",
+          "link": "https://www.acemairipora.com.br/accredito-linha-de-credito.php"
+        },
+        {
+          "posicao": 7,
+          "titulo": "América Financeira: Empréstimo Online",
+          "link": "https://americafinanceira.com.br/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Crédito | COOPERFORTE",
+          "link": "https://www.cf.coop.br/produtos-e-diferenciais/credito/"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": "DimCred Soluções Financeiras",
+          "tipo": "Instituição financeira"
+        },
+        {
+          "posicao": 2,
+          "titulo": "help! Loja de Crédito",
+          "tipo": "Instituição financeira"
+        },
+        {
+          "posicao": 3,
+          "titulo": "BMG Mairiporã - Correspondente Autorizado AMP",
+          "tipo": "Agência de empréstimos"
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Busca local com mapa (duas 'instituições financeiras' e um correspondente de banco) e vídeos; sem visão de IA. Orgânicos: financeiras e fintechs, uma notícia do Banco do Povo de Mairinque (outra cidade) e a linha de crédito da associação comercial local.",
+    "visaoDeIA": "Não apareceu.",
+    "concorrentes": "Fracos: só páginas comerciais genéricas; nenhum guia local nem página da Prefeitura. Autocompletar confunde com Mairinque."
+  },
+  "serpImpact": [
+    {
+      "dado": "Conferência do Procon (Prefeitura e Procon-SP)",
+      "efeito": "Prefeitura mudou o atendimento para o Terminal Rodoviário da Av. Tabelião Passarela, 8h–11h e 13h–15h; Procon-SP mantém a Av. Tibiriçá, 374, até 16h, com agendamento no Poupatempo. Divergência declarada; 'Central Agiliza' saiu do texto."
+    },
+    {
+      "dado": "Lista de unidades do Banco do Povo do Estado (pendência antiga)",
+      "efeito": "Pendência fechada: Rua XV de Novembro, 101, (11) 4604-0180; curso obrigatório; componente com Banco do Povo ativado."
+    },
+    {
+      "dado": "PAA urgente (R$ 300, R$ 500, R$ 2.000); outras pesquisas 'negativado', 'na hora', 'agiota', 'conta de luz'",
+      "efeito": "Já coberto pelo componente de onde conseguir crédito e pelos links do guia."
+    },
+    {
+      "dado": "Orgânico: linha de crédito da associação comercial (ACE Mairiporã)",
+      "efeito": "Não entrou: entidade privada, sem fonte oficial."
+    },
+    {
+      "dado": "Orgânico: Banco do Povo de Mairinque; autocompletar 'mairinque'",
+      "efeito": "Não entrou: outra cidade."
+    },
+    {
+      "dado": "Outras pesquisas com marcas (Crefisa, Creditas)",
+      "efeito": "Não entraram: marca."
+    }
   ]
 }
