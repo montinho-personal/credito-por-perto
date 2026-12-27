@@ -1,0 +1,113 @@
+{
+  "articleSlug": "como-declarar-emprestimo-no-imposto-de-renda",
+  "claims": [
+    {
+      "claimId": "mir-dividas",
+      "claimText": "Manual de preenchimento (atualizado em 26/05/2026): Dívidas e Ônus Reais são valores devidos a terceiros; tipos: estabelecimento bancário comercial, sociedades de crédito/financiamento/investimento, outras PJ, pessoas físicas, exterior, outras; não incluir dívidas de até R$ 5.000 em 31/12, financiamentos do SFH ou sujeitos às mesmas condições (bem dado em garantia: alienação fiduciária, hipoteca, penhor), bens por consórcio e atividade rural; pré-preenchida recupera a dívida do ano anterior.",
+      "sourceOrganization": "Receita Federal do Brasil",
+      "sourceTitle": "Manual de preenchimento — Dívidas e Ônus Reais",
+      "sourceLocation": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/manual-mir/patrimonio/dividas-e-onus-reais",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "mir-bens",
+      "claimText": "Manual de preenchimento: todos os bens imóveis devem ser declarados independentemente do valor; veículos automotores também; descrição com forma de aquisição.",
+      "sourceOrganization": "Receita Federal do Brasil",
+      "sourceTitle": "Manual de preenchimento — Bens imóveis e móveis",
+      "sourceLocation": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/manual-mir/patrimonio/bens-imoveis-e-moveis",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "pr-007",
+      "claimText": "P&R IRPF 2026, pergunta 007 (atenção): informar dívidas e ônus reais existentes em 31/12/2024 e 31/12/2025 e os constituídos e extintos no ano; dispensadas as de valor igual ou inferior a R$ 5.000 (IN SRF 84/2001; IN RFB 2.312/2026, art. 11).",
+      "sourceOrganization": "Receita Federal do Brasil",
+      "sourceTitle": "Perguntas e Respostas IRPF 2026 (v1.00, 23/04/2026)",
+      "sourceLocation": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf/view",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "pr-001",
+      "claimText": "P&R IRPF 2026, pergunta 001: obrigatoriedade inclui rendimentos tributáveis acima de R$ 35.584 e bens e direitos acima de R$ 800.000 em 31/12, entre outros critérios.",
+      "sourceOrganization": "Receita Federal do Brasil",
+      "sourceTitle": "Perguntas e Respostas IRPF 2026 (v1.00, 23/04/2026)",
+      "sourceLocation": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf/view",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "pr-prazo",
+      "claimText": "P&R IRPF 2026: declaração apresentada de 23 de março a 29 de maio de 2026.",
+      "sourceOrganization": "Receita Federal do Brasil",
+      "sourceTitle": "Perguntas e Respostas IRPF 2026 (v1.00, 23/04/2026)",
+      "sourceLocation": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf/view",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "pr-054",
+      "claimText": "P&R IRPF 2026, pergunta 054: erros nas declarações de bens ou de dívidas, mesmo sem efeito no saldo do imposto, são corrigidos por declaração retificadora do ano-calendário correspondente.",
+      "sourceOrganization": "Receita Federal do Brasil",
+      "sourceTitle": "Perguntas e Respostas IRPF 2026 (v1.00, 23/04/2026)",
+      "sourceLocation": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf/view",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "pr-482-483",
+      "claimText": "P&R IRPF 2026, perguntas 482 e 483: consórcio não contemplado em Bens e Direitos, grupo 99, código 05, com os valores pagos; contemplado, bem no grupo e código próprios com o valor do código 05 mais o pago no ano, inclusive lance.",
+      "sourceOrganization": "Receita Federal do Brasil",
+      "sourceTitle": "Perguntas e Respostas IRPF 2026 (v1.00, 23/04/2026)",
+      "sourceLocation": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf/view",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "pr-484-485",
+      "claimText": "P&R IRPF 2026, pergunta 484: imóvel com FGTS — somar o FGTS aos demais valores pagos e informar o FGTS em Rendimentos Isentos, tipo 04; pergunta 485: contrato particular — informar o valor pago até 31 de dezembro.",
+      "sourceOrganization": "Receita Federal do Brasil",
+      "sourceTitle": "Perguntas e Respostas IRPF 2026 (v1.00, 23/04/2026)",
+      "sourceLocation": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf/view",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "pr-621",
+      "claimText": "P&R IRPF 2026, pergunta 621: custo de aquisição do imóvel financiado inclui as prestações pagas, os juros e demais acréscimos do financiamento, exceto multa por atraso.",
+      "sourceOrganization": "Receita Federal do Brasil",
+      "sourceTitle": "Perguntas e Respostas IRPF 2026 (v1.00, 23/04/2026)",
+      "sourceLocation": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf/view",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "pr-702-230",
+      "claimText": "P&R IRPF 2026, pergunta 702: empréstimo concedido declarado em Bens e Direitos com valor, nome e CPF do mutuário, datas e valores recebidos e saldos em 31/12; exige documentação e compatibilidade com rendimentos; pergunta 230: juros recebidos de pessoa física sujeitos a carnê-leão e ajuste anual.",
+      "sourceOrganization": "Receita Federal do Brasil",
+      "sourceTitle": "Perguntas e Respostas IRPF 2026 (v1.00, 23/04/2026)",
+      "sourceLocation": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf/view",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "lacuna-garantia",
+      "claimText": "Lacuna declarada: manual e P&R 2026 não tratam expressamente do empréstimo com garantia de bem já possuído (home equity, refinanciamento de veículo) na exclusão da ficha de dívidas, que fala em financiamentos.",
+      "sourceOrganization": "Receita Federal do Brasil",
+      "sourceTitle": "Manual de preenchimento — Dívidas e Ônus Reais",
+      "sourceLocation": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/manual-mir/patrimonio/dividas-e-onus-reais",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "lacuna-2027",
+      "claimText": "Lacuna declarada: regras e prazo da declaração de 2027 não publicados até 27/12/2026.",
+      "sourceOrganization": "Receita Federal do Brasil",
+      "sourceTitle": "Perguntas e Respostas IRPF 2026 (v1.00, 23/04/2026)",
+      "sourceLocation": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf/view",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}

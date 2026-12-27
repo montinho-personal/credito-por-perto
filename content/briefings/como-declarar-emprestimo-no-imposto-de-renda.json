@@ -1,0 +1,340 @@
+{
+  "proposedTitle": "Como declarar empréstimo e financiamento no imposto de renda",
+  "primaryIntent": "como declarar empréstimo no imposto de renda",
+  "secondaryIntents": [
+    "como declarar empréstimo consignado no imposto de renda",
+    "como declarar empréstimo familiar no imposto de renda",
+    "como declarar financiamento no imposto de renda",
+    "como declarar empréstimo quitado no imposto de renda",
+    "empréstimo entra como renda"
+  ],
+  "targetReader": "Quem tem empréstimo ou financiamento e vai fazer a declaração do IRPF",
+  "readerSituation": "Pesquisa SerpApi de 27/12/2026 (celular, São Paulo); pauta item 7 (Trends: picos em março e maio); escrito com as regras de 2026 a pedido do Renato em 27/12/2026, para atualizar com o Perguntas e Respostas 2027.",
+  "centralQuestion": "Em que ficha e com qual valor entra cada empréstimo e financiamento na declaração?",
+  "uniqueAngle": "Tabela única 'situação → ficha → valor' só com a Receita (manual e P&R 2026), sem blog de banco, e a lacuna do empréstimo com garantia declarada.",
+  "originalContribution": [
+    "Tabela situação → ficha → valor",
+    "Alerta da lacuna do home equity/refinanciamento"
+  ],
+  "primarySources": [
+    "Manual de preenchimento — Dívidas e Ônus Reais; Bens imóveis e móveis",
+    "Perguntas e Respostas IRPF 2026 (001, 007, 054, 230, 482-485, 621, 702)"
+  ],
+  "supportingSources": [],
+  "contentArchetype": "guide",
+  "proposedStructure": [],
+  "uniqueExamples": [],
+  "proposedVisuals": [
+    "QuickSummary",
+    "WarningBox",
+    "ChecklistBox",
+    "WhatCanChange"
+  ],
+  "publicationDecision": "create",
+  "pagesThatMayCompete": [],
+  "informationThatMustNotBeRepeated": [
+    "Cuidados de emprestar a parente (link)"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "como declarar empréstimo no imposto de renda",
+      "data": "2026-12-27",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "como declarar empréstimo no imposto de renda 2026",
+        "como declarar empréstimo no imposto de renda 2025",
+        "como declarar empréstimo no imposto de renda online",
+        "como declarar empréstimo no imposto de renda 2026 online",
+        "como declarar emprestimo consignado no imposto de renda 2026",
+        "como declarar empréstimo consignado no imposto de renda",
+        "como declarar empréstimo familiar no imposto de renda",
+        "como declarar empréstimo pessoal no imposto de renda",
+        "como declarar emprestimo nubank no imposto de renda",
+        "como declarar empréstimo fgts no imposto de renda",
+        "como declarar empréstimo bancário no imposto de renda",
+        "como declarar emprestimo recebido no imposto de renda",
+        "como declarar empréstimo consignado no imposto de renda 2025",
+        "como declarar emprestimo clt no imposto de renda",
+        "como declarar empréstimo quitado no imposto de renda"
+      ],
+      "pessoasTambemPerguntam": [
+        "Como devo declarar empréstimo no Imposto de Renda de 2026?",
+        "O empréstimo entra como Renda no Imposto de Renda?",
+        "Preciso declarar empréstimo no Imposto de Renda?",
+        "Como declarar recebimento de empréstimo feito à pessoa física?"
+      ],
+      "outrasPesquisas": [
+        "Como declarar empréstimo no Imposto de Renda 2026",
+        "Como declarar empréstimo do Nubank no Imposto de Renda",
+        "Como declarar empréstimo concedido a pessoa física",
+        "Se não declarar empréstimo o que acontece",
+        "Como declarar empréstimo consignado no imposto de renda 2026",
+        "Declarar empréstimo no Imposto de Renda aumenta a restituição",
+        "Como declarar empréstimo familiar no Imposto de Renda",
+        "Preciso declarar empréstimo no Imposto de Renda",
+        "Porque declarar dívidas no Imposto de Renda",
+        "Como declarar dívidas no Imposto de Renda 2026",
+        "Dívidas e Ônus Reais Imposto de Renda",
+        "Como declarar empréstimo no imposto de renda 2025"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "No Imposto de Renda no Brasil, você declara empréstimos sem bem vinculado (como empréstimo pessoal, consignado ou com parentes) na ficha “Dívidas e Ônus Reais”, desde que o valor seja superior a R$ 5.000,00 (conforme a regra de exclusão da Receita Federal para valores iguais ou inferiores a esse limite em 31 de dezembro do ano-calendário). Para conferir as regras oficiais do sistema, consulte o manual Dívidas e Ônus Reais — Receita Federal.",
+          "Passo a passo para declarar empréstimo recebido",
+          "- Abra a ficha “Dívidas e Ônus Reais” no programa do IR ou no ambiente online e clique em Novo.",
+          "- Escolha o código do credor:",
+          "- Em “Discriminação”, informe nome e CPF/CNPJ do credor, condições da operação (valor, prazo/parcelas, eventual dependente vinculado) e dados do contrato/informe.",
+          "- Preencha os saldos/valores pedidos no formulário (situação em 31/12 do ano anterior, valor pago no ano-calendário e situação em 31/12 do ano-calendário), batendo com o informe de rendimentos do banco.",
+          "Exceções importantes",
+          "- Financiamentos e consórcios atrelados a bens: costumam ir para “Bens e Direitos” (evolução pelo valor pago/bem), e não para “Dívidas e Ônus Reais”.",
+          "- Empréstimo que você concedeu a alguém: em vez de dívida, costuma ser tratado como direito a receber em “Bens e Direitos” (grupo de créditos/empréstimos concedidos, conforme o caso).",
+          "- CNPJ / MEI: dívidas da empresa não entram na declaração da pessoa física do titular.",
+          "- Declaração pré-preenchida: se já havia saldo na declaração anterior, confira e atualize os campos em vez de duplicar o lançamento.",
+          "Para eu te orientar no preenchimento exato, me diga:",
+          "- Tipo de operação (empréstimo pessoal, consignado, com familiar, financiamento ou empréstimo concedido)",
+          "- Saldo devedor aproximado em 31/12 e se houve renegociação ou quitação no ano",
+          "Assim consigo apontar o código e o tratamento dos campos sem erro."
+        ],
+        "fontes": [
+          {
+            "titulo": "Por que declarar dívidas no Imposto de Renda 2026?",
+            "link": "https://www.santander.com.br/blog/educacao-financeira/declarar-dividas-no-imposto-de-renda/"
+          },
+          {
+            "titulo": "Como declarar Empréstimos do Nubank",
+            "link": "https://nubank.com.br/nu/imposto-de-renda/como-declarar-emprestimo-nubank"
+          },
+          {
+            "titulo": "Como declarar empréstimos bancários no Imposto de Renda",
+            "link": "https://noticias.iob.com.br/emprestimos-bancarios-no-imposto-de-renda/"
+          },
+          {
+            "titulo": "Como declarar empréstimo - Imposto de Renda 2026 | Blog C6 Bank",
+            "link": "https://www.c6bank.com.br/blog/onde-declarar-emprestimo-no-imposto-de-renda"
+          },
+          {
+            "titulo": "Dívidas e Ônus Reais — Receita Federal",
+            "link": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/manual-mir/patrimonio/dividas-e-onus-reais"
+          },
+          {
+            "titulo": "CRCSC | Como declarar empréstimos e outras transações entre parentes e amigos no IR",
+            "link": "https://www.crcsc.org.br/noticia/view/44459"
+          },
+          {
+            "titulo": "COMO DECLARAR EMPRÉSTIMO NO IMPOSTO DE RENDA | IR Bot",
+            "link": "https://www.youtube.com/watch?v=LaaIez7T344"
+          },
+          {
+            "titulo": "Como declarar empréstimo no Imposto de Renda? | Exponencial",
+            "link": "https://www.creditas.com/exponencial/emprestimo-no-imposto-de-renda"
+          },
+          {
+            "titulo": "Empréstimos também precisam ser informados corretamente no IRPF ...",
+            "link": "https://www.instagram.com/reel/DYnXNePjShj/"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Como declarar Empréstimos do Nubank",
+          "link": "https://nubank.com.br/nu/imposto-de-renda/como-declarar-emprestimo-nubank"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Como declarar empréstimos bancários no Imposto de Renda C - IOB Notícias",
+          "link": "https://noticias.iob.com.br/emprestimos-bancarios-no-imposto-de-renda/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Como declarar empréstimos e outras transações entre parentes e amigos no IR",
+          "link": "https://www.crcsc.org.br/noticia/view/44459"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Dívidas e Ônus Reais — Receita Federal - Portal Gov.br",
+          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/manual-mir/patrimonio/dividas-e-onus-reais"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Por que declarar dívidas no Imposto de Renda 2026? - Santander",
+          "link": "https://www.santander.com.br/blog/educacao-financeira/declarar-dividas-no-imposto-de-renda/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Como declarar empréstimo no Imposto de Renda? Confira! | BV Inspira",
+          "link": "https://www.bv.com.br/bv-inspira/emprestimo-pessoal/emprestimo-no-imposto-de-renda"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Veja como declarar empréstimo no banco - Imposto de Renda",
+          "link": "https://economia.uol.com.br/imposto-de-renda/duvidas/veja-como-declarar-emprestimo-no-banco.htm"
+        }
+      ]
+    },
+    {
+      "busca": "como declarar financiamento no imposto de renda",
+      "data": "2026-12-27",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "como declarar financiamento no imposto de renda 2026",
+        "como declarar financiamento no imposto de renda 2025",
+        "como declarar financiamento imobiliario no imposto de renda 2026",
+        "como declarar financiamento imobiliario no imposto de renda 2025",
+        "como declarar financiamento habitacional no imposto de renda",
+        "como declarar financiamento imobiliario no imposto de renda",
+        "como declarar financiamento caixa no imposto de renda",
+        "como declarar financiamento estudantil no imposto de renda 2026",
+        "como declarar financiamento imovel no imposto de renda",
+        "como declarar financiamento carro no imposto de renda",
+        "como declarar financiamento bancário no imposto de renda",
+        "como declarar meu financiamento no imposto de renda",
+        "como declarar financiamento veiculo no imposto de renda 2026",
+        "como declarar financiamento quitado no imposto de renda",
+        "como declarar financiamento imobiliario no imposto de renda 2026 caixa"
+      ],
+      "pessoasTambemPerguntam": [
+        "Como lançar imóvel financiado no IRPF 2026?",
+        "O financiamento pode ser deduzido no Imposto de Renda?",
+        "É obrigatório declarar imóvel financiado?",
+        "Como devo declarar imóvel financiado pela Caixa?"
+      ],
+      "outrasPesquisas": [
+        "Como declarar um imóvel financiado no Imposto de Renda 2026",
+        "Como declarar financiamento imobiliário no imposto de renda",
+        "Como declarar imóvel financiado nunca declarado",
+        "Como declarar casa financiada pela caixa no imposto de renda",
+        "Como declarar imóvel no Imposto de Renda 2026",
+        "Financiamento deduz Imposto de Renda"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "No Brasil, para declarar um financiamento no Imposto de Renda, a regra geral é lançar o bem em Bens e Direitos (nunca o valor total do contrato nem o saldo devedor em Dívidas e Ônus Reais, no caso de financiamentos vinculados ao bem, como imóvel ou veículo). Você declara apenas o valor efetivamente pago até o fim do ano-calendário.",
+          "Passo a passo (foco em financiamento imobiliário)",
+          "- Abra a ficha \"Bens e Direitos\" e escolha o grupo 01 – Bens Imóveis (códigos comuns: 11 apartamento, 12 casa, 13 terreno).",
+          "- Preencha \"Discriminação\" com os dados do contrato e do bem: endereço/matrícula/IPTU (se houver), nome e CPF/CNPJ do vendedor ou construtora, banco financiador e CNPJ, número do contrato, entrada, parcelas pagas, FGTS usado e custos cartoriais/ITBI (quando cabíveis).",
+          "- Informe os saldos por data:",
+          "- Se usou FGTS, registre também em Rendimentos Isentos e Não Tributáveis (código 04 – FGTS) com o CNPJ da Caixa Econômica Federal e o valor sacado, mantendo o registro coerente na descrição do bem.",
+          "Cuidados que evitam malha fina",
+          "- Não atualize pelo valor de mercado: o IR acompanha custo de aquisição pago, não valorização comercial.",
+          "- Separe bem os tipos de crédito: financiamentos com garantia do bem ficam em Bens e Direitos; empréstimos sem garantia (como pessoal ou consignado) seguem outra lógica.",
+          "- Guarde os comprovantes: informe de rendimentos/financiamento do banco, recibos de FGTS, guias de ITBI, escritura e notas de reformas (por ao menos 5 anos após eventual venda).",
+          "Se você quiser que eu monte o texto pronto da discriminação e a conta do saldo, me diga:",
+          "- Tipo de financiamento (imóvel, veículo ou outro)",
+          "- Ano da compra e se já constava na declaração anterior",
+          "- Valores pagos (entrada, soma das parcelas no ano e FGTS, se houver)"
+        ],
+        "fontes": [
+          {
+            "titulo": "Como declarar um imóvel financiado no Imposto de Renda 2026? – Blog Santander",
+            "link": "https://www.santander.com.br/blog/educacao-financeira/como-declarar-financiamento-no-ir/"
+          },
+          {
+            "titulo": "Como declarar o financiamento imobiliário no Imposto de Renda - CRECI-PB - Conselho Regional de Corretores de Imóveis 21ª Região",
+            "link": "https://creci-pb.gov.br/como-declarar-o-financiamento-imobiliario-no-imposto-de-renda/"
+          },
+          {
+            "titulo": "Como Declarar Imóvel Financiado no Imposto de Renda 2026",
+            "link": "https://www.c6bank.com.br/blog/imovel-financiado-como-declarar-no-imposto-de-renda"
+          },
+          {
+            "titulo": "Eventos do Patrimônio — Receita Federal",
+            "link": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/manual-mir/patrimonio/eventos-do-patrimonio"
+          },
+          {
+            "titulo": "Imóvel financiado: veja o que entra no Imposto de Renda e evite erros na declaração - GSGA",
+            "link": "https://gsga.com.br/pt/noticia/imovel-financiado-veja-o-que-entra-no-imposto-de-renda-e-evite-erros-na-declaracao"
+          },
+          {
+            "titulo": "Como declarar imóvel financiado no Imposto de Renda 2026",
+            "link": "https://www.quintoandar.com.br/guias/como-comprar/como-declarar-imovel-financiado/"
+          },
+          {
+            "titulo": "Como declarar imóvel no Imposto de Renda?",
+            "link": "https://noticias.iob.com.br/declarar-imovel-no-imposto-de-renda/"
+          },
+          {
+            "titulo": "Como declarar financiamentos no imposto de renda - Jusbrasil",
+            "link": "https://www.jusbrasil.com.br/artigos/como-declarar-financiamentos-no-imposto-de-renda/115524910"
+          },
+          {
+            "titulo": "Como declarar imóvel financiado no IR sem errar? ...",
+            "link": "https://www.youtube.com/shorts/5OdP3OOpe2k"
+          },
+          {
+            "titulo": "COMO DECLARAR IMÓVEL FINANCIADO NO IMPOSTO DE ...",
+            "link": "https://www.youtube.com/watch?t=30&v=OKnkWdxiAtw"
+          },
+          {
+            "titulo": "IMPOSTO DE RENDA 2025/2026 Como Declarar IMÓVEL ...",
+            "link": "https://www.youtube.com/watch?v=-6bR3SNpIdk"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Como declarar o financiamento imobiliário no Imposto de Renda",
+          "link": "https://creci-pb.gov.br/como-declarar-o-financiamento-imobiliario-no-imposto-de-renda/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Como declarar imóvel financiado no IR 2026? - Santander",
+          "link": "https://www.santander.com.br/blog/educacao-financeira/como-declarar-financiamento-no-ir/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Como declarar imóvel financiado: guia para o Imposto de Renda 2026",
+          "link": "https://www.quintoandar.com.br/guias/como-comprar/como-declarar-imovel-financiado/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Imóvel financiado: veja o que entra no Imposto de Renda e evite erros na declaração",
+          "link": "https://gsga.com.br/pt/noticia/imovel-financiado-veja-o-que-entra-no-imposto-de-renda-e-evite-erros-na-declaracao"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Eventos do Patrimônio — Receita Federal - Portal Gov.br",
+          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/manual-mir/patrimonio/eventos-do-patrimonio"
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Texto: blogs de bancos (Nubank, Santander, BV, C6), IOB, CRC-SC, UOL e a Receita (manual Dívidas e Ônus Reais em 4º; Eventos do Patrimônio em 5º na busca de financiamento). Sem mapa; vídeos só na visão de IA.",
+    "visaoDeIA": "Empréstimo: lista com ficha Dívidas e Ônus Reais acima de R$ 5 mil, passo a passo e exceções (financiamento e consórcio em Bens e Direitos; empréstimo concedido; MEI). Financiamento: bem em Bens e Direitos pelo valor pago. Cita bancos, IOB, CRC-SC, CRECI-PB, YouTube e a Receita (manual).",
+    "concorrentes": "Blogs de banco e portais; a Receita aparece mas com páginas soltas. Nenhuma página junta empréstimo, financiamento, consórcio e parente numa tabela."
+  },
+  "serpImpact": [
+    {
+      "dado": "Visão de IA e PAA 'Como devo declarar empréstimo no IR 2026?'",
+      "efeito": "Lead direto com a ficha e o limite de R$ 5 mil, citando o manual da Receita."
+    },
+    {
+      "dado": "PAA 'O empréstimo entra como renda?'",
+      "efeito": "FAQ: é dívida; juros recebidos de PF pagam carnê-leão (P&R 230)."
+    },
+    {
+      "dado": "Autocompletar 'consignado', 'quitado', 'familiar'; outras pesquisas 'concedido a pessoa física'",
+      "efeito": "FAQs e seção de empréstimo entre parentes (P&R 702)."
+    },
+    {
+      "dado": "Busca de financiamento: PAA 'Como lançar imóvel financiado?', 'É obrigatório declarar?'; autocompletar 'carro', 'imobiliário'",
+      "efeito": "Seção 'Financiamento: o bem vai em Bens e Direitos' (P&R 484, 485, 621) e FAQs."
+    },
+    {
+      "dado": "Outras pesquisas 'Se não declarar empréstimo o que acontece'",
+      "efeito": "FAQ com a retificadora (P&R 054)."
+    },
+    {
+      "dado": "Outras pesquisas 'Declarar empréstimo aumenta a restituição'; PAA 'O financiamento pode ser deduzido?'",
+      "efeito": "Não entraram: não achei regra expressa no P&R 2026 lido; ficam para a revisão com o P&R 2027."
+    },
+    {
+      "dado": "Autocompletar 'nubank', 'caixa', 'fgts' (antecipação), 'estudantil' (FIES)",
+      "efeito": "Marcas não entraram; FGTS na compra entrou (P&R 484); antecipação do FGTS e FIES ficaram de fora."
+    }
+  ]
+}

@@ -18,8 +18,9 @@
     "supportingPages": []
   },
   "empréstimo com garantia de imóvel como funciona": {
-    "canonicalOwner": "/emprestimos/emprestimo-com-garantia/",
+    "canonicalOwner": "/emprestimos/emprestimo-com-garantia-de-imovel/",
     "supportingPages": [
+      "/emprestimos/emprestimo-com-garantia/",
       "/emprestimos/diferenca-entre-emprestimo-e-financiamento/"
     ]
   },
@@ -1055,5 +1056,16 @@
       "/calculadoras/financiamento-imobiliario/",
       "/organizacao-financeira/quanto-da-renda-comprometer-financiamento-imovel/"
     ]
+  },
+  "empréstimo com garantia de imóvel": {
+    "canonicalOwner": "/emprestimos/emprestimo-com-garantia-de-imovel/",
+    "supportingPages": [
+      "/emprestimos/emprestimo-com-garantia/",
+      "/emprestimos/leilao-extrajudicial-imovel-em-garantia/"
+    ]
+  },
+  "como declarar empréstimo no imposto de renda": {
+    "canonicalOwner": "/organizacao-financeira/como-declarar-emprestimo-no-imposto-de-renda/",
+    "supportingPages": []
   }
 }

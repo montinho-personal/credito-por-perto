@@ -1,0 +1,258 @@
+{
+  "proposedTitle": "Empréstimo com garantia de imóvel: como funciona e o que acontece se atrasar",
+  "primaryIntent": "empréstimo com garantia de imóvel",
+  "secondaryIntents": [
+    "empréstimo com garantia de imóvel como funciona",
+    "empréstimo com garantia de imóvel para negativado",
+    "empréstimo com garantia de imóvel financiado",
+    "empréstimo com garantia de imóvel sem escritura",
+    "vale a pena fazer empréstimo com garantia de imóvel"
+  ],
+  "targetReader": "Quem tem imóvel e avalia usá-lo como garantia para conseguir crédito",
+  "readerSituation": "Pesquisa SerpApi de 27/12/2026 (celular, São Paulo); decisão de arquitetura aprovada pelo Renato em 27/12/2026 ('Pode criar os dois'); 18.100 buscas/mês no Planejador (11/12/2026).",
+  "centralQuestion": "Quanto dá para pegar com o imóvel como garantia e o que acontece se a dívida atrasar?",
+  "uniqueAngle": "Sem marcas: o teto de 60% da Res. CMN 4.676, o rito do atraso pela Lei 9.514 e a diferença que ninguém explica — no home equity a dívida pode sobrar depois do leilão (art. 27, § 5º-A), ao contrário do financiamento habitacional (art. 26-A, § 4º).",
+  "originalContribution": [
+    "Tabela do teto de 60% com valores ilustrativos",
+    "Tabela do rito do atraso com prazos",
+    "Alerta do saldo remanescente após leilão"
+  ],
+  "primarySources": [
+    "Res. CMN 4.676 (arts. 6º, II; 7º, § 2º; 8º-A; 11)",
+    "Lei 9.514/1997 (arts. 22, 23, 25, 26, 26-A, 27)"
+  ],
+  "supportingSources": [
+    "Res. CMN 4.881",
+    "CDC art. 52 § 2º",
+    "Res. CMN 5.057"
+  ],
+  "contentArchetype": "guide",
+  "proposedStructure": [],
+  "uniqueExamples": [
+    "Imóvel de R$ 400 mil → teto de R$ 240 mil"
+  ],
+  "proposedVisuals": [
+    "QuickSummary",
+    "WarningBox",
+    "ChecklistBox",
+    "SafetyAlert",
+    "WhatCanChange"
+  ],
+  "publicationDecision": "create",
+  "pagesThatMayCompete": [
+    "/emprestimos/emprestimo-com-garantia/",
+    "/emprestimos/leilao-extrajudicial-imovel-em-garantia/"
+  ],
+  "informationThatMustNotBeRepeated": [
+    "Os dois caminhos do imóvel financiado (link para emprestimo-com-garantia)",
+    "Passo a passo do leilão (link para leilao-extrajudicial)"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo com garantia de imóvel",
+      "data": "2026-12-27",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "empréstimo com garantia de imóvel caixa",
+        "empréstimo com garantia de imóvel rápido",
+        "empréstimo com garantia de imóvel para negativado",
+        "empréstimo com garantia de imóvel financiado",
+        "empréstimo com garantia de imóvel como funciona",
+        "empréstimo com garantia de imóvel caixa simulação",
+        "empréstimo com garantia de imóvel financiado caixa",
+        "empréstimo com garantia de imóvel para negativado caixa",
+        "empréstimo com garantia de imóvel nubank",
+        "empréstimo com garantia de imóvel caixa como funciona",
+        "empréstimo com garantia de imóvel rural caixa",
+        "empréstimo com garantia de imóvel banco do brasil",
+        "empréstimo com garantia de imóvel caixa taxa de juros",
+        "empréstimo com garantia de imóvel sem escritura",
+        "empréstimo com garantia de imóvel bradesco"
+      ],
+      "pessoasTambemPerguntam": [
+        "Qual o melhor banco para pegar empréstimo com garantia de imóvel?",
+        "Quanto fica R$ 300.000 financiado pela Caixa?",
+        "Vale a pena fazer um empréstimo com garantia de imóvel?",
+        "Como fazer empréstimo com imóvel como garantia?"
+      ],
+      "outrasPesquisas": [
+        "Empréstimo com garantia de imóvel Caixa",
+        "Empréstimo com garantia de imóvel para negativado",
+        "Empréstimo com garantia de imóvel rápido",
+        "Empréstimo com garantia de imóvel simulador",
+        "Empréstimo com garantia de imóvel Nubank",
+        "Empréstimo com garantia de imóvel Bradesco",
+        "Empréstimo com garantia de imóvel Caixa simulação",
+        "Empréstimo com garantia de imóvel online",
+        "Empréstimo com garantia de imóvel como funciona",
+        "Empréstimo com garantia de imóvel BB",
+        "Empréstimo com garantia de imóvel Sicoob",
+        "Qual o melhor banco para empréstimo com garantia de imóvel"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "O empréstimo com garantia de imóvel (também chamado de home equity) é uma linha de crédito de livre uso em que você usa um imóvel próprio — ou de terceiro, conforme a instituição — como garantia para conseguir juros menores e prazos longos, mantendo o uso do bem (inclusive morar ou alugar).",
+          "No Brasil, a operação costuma liberar até cerca de 55% a 60% do valor de avaliação do imóvel (com percentuais menores em alguns imóveis comerciais) e permite prazos de até 240 meses (20 anos).",
+          "Como funciona na prática",
+          "- Garantia e uso: o bem entra em alienação fiduciária até a quitação; se houver inadimplência grave, o credor pode avançar para a retomada do imóvel.",
+          "- Tipos de imóvel: residenciais (casas e apartamentos) são os mais aceitos; comerciais e mistos entram com regras próprias, enquanto terrenos e imóveis rurais costumam ter mais restrições.",
+          "- Custos além dos juros: avalie o Custo Efetivo Total (CET), pois costumam entrar IOF, avaliação de engenharia, seguros (como MIP/DFI em algumas ofertas) e registro em cartório.",
+          "- Juros pré x pós (IPCA): taxas pós-fixadas ligadas ao IPCA podem ter parcela inicial menor, mas variam com a inflação; prefixadas dão previsibilidade.",
+          "Exemplos de condições no mercado",
+          "- CAIXA: a partir de R$ 50 mil até 60% do valor de avaliação, prazo até 240 meses; aceita imóveis urbanos inclusive financiados pela CAIXA com parcelas em dia (veja os detalhes no Empréstimo com Garantia de Imóvel da CAIXA).",
+          "- Banco do Brasil: de R$ 35 mil a R$ 5 milhões, até 55% em residenciais e 45% em comerciais, taxa prefixada e prazos longos (confira no Portal BB).",
+          "- Itaú: de R$ 30 mil até 60% do imóvel, prazos de 12 a 240 meses (SAC ou PRICE) e taxas a partir de 1,55% a.m. para correntistas.",
+          "- Inter: a partir de R$ 70 mil até 58% do imóvel, prazos de 24 a 240 meses e taxas a partir de 1,09% a.m. + IPCA.",
+          "- Creditas: de R$ 50 mil a R$ 3 milhões (até 60%), até 240 meses e juros a partir de 1,09% a.m. + IPCA; aceita financiado com ao menos 50% quitado.",
+          "- CashMe: de R$ 50 mil a R$ 25 milhões (até 60%), até 240 meses e carência de até 3 meses.",
+          "O que conferir antes de fechar",
+          "- Valor líquido vs. CET: compare parcelas somando seguros, cartório e avaliação — não só a taxa de anúncio.",
+          "- Situação documental: matrícula atualizada, IPTU e regularidade do imóvel evitam travas ou custos extras no cartório.",
+          "- Capacidade de pagamento: um prazo de 20 anos reduz a parcela mensal, mas aumenta o custo total se você não amortizar antes.",
+          "Se você quiser comparar opções mais realistas, me diga:",
+          "- Valor aproximado do imóvel e se está quitado ou financiado",
+          "- Quantia desejada e prazo alvo",
+          "- Objetivo do crédito (quitar dívidas, capital de giro, reforma)",
+          "Com isso, consigo apontar quais critérios de elegibilidade costumam pesar mais no seu caso e que perguntas fazer na simulação."
+        ],
+        "fontes": [
+          {
+            "titulo": "Empréstimo com Garantia de Imóvel | CAIXA",
+            "link": "https://www.caixa.gov.br/voce/credito-financiamento/emprestimo/emprestimo-com-garantia-de-imovel/Paginas/default.aspx"
+          },
+          {
+            "titulo": "Empréstimo BB com garantia de imóvel 100% digital - Portal BB",
+            "link": "https://www.bb.com.br/site/pra-voce/emprestimo/emprestimo-pessoal/emprestimo-com-garantia/emprestimo-com-garantia-de-imovel/"
+          },
+          {
+            "titulo": "Empréstimo com Garantia de Imóvel a partir de R$ 20 mil",
+            "link": "https://emprestimocgi.bemol.com.br/"
+          },
+          {
+            "titulo": "Crédito com Garantia de Imóvel | Itaú",
+            "link": "https://www.itau.com.br/emprestimos-financiamentos/credito-garantia-imovel"
+          },
+          {
+            "titulo": "Home Equity | Empréstimo sem ter que vender seu imóvel",
+            "link": "https://inter.co/empresas/emprestimos/home-equity/"
+          },
+          {
+            "titulo": "Empréstimo com Garantia de Imóvel | Simulação 100% Online",
+            "link": "https://www.cashme.com.br/emprestimo-com-garantia-de-imovel/"
+          },
+          {
+            "titulo": "Empréstimo com Garantia de Imóvel: Simule Grátis na Creditas",
+            "link": "https://www.creditas.com/emprestimo/garantia-imovel"
+          },
+          {
+            "titulo": "Empréstimo com Garantia de Imóvel 100% Digital | Porto Bank",
+            "link": "https://www.portoseguro.com.br/emprestimo-com-garantia-de-imovel"
+          },
+          {
+            "titulo": "Alfa - Empréstimo com Garantia de Imóvel",
+            "link": "https://www.alfa.com.br/lp/cashme"
+          },
+          {
+            "titulo": "Tudo sobre o empréstimo com garantia de imóvel",
+            "link": "https://www.youtube.com/watch?t=467&v=ndP3ocIf2zE"
+          },
+          {
+            "titulo": "Empréstimo Com Garantia de Imóvel",
+            "link": "https://c6imobiliario.com.br/"
+          },
+          {
+            "titulo": "Qual o melhor banco para empréstimo com garantia de imóvel em 2026",
+            "link": "https://www.youtube.com/watch?t=406&v=S_JOKcquGpI"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Empréstimo com Garantia de Imóvel",
+          "link": "https://www.caixa.gov.br/voce/credito-financiamento/emprestimo/emprestimo-com-garantia-de-imovel/Paginas/default.aspx"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Empréstimo BB com garantia de imóvel 100% digital",
+          "link": "https://www.bb.com.br/site/pra-voce/emprestimo/emprestimo-pessoal/emprestimo-com-garantia/emprestimo-com-garantia-de-imovel/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Empréstimo Com Garantia de Imóvel",
+          "link": "https://c6imobiliario.com.br/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Empréstimo com Garantia de Imóvel 100% Digital | Porto Bank",
+          "link": "https://www.portoseguro.com.br/emprestimo-com-garantia-de-imovel"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Empréstimo com Garantia de Imóvel a partir de R$ 20 mil",
+          "link": "https://emprestimocgi.bemol.com.br/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Home Equity | Empréstimo sem ter que vender seu imóvel",
+          "link": "https://inter.co/empresas/emprestimos/home-equity/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Empréstimo com Garantia de Imóvel | Simulação 100% Online - CashMe",
+          "link": "https://www.cashme.com.br/emprestimo-com-garantia-de-imovel/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "CashMe - Empréstimo com Garantia de Imóvel",
+          "link": "https://www.alfa.com.br/lp/cashme"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Empréstimo com Garantia de Imóvel: Simule Grátis na ...",
+          "link": "https://www.creditas.com/emprestimo/garantia-imovel"
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Páginas de produto de bancos e fintechs (Caixa, BB, C6, Porto, Bemol, Inter, CashMe, Creditas); sem mapa, sem vídeo no topo. Página neutra com a norma é o ângulo livre.",
+    "visaoDeIA": "Resposta longa em lista: definição (home equity), 55% a 60% da avaliação, até 240 meses, alienação fiduciária, custos no CET, pré x pós; depois condições de 6 marcas e 'o que conferir'. Cita só bancos, fintechs e YouTube; nenhuma fonte oficial.",
+    "concorrentes": "Só empresas falando do próprio produto; ninguém explica o art. 27, § 5º-A (saldo após leilão)."
+  },
+  "serpImpact": [
+    {
+      "dado": "Visão de IA (definição, 60%, alienação fiduciária)",
+      "efeito": "Lead responde do mesmo jeito direto, com a fonte oficial (Res. CMN 4.676, art. 6º, II)."
+    },
+    {
+      "dado": "Autocompletar 'como funciona'; PAA 'Como fazer empréstimo com imóvel como garantia?'",
+      "efeito": "Seção 'Como funciona' com o art. 11 da resolução e o registro (Lei 9.514, art. 23)."
+    },
+    {
+      "dado": "Autocompletar 'financiado'",
+      "efeito": "Seção curta com link para a página geral, que já detalha os dois caminhos da Lei 14.711."
+    },
+    {
+      "dado": "Autocompletar 'sem escritura', 'rural'",
+      "efeito": "FAQs: garantia só com registro na matrícula; 60% vale para residencial."
+    },
+    {
+      "dado": "Autocompletar 'para negativado'; PAA 'Vale a pena?'",
+      "efeito": "FAQs sem promessa nem veredito."
+    },
+    {
+      "dado": "PAA 'Quanto fica R$ 300.000 financiado pela Caixa?'",
+      "efeito": "Não entrou: marca e é financiamento, não empréstimo com garantia."
+    },
+    {
+      "dado": "Autocompletar e outras pesquisas com marcas (Caixa, BB, Nubank, Bradesco, Sicoob); PAA 'melhor banco'",
+      "efeito": "Não entraram: marca e recomendação."
+    },
+    {
+      "dado": "Visão de IA: taxas e prazos de cada marca",
+      "efeito": "Não entraram: condição comercial de marca, sem fonte oficial."
+    }
+  ]
+}

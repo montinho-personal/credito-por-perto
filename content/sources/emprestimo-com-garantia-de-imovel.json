@@ -1,0 +1,113 @@
+{
+  "articleSlug": "emprestimo-com-garantia-de-imovel",
+  "claims": [
+    {
+      "claimId": "res4676-art6-ii",
+      "claimText": "Res. CMN 4.676, art. 6º, II: razão entre o valor nominal da operação (principal e despesas acessórias) e o valor de avaliação do imóvel não pode superar 60% nas operações de empréstimo a pessoa natural garantidas por imóveis residenciais (home equity).",
+      "sourceOrganization": "Conselho Monetário Nacional / Banco Central do Brasil",
+      "sourceTitle": "Resolução CMN nº 4.676/2018 (consolidada)",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4676",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "res4676-art7-p2",
+      "claimText": "Res. CMN 4.676, art. 7º, § 2º: as operações de empréstimo do art. 6º, II devem ser garantidas por alienação fiduciária ou hipoteca, em primeiro grau, do imóvel objeto da operação.",
+      "sourceOrganization": "Conselho Monetário Nacional / Banco Central do Brasil",
+      "sourceTitle": "Resolução CMN nº 4.676/2018 (consolidada)",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4676",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "res4676-art11",
+      "claimText": "Res. CMN 4.676, art. 11: em empréstimos garantidos por imóveis residenciais a pessoas naturais, a cota considera empréstimos prévios no SFN; avaliação do imóvel por profissional sem vínculo com a área de crédito; capacidade de pagamento considera outras obrigações e o mínimo existencial, com base no maior encargo mensal admitido.",
+      "sourceOrganization": "Conselho Monetário Nacional / Banco Central do Brasil",
+      "sourceTitle": "Resolução CMN nº 4.676/2018 (consolidada)",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4676",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "res4676-art8a",
+      "claimText": "Res. CMN 4.676, art. 8º-A: tarifa de avaliação limitada aos custos do serviço, com informação prévia do valor máximo.",
+      "sourceOrganization": "Conselho Monetário Nacional / Banco Central do Brasil",
+      "sourceTitle": "Resolução CMN nº 4.676/2018 (consolidada)",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4676",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "l9514-22-23",
+      "claimText": "Lei 9.514, art. 22 (Lei 14.711/2023): alienação fiduciária para garantia de obrigação própria ou de terceiro; parágrafo único: pessoa física ou jurídica, imóvel concluído ou em construção; art. 23: constitui-se pelo registro no Registro de Imóveis; § 1º desdobramento da posse; § 2º IPTU e condomínio a cargo do fiduciante.",
+      "sourceOrganization": "Presidência da República",
+      "sourceTitle": "Lei nº 9.514/1997 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l9514.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "l9514-25",
+      "claimText": "Lei 9.514, art. 25, § 1º: termo de quitação em 30 dias da liquidação; § 1º-A: multa de 0,5% ao mês ou fração sobre o valor do contrato; § 2º: cartório cancela o registro.",
+      "sourceOrganization": "Presidência da República",
+      "sourceTitle": "Lei nº 9.514/1997 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l9514.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "l9514-26",
+      "claimText": "Lei 9.514, art. 26, caput e § 1º: vencida e não paga a dívida, devedor e terceiro fiduciante intimados pelo Registro de Imóveis a pagar em 15 dias as prestações vencidas e vincendas, juros, penalidades, tributos, condomínio e despesas; sem pagamento, consolida-se a propriedade no fiduciário.",
+      "sourceOrganization": "Presidência da República",
+      "sourceTitle": "Lei nº 9.514/1997 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l9514.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "l9514-26a",
+      "claimText": "Lei 9.514, art. 26-A (Lei 14.711/2023): normas especiais para financiamentos para aquisição ou construção de imóvel residencial do devedor; § 4º: sem lance suficiente no segundo leilão, dívida extinta com recíproca quitação.",
+      "sourceOrganization": "Presidência da República",
+      "sourceTitle": "Lei nº 9.514/1997 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l9514.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "l9514-27",
+      "claimText": "Lei 9.514, art. 27: leilão em 60 dias do registro da consolidação; § 1º segundo leilão em 15 dias; § 2º lance mínimo = dívida + despesas, podendo o credor aceitar, a seu critério, lance de pelo menos metade da avaliação; § 2º-B direito de preferência até o segundo leilão; § 4º sobra entregue em 5 dias; § 5º-A se o produto não bastar, o devedor continua obrigado pelo saldo remanescente, ressalvado o art. 26-A, § 4º.",
+      "sourceOrganization": "Presidência da República",
+      "sourceTitle": "Lei nº 9.514/1997 — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l9514.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "claimId": "res4881-cet",
+      "claimText": "Res. CMN 4.881/2020, art. 3º: CET abrange juros, tarifas, tributos, seguros e outras despesas.",
+      "sourceOrganization": "Conselho Monetário Nacional / Banco Central do Brasil",
+      "sourceTitle": "Resolução CMN nº 4.881/2020",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4881",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "cdc-52-2",
+      "claimText": "CDC, art. 52, § 2º: liquidação antecipada, total ou parcial, com redução proporcional dos juros e acréscimos.",
+      "sourceOrganization": "Presidência da República",
+      "sourceTitle": "Lei nº 8.078/1990 (CDC) — texto compilado",
+      "sourceLocation": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "sourceType": "official",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "claimId": "res5057",
+      "claimText": "Res. CMN 5.057/2022, art. 6º: na portabilidade, valor e prazo na instituição proponente não podem superar o saldo devedor e o prazo remanescente.",
+      "sourceOrganization": "Conselho Monetário Nacional / Banco Central do Brasil",
+      "sourceTitle": "Resolução CMN nº 5.057/2022",
+      "sourceLocation": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5057",
+      "sourceType": "official",
+      "accessedAt": "2026-12-14"
+    }
+  ]
+}
