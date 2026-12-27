@@ -53,6 +53,8 @@ Sem outros temas novos: os itens abertos das ondas 1 a 7 e da trilha local já v
 | Seguro no consignado CLT e no de servidor ("consignado clt tem seguro prestamista", autocompletar de 09/12/2026). Só com regra oficial lida (Lei 14.431/2022, normas do Crédito do Trabalhador). Em 10/12/2026: Lei 10.820, Lei 15.179 e FAQ do MTE lidos, sem regra sobre seguro; falta ler a portaria de regulamentação (a página do MTE não abriu nesta sessão). Página melhor: `credito-do-trabalhador` | `emprestimo-consignado` | Revisão de `seguro-prestamista`, 09/12/2026 |
 | ~~"Refinanciamento com troco" e "simulação"~~ — feito em 10/12/2026 (IN 138, arts. 3º, 13, 14, 18 e 35; Res. CMN 5.057) | `refinanciamento-de-consignado` | Revisão do BPC, 09/12/2026 |
 | Liberação do dinheiro por etapa e documentos da obra na construção pelo MCMV. Só com normativo oficial acessível (FGTS ou Caixa como operador) | `minha-casa-minha-vida` | Revisão de 09/12/2026 |
+| "Declarar empréstimo aumenta a restituição?", "O financiamento pode ser deduzido?" (outras pesquisas e PAA de 27/12/2026). Só com regra expressa da Receita | `como-declarar-emprestimo-no-imposto-de-renda` | Criação de 27/12/2026 (revisão de março de 2027) |
+| Como declarar FIES e antecipação do saque-aniversário do FGTS (autocompletar de 27/12/2026). O P&R IRPF 2026 trata o crédito educativo como empréstimo oneroso | `como-declarar-emprestimo-no-imposto-de-renda` | Criação de 27/12/2026 |
 
 ### Atualizações com data marcada
 
