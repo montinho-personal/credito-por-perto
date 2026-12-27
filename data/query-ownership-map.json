@@ -1067,5 +1067,12 @@
   "como declarar empréstimo no imposto de renda": {
     "canonicalOwner": "/organizacao-financeira/como-declarar-emprestimo-no-imposto-de-renda/",
     "supportingPages": []
+  },
+  "empréstimo com garantia vale a pena": {
+    "canonicalOwner": "/emprestimos/emprestimo-com-garantia/",
+    "supportingPages": [
+      "/emprestimos/emprestimo-com-garantia-de-imovel/",
+      "/emprestimos/emprestimo-com-garantia-de-veiculo/"
+    ]
   }
 }

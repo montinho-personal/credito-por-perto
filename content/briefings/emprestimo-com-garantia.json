@@ -1,6 +1,6 @@
 {
   "proposedTitle": "Empréstimo com garantia de imóvel ou veículo: juros menores, risco maior",
-  "primaryIntent": "empréstimo com garantia de imóvel como funciona",
+  "primaryIntent": "empréstimo com garantia vale a pena",
   "secondaryIntents": [
     "home equity vale a pena",
     "empréstimo com garantia de veículo riscos",
@@ -399,6 +399,10 @@
         "FAQ do imóvel financiado"
       ],
       "tituloDescricao": "sem mudança"
+    },
+    {
+      "data": "2026-12-27",
+      "mudanca": "Intenção primária passou a 'empréstimo com garantia vale a pena' (o seoTitle da página); 'empréstimo com garantia de imóvel como funciona' foi para a página nova emprestimo-com-garantia-de-imovel, aprovada pelo Renato."
     }
   ]
 }
