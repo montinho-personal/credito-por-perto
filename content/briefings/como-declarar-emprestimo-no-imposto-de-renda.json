@@ -300,12 +300,134 @@
           "link": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/manual-mir/patrimonio/eventos-do-patrimonio"
         }
       ]
+    },
+    {
+      "busca": "como declarar fies no imposto de renda",
+      "data": "2026-12-28",
+      "aparelho": "mobile",
+      "local": "Sao Paulo,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "como declarar fies no imposto de renda 2026",
+        "como declarar fies no imposto de renda 2025",
+        "como declarar fies no imposto de renda banco do brasil",
+        "como declarar divida fies no imposto de renda",
+        "como declarar pagamento fies no imposto de renda",
+        "como declarar financiamento do fies no imposto de renda",
+        "como declarar fies de dependente no imposto de renda",
+        "posso declarar fies no imposto de renda",
+        "preciso declarar fies no imposto de renda",
+        "como declarar fies no imposto de renda 2024",
+        "como declarar fies no imposto de renda 2023",
+        "como declarar fies no ir 2023",
+        "como declarar fies no ir 2024"
+      ],
+      "pessoasTambemPerguntam": [
+        "É preciso declarar o FIES no Imposto de Renda?",
+        "Como posso obter um comprovante do FIES para declarar no Imposto de Renda?",
+        "Quem paga FIES tem desconto no Imposto de Renda?",
+        "Como abater parcelas do FIES?"
+      ],
+      "outrasPesquisas": [
+        "Como declarar fies no imposto de renda 2026",
+        "Como declarar fies no imposto de renda banco do brasil",
+        "Fies imposto de renda banco do brasil",
+        "Extrato FIES Caixa",
+        "Como declarar financiamento estudantil no imposto de renda 2026",
+        "SIFESWeb"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "Para declarar o FIES no Imposto de Renda (IRPF, no Brasil), você lança o saldo do financiamento na ficha de Dívidas e Ônus Reais — e, se ainda estiver pagando mensalidades à faculdade durante o curso, informa esses valores em Pagamentos Efetuados (respeitando as regras de dedução de educação).",
+          "A declaração do FIES em si só é obrigatória se você se enquadrar nos critérios de obrigatoriedade do IRPF no ano vigente.",
+          "1. Onde pegar os documentos",
+          "- Saldo devedor e extrato do contrato: baixe pelo portal/app do banco financiador (como o Sifesweb/app da Caixa Econômica Federal ou Banco do Brasil), buscando o extrato/informe do contrato.",
+          "- Mensalidades pagas à faculdade: peça o demonstrativo de pagamentos diretamente à instituição de ensino (com nome e CNPJ).",
+          "2. Como preencher por fase",
+          "- Ainda cursando / antes da fase de amortização:",
+          "- Já pagando o financiamento (durante ou após a formatura):",
+          "- Dependente com FIES: segue a mesma lógica, indicando o dependente onde aplicável (respeitando as regras de idade/dependência universitária).",
+          "Para detalhes de preenchimento e telas por banco, veja o guia de como declarar o FIES no Imposto de Renda do Blog C6 Bank ou o artigo sobre dívida do FIES no Imposto de Renda do Blog Santander.",
+          "Para eu te orientar no preenchimento exato, me diga:",
+          "- Sua fase atual (cursando, carência/amortização ou formado)",
+          "- Banco financiador (Caixa ou Banco do Brasil)",
+          "- Se o contrato é seu ou de dependente"
+        ],
+        "fontes": [
+          {
+            "titulo": "Como Declarar o FIES no Imposto de Renda 2026 | Blog C6 Bank",
+            "link": "https://www.c6bank.com.br/blog/como-declara-fies-no-imposto-de-renda"
+          },
+          {
+            "titulo": "IRPF 2026: Fies deve ser declarado no Imposto de Renda; veja como",
+            "link": "https://oglobo.globo.com/economia/imposto-de-renda/noticia/2026/03/04/irpf-2026-fies-deve-ser-declarado-no-imposto-de-renda-veja-como.ghtml"
+          },
+          {
+            "titulo": "Dívida do FIES no Imposto de Renda - Blog Santander",
+            "link": "https://www.santander.com.br/blog/educacao-financeira/fies-no-imposto-de-renda/"
+          },
+          {
+            "titulo": "APRENDA COMO LANÇAR FIES CORRETAMENTE NO IMPOSTO ...",
+            "link": "https://www.youtube.com/watch?t=115&v=iqsjx5WKkns"
+          },
+          {
+            "titulo": "Imposto de Renda 2026: Fies deve ser declarado?",
+            "link": "https://www.educamaisbrasil.com.br/educacao/fies/imposto-de-renda-2026-fies-deve-ser-declarado"
+          },
+          {
+            "titulo": "COMO DECLARAR FIES NO IMPOSTO DE RENDA (Guia ...",
+            "link": "https://www.youtube.com/watch?t=203&v=NUIn7o1CZuM"
+          }
+        ]
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Como Declarar o FIES no Imposto de Renda 2026",
+          "link": "https://www.c6bank.com.br/blog/como-declara-fies-no-imposto-de-renda"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Dívida do FIES no Imposto de Renda - Blog Santander",
+          "link": "https://www.santander.com.br/blog/educacao-financeira/fies-no-imposto-de-renda/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "ENTENDA COMO DECLARAR FIES CORRETAMENTE NO IMPOSTO DE RENDA",
+          "link": "https://www.youtube.com/watch?v=FKFwFv2tfjI"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Como declarar o FIES no imposto de renda - Estácio",
+          "link": "https://portalmatricula.com.br/blog/como-declarar-o-fies-no-imposto-de-renda/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Como declarar FIES no Imposto de Renda? Entenda",
+          "link": "https://www.serasa.com.br/credito/blog/como-declarar-fies-no-imposto-de-renda/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "IRPF 2026: Fies deve ser declarado no Imposto de Renda; veja como",
+          "link": "https://oglobo.globo.com/economia/imposto-de-renda/noticia/2026/03/04/irpf-2026-fies-deve-ser-declarado-no-imposto-de-renda-veja-como.ghtml"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Demonstrativos para Imposto de Renda",
+          "link": "https://www.caixa.gov.br/atendimento/demonstrativos-irpf/Paginas/default.aspx"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Imposto de Renda 2026: Fies deve ser declarado?",
+          "link": "https://www.educamaisbrasil.com.br/educacao/fies/imposto-de-renda-2026-fies-deve-ser-declarado"
+        }
+      ]
     }
   ],
   "serpNotes": {
     "formato": "Texto: blogs de bancos (Nubank, Santander, BV, C6), IOB, CRC-SC, UOL e a Receita (manual Dívidas e Ônus Reais em 4º; Eventos do Patrimônio em 5º na busca de financiamento). Sem mapa; vídeos só na visão de IA.",
     "visaoDeIA": "Empréstimo: lista com ficha Dívidas e Ônus Reais acima de R$ 5 mil, passo a passo e exceções (financiamento e consórcio em Bens e Direitos; empréstimo concedido; MEI). Financiamento: bem em Bens e Direitos pelo valor pago. Cita bancos, IOB, CRC-SC, CRECI-PB, YouTube e a Receita (manual).",
-    "concorrentes": "Blogs de banco e portais; a Receita aparece mas com páginas soltas. Nenhuma página junta empréstimo, financiamento, consórcio e parente numa tabela."
+    "concorrentes": "Blogs de banco e portais; a Receita aparece mas com páginas soltas. Nenhuma página junta empréstimo, financiamento, consórcio e parente numa tabela.",
+    "revisao-2026-12-28": "Busca do FIES: blogs de bancos (C6, Santander), Serasa, faculdade, jornal, vídeos e a página de demonstrativos da Caixa; sem mapa. Visão de IA: saldo em Dívidas e Ônus Reais, mensalidades em Pagamentos Efetuados, extrato no app do agente financeiro; cita C6, O Globo, Santander, Educa Mais e YouTube, nenhuma fonte oficial."
   },
   "serpImpact": [
     {
@@ -335,6 +457,32 @@
     {
       "dado": "Autocompletar 'nubank', 'caixa', 'fgts' (antecipação), 'estudantil' (FIES)",
       "efeito": "Marcas não entraram; FGTS na compra entrou (P&R 484); antecipação do FGTS e FIES ficaram de fora."
+    },
+    {
+      "dado": "PAA 'É preciso declarar o FIES?', autocompletar 'divida fies', 'financiamento do fies'",
+      "efeito": "Seção 'FIES e crédito educativo': empréstimo oneroso (P&R 423) na ficha de dívidas."
+    },
+    {
+      "dado": "PAA 'Quem paga FIES tem desconto no IR?', 'Como abater parcelas do FIES?'",
+      "efeito": "Parcelas não dedutíveis; mensalidade paga à faculdade dedutível (P&R 423); FAQ nova."
+    },
+    {
+      "dado": "Autocompletar 'fies de dependente'",
+      "efeito": "Dependência mantida (P&R 351)."
+    },
+    {
+      "dado": "PAA 'Como obter comprovante do FIES?'; outras pesquisas 'SIFESWeb', 'Extrato FIES Caixa', 'Banco do Brasil'",
+      "efeito": "Só 'extrato ou informe do agente financeiro'; nomes de sistemas e bancos não entraram (marca e sem fonte oficial lida)."
+    },
+    {
+      "dado": "Antecipação do saque-aniversário do FGTS (pauta)",
+      "efeito": "Não entrou: o P&R IRPF 2026 não trata dela; fica para o P&R 2027."
+    }
+  ],
+  "revisionLog": [
+    {
+      "data": "2026-12-28",
+      "mudanca": "Seção do FIES e FAQ de dedução, pela pauta (parte 2) e pela busca de 28/12/2026."
     }
   ]
 }

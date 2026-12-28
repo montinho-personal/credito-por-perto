@@ -54,7 +54,7 @@ Sem outros temas novos: os itens abertos das ondas 1 a 7 e da trilha local já v
 | ~~"Refinanciamento com troco" e "simulação"~~ — feito em 10/12/2026 (IN 138, arts. 3º, 13, 14, 18 e 35; Res. CMN 5.057) | `refinanciamento-de-consignado` | Revisão do BPC, 09/12/2026 |
 | Liberação do dinheiro por etapa e documentos da obra na construção pelo MCMV. Só com normativo oficial acessível (FGTS ou Caixa como operador) | `minha-casa-minha-vida` | Revisão de 09/12/2026 |
 | "Declarar empréstimo aumenta a restituição?", "O financiamento pode ser deduzido?" (outras pesquisas e PAA de 27/12/2026). Só com regra expressa da Receita | `como-declarar-emprestimo-no-imposto-de-renda` | Criação de 27/12/2026 (revisão de março de 2027) |
-| Como declarar FIES e antecipação do saque-aniversário do FGTS (autocompletar de 27/12/2026). O P&R IRPF 2026 trata o crédito educativo como empréstimo oneroso | `como-declarar-emprestimo-no-imposto-de-renda` | Criação de 27/12/2026 |
+| ~~Como declarar FIES~~ — feito em 28/12/2026 (P&R 423 e 351). **Falta** a antecipação do saque-aniversário do FGTS, que o P&R IRPF 2026 não trata: só com o P&R 2027 (autocompletar de 27/12/2026) | `como-declarar-emprestimo-no-imposto-de-renda` | Criação de 27/12/2026 |
 
 ### Atualizações com data marcada
 
