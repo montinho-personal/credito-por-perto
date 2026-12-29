@@ -17,7 +17,7 @@
       "organization": "Prefeitura da Estância Turística de Embu das Artes",
       "documentTitle": "Procon — endereços e contatos",
       "sourceLocation": "https://cidadeembudasartes.sp.gov.br/enderecos-e-contatos-2/",
-      "checkedAt": "2026-08-16",
+      "checkedAt": "2026-12-29",
       "extractedFact": "O Procon de Embu das Artes atende no prédio do Poupatempo (Avenida Rotary, 3483 — Parque Industrial Ramos de Freitas), por ordem de chegada em dias úteis, com assistente virtual por WhatsApp, e mantém unidade no Centro (Avenida Elias Yazbek, 1515).",
       "relevanceToReader": "Dois pontos de atendimento e canal por WhatsApp — o morador escolhe o caminho mais próximo."
     },
@@ -25,23 +25,39 @@
       "organization": "Procon-SP",
       "documentTitle": "Municípios conveniados — Embu das Artes",
       "sourceLocation": "https://www.procon.sp.gov.br/embu-das-artes/",
-      "checkedAt": "2026-08-16",
+      "checkedAt": "2026-12-29",
       "extractedFact": "Embu das Artes integra a rede de Procons municipais conveniados ao Procon-SP.",
       "relevanceToReader": "Confirma o vínculo institucional do atendimento local."
+    },
+    {
+      "organization": "Prefeitura da Estância Turística de Embu das Artes",
+      "documentTitle": "Banco do Povo",
+      "sourceLocation": "https://cidadeembudasartes.sp.gov.br/banco-do-povo/",
+      "checkedAt": "2026-12-29",
+      "extractedFact": "Parceria desde junho de 2002; exigências: atividade produtiva, PF residente há mais de 2 anos em município do BPP, sem restrição no SCPC/Serasa/Cadin Estadual, faturamento até R$ 360 mil em 12 meses, maior de 18 (16 emancipado); juros de 0,35% a.m. prefixados, sem taxa de abertura, cadastro ou contrato; página sem data de atualização.",
+      "relevanceToReader": "Requisitos e custo do microcrédito na cidade."
+    },
+    {
+      "organization": "Secretaria de Desenvolvimento Econômico do Estado de São Paulo",
+      "documentTitle": "Banco do Povo — unidades e acesso às linhas",
+      "sourceLocation": "https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/institucional/Programas/banco_do_povo",
+      "checkedAt": "2026-12-23",
+      "extractedFact": "Unidade de Embu das Artes: Avenida Elias Yazbec, 1515, Centro, CEP 06803-002, (11) 4704-5159, embudasartes@bancodopovo.sp.gov.br; curso de qualificação empreendedora exigido.",
+      "relevanceToReader": "Endereço e telefone do Banco do Povo."
     }
   ],
   "consumerProtectionResources": [
     {
-      "organization": "Procon Embu das Artes — Poupatempo",
-      "service": "Atendimento presencial por ordem de chegada no prédio do Poupatempo (Avenida Rotary, 3483 — Parque Industrial Ramos de Freitas), em dias úteis, e assistente virtual por WhatsApp",
+      "organization": "Procon Embu das Artes — Subprefeitura do Parque Industrial",
+      "service": "Av. Rotary, 3483 — Parque Industrial Ramos de Freitas (CEP 06810-240); segunda a sexta, 8h30 às 16h; (11) 5990-3901 opção 4; WhatsApp (11) 97429-7615 (atendente virtual)",
       "officialSource": "https://cidadeembudasartes.sp.gov.br/enderecos-e-contatos-2/",
-      "checkedAt": "2026-08-16"
+      "checkedAt": "2026-12-29"
     },
     {
       "organization": "Procon Embu das Artes — unidade Centro",
-      "service": "Unidade de atendimento na Avenida Elias Yazbek, 1515 — Centro",
+      "service": "Av. Elias Yazbek, 1515 — Centro (CEP 06803-002); segunda a sexta, 8h30 às 16h; telefone publicado (11) 5590-3901; WhatsApp (11) 97429-7615 (atendente virtual)",
       "officialSource": "https://cidadeembudasartes.sp.gov.br/enderecos-e-contatos-2/",
-      "checkedAt": "2026-08-16"
+      "checkedAt": "2026-12-29"
     },
     {
       "organization": "Consumidor.gov.br (plataforma federal)",
@@ -50,7 +66,14 @@
       "checkedAt": "2026-08-16"
     }
   ],
-  "verifiedLocalPrograms": [],
+  "verifiedLocalPrograms": [
+    {
+      "program": "Banco do Povo Paulista — Embu das Artes",
+      "detail": "Avenida Elias Yazbek, 1515 — Centro (mesmo endereço da unidade Centro do Procon); telefone (11) 4704-5159; e-mail embudasartes@bancodopovo.sp.gov.br. Horário não publicado.",
+      "officialSource": "https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/institucional/Programas/banco_do_povo",
+      "checkedAt": "2026-12-23"
+    }
+  ],
   "verifiedServiceInformation": [],
   "uniqueLocalQuestions": [
     "Em qual dos dois endereços do Procon de Embu das Artes é melhor buscar atendimento?",
@@ -65,8 +88,150 @@
     "Autônomos e MEIs têm caminhos próprios de comprovação que evitam o crédito caro 'sem consulta'"
   ],
   "pendingVerification": [
-    "Horários vigentes e telefones das duas unidades do Procon",
-    "Banco do Povo: a Prefeitura mantém página própria do programa (cidadeembudasartes.sp.gov.br), vista apenas no resultado de busca em 05/10/2026, com faixas de valor sem data; endereço de atendimento não localizado — o guia não repete valores nem endereço",
-    "Sistema digital de consignações da Prefeitura e EmbuPrev: vistos apenas no resultado de busca em 05/10/2026; o guia orienta usar o endereço informado pelo RH"
+    "Horário do Banco do Povo (não publicado)",
+    "Telefone da unidade Centro do Procon publicado como (11) 5590-3901, diferente do 5990-3901 da outra unidade: conferir se é erro de digitação",
+    "EmbuPrev: trecho de busca diz que novos consignados estão temporariamente suspensos; página não abriu (host bloqueado) em 29/12/2026",
+    "Faixas de valor do Banco do Povo (a página da Prefeitura não tem data)"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo embu das artes",
+      "data": "2026-12-29",
+      "aparelho": "mobile",
+      "local": "Embu,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "emprestimo embu das artes",
+        "emprestimo consignado embu das artes",
+        "empréstimos do embu das artes",
+        "emprestimo embu",
+        "emprestimo embu guaçu"
+      ],
+      "pessoasTambemPerguntam": [
+        "Onde posso fazer um empréstimo urgente?",
+        "Quanto vou pagar por um empréstimo de R$ 20 mil?",
+        "Quem recebe o Bolsa Família pode fazer empréstimo de R$ 5000?",
+        "Como fazer esse empréstimo que o governo liberou?"
+      ],
+      "outrasPesquisas": [
+        "Benefícios Prefeitura Embu das Artes",
+        "Vale alimentação Prefeitura Embu das Artes",
+        "Cesta básica Embu das Artes",
+        "Portal econsig embu das artes servidor",
+        "Sebrae embu das artes",
+        "Estatuto do servidor Embu das Artes",
+        "Prefeitura de Embu das Artes",
+        "Portal da transparência Embu das artes",
+        "Holerite Embu das Artes",
+        "Portal do Empreendedor Embu das artes",
+        "Rh Embu das Artes",
+        "Portal da transparência Embu das Artes servidores"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "SK Cred e LWG Cred atuam como agências de empréstimos na região central e na Vila Cercado Grande, enquanto Lotus Cred das Artes foca em informações de crédito no Centro, somando-se ao microcrédito municipal do Banco do Povo Paulista para quem busca crédito local.",
+          "Deseja verificar requisitos e taxas do Banco do Povo, comparar modalidades como crédito consignado ou pessoal, ou agendar atendimento presencial em alguma agência?"
+        ],
+        "fontes": []
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Banco do Povo - Prefeitura da Estância Turística de Embu das ...",
+          "link": "https://cidadeembudasartes.sp.gov.br/banco-do-povo/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Convênios e parcerias - Prefeitura da Estância Turística de Embu das ...",
+          "link": "https://cidadeembudasartes.sp.gov.br/convenios-e-parcerias/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Banco do Povo",
+          "link": "https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/institucional/Programas/banco_do_povo"
+        },
+        {
+          "posicao": 4,
+          "titulo": "emprestimo - Prefeitura da Estância Turística de Embu das ...",
+          "link": "https://cidadeembudasartes.sp.gov.br/tag/emprestimo/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Banco do Povo: Microcrédito para Incentivar Pequenos Negócios",
+          "link": "https://www.embuguacu.sp.gov.br/noticias/financas/banco-do-povo-microcredito-para-incentivar-pequenos-negocios"
+        },
+        {
+          "posicao": 6,
+          "titulo": "O Banco do Povo Paulista (BPP) é um programa de microcrédito com o objetivo de oferecer ...",
+          "link": "https://www.facebook.com/prefembudasartes/posts/o-banco-do-povo-paulista-bpp-%C3%A9-um-programa-de-microcr%C3%A9dito-com-o-objetivo-de-ofe/1768693789878809/?locale=pt_BR"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Consignações",
+          "link": "https://www.embuprev.com/%C3%A1rea-do-segurado/consigna%C3%A7%C3%B5es"
+        },
+        {
+          "posicao": 8,
+          "titulo": "dispõe sobre um empréstimo de cr$ 2.200.000,00 (dois milhões e duzentos mil cruzeiros) a ser contraído com o banco auxiliar de são paulo s/a",
+          "link": "https://leis.org/municipais/sp/embu-das-artes/lei/lei-ordinaria/1963/174/lei-ordinaria-n-174-1963-dispoe-sobre-um-emprestimo-de-cr-2200000-00-dois-milhoes-e-duzentos-mil-cruzeiros-a-ser-contraido-com-o-banco-auxiliar-de-sao-paulo-s"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Empréstimo em Embu das Artes: Banco do Povo e servidor - Crédito por Perto",
+          "link": "https://www.creditoporperto.com/emprestimos/sp/embu-das-artes/"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": "SK Cred",
+          "tipo": "Agência de empréstimos"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Lotus Cred das Artes",
+          "tipo": "Agência de informações de crédito"
+        },
+        {
+          "posicao": 3,
+          "titulo": "LWG Cred",
+          "tipo": "Agência de empréstimos"
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Busca local com mapa (três agências de crédito). 1º orgânico: página do Banco do Povo da Prefeitura; 2º: convênios de consignado da Prefeitura; 3º: lista de unidades do Estado; 7º: EmbuPrev (consignados suspensos, só no trecho); este guia em 9º.",
+    "visaoDeIA": "Duas frases: as agências do mapa e o Banco do Povo municipal; sem fonte citada e sem citar este site.",
+    "concorrentes": "Prefeitura e Estado no topo; depois notícias de outras cidades, Facebook e lei de 1963. O guia aparece em 9º."
+  },
+  "serpImpact": [
+    {
+      "dado": "1º e 3º orgânicos (Banco do Povo da Prefeitura e lista do Estado)",
+      "efeito": "Pendência fechada: endereço (Av. Elias Yazbek, 1515), telefone 4704-5159, requisitos e juros de 0,35% a.m. da página da Prefeitura (sem data, declarado); faixas de valor não repetidas."
+    },
+    {
+      "dado": "Conferência do Procon (Prefeitura e Procon-SP)",
+      "efeito": "Unidade do Parque Industrial agora é 'Subprefeitura' (não Poupatempo); as duas unidades de segunda a sexta, 8h30–16h; telefones e WhatsApp do atendente virtual."
+    },
+    {
+      "dado": "7º orgânico: EmbuPrev com consignados 'temporariamente suspensos'",
+      "efeito": "Não entrou: a página da EmbuPrev não abriu nesta sessão (host bloqueado); fica pendente."
+    },
+    {
+      "dado": "Outras pesquisas 'Portal econsig servidor', 'Holerite', 'RH'; 2º orgânico (convênios)",
+      "efeito": "Já coberto pela seção do servidor (sistema oficial, RH); nomes de bancos conveniados não entraram (marca)."
+    },
+    {
+      "dado": "PAA 'empréstimo que o governo liberou', 'Bolsa Família R$ 5000', 'R$ 20 mil', 'urgente'",
+      "efeito": "Já coberto pelos links do guia e do componente de onde conseguir crédito."
+    },
+    {
+      "dado": "Outras pesquisas 'Benefícios', 'Vale alimentação', 'Cesta básica', 'Transparência', 'Estatuto'",
+      "efeito": "Não entraram: fora do tema de crédito."
+    },
+    {
+      "dado": "Visão de IA com agências do mapa; autocompletar 'embu guaçu'",
+      "efeito": "Não entraram: ranquear lojas foge da voz do site; Embu-Guaçu é outra cidade."
+    }
   ]
 }
