@@ -25,17 +25,25 @@
       "organization": "Procon-SP",
       "documentTitle": "Municípios conveniados — Taboão da Serra",
       "sourceLocation": "https://www.procon.sp.gov.br/taboao-da-serra/",
-      "checkedAt": "2026-08-16",
-      "extractedFact": "Taboão da Serra integra a rede de Procons municipais conveniados ao Procon-SP.",
+      "checkedAt": "2026-12-30",
+      "extractedFact": "Procon de Taboão da Serra: Estrada Kizaemon Takeuti, 1987, Jardim Pirajussara, CEP 06775-002; (11) 4786-2987 / 2986; segunda a sexta, 8h30 às 16h30; procon@ts.sp.gov.br.",
       "relevanceToReader": "Confirma o vínculo institucional do atendimento local."
+    },
+    {
+      "organization": "Secretaria de Desenvolvimento Econômico do Estado de São Paulo",
+      "documentTitle": "Banco do Povo — unidades e acesso às linhas",
+      "sourceLocation": "https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/institucional/Programas/banco_do_povo",
+      "checkedAt": "2026-12-23",
+      "extractedFact": "Unidade de Taboão da Serra: Rua Cesário Dau, 535, Jardim Maria Rosa, CEP 06863-080, (11) 4788-7888, taboaoserra@bancodopovo.sp.gov.br; curso de qualificação empreendedora exigido.",
+      "relevanceToReader": "Endereço oficial do Banco do Povo."
     }
   ],
   "consumerProtectionResources": [
     {
       "organization": "Procon Taboão da Serra",
-      "service": "Atendimento presencial sem agendamento na Estrada Kizaemon Takeuti, 1.987, no complexo municipal de serviços",
-      "officialSource": "https://www.ts.sp.gov.br/portal/noticias/0/3/1395/procon-de-taboao-da-serra-recebe-viaturas-e-equipamentos-do-procon-sp-para-reforcar-atendimentos/",
-      "checkedAt": "2026-08-16"
+      "service": "Estrada Kizaemon Takeuti, 1.987 — Jardim Pirajussara (CEP 06775-002), no complexo municipal de serviços; segunda a sexta, 8h30 às 16h30 (Procon-SP); telefones (11) 4786-2987 e 4786-2986; e-mail procon@ts.sp.gov.br; sem agendamento (notícia da Prefeitura)",
+      "officialSource": "https://www.procon.sp.gov.br/taboao-da-serra/",
+      "checkedAt": "2026-12-30"
     },
     {
       "organization": "Consumidor.gov.br (plataforma federal)",
@@ -73,8 +81,145 @@
     "O microcrédito público pode substituir crédito comercial caro para empreendedores elegíveis"
   ],
   "pendingVerification": [
-    "Horários vigentes do Procon e da Casa do Empreendedor no complexo",
+    "Horário da Casa do Empreendedor (só em notícia da Prefeitura)",
     "Condições vigentes (limites e taxas) do Banco do Povo no atendimento local",
-    "Endereço e horário do Banco do Povo confirmados em notícia oficial da prefeitura — reconfirmar em página de serviço ou por telefone, porque notícia envelhece mal para dado de atendimento."
+    "Regra da agência reguladora (Arsesp) sobre crédito cobrado na conta de água: não lida"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo taboão da serra",
+      "data": "2026-12-30",
+      "aparelho": "mobile",
+      "local": "Taboao da Serra,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "emprestimo taboao da serra",
+        "emprestimo consignado taboao da serra",
+        "empréstimo taboao da serra",
+        "emprestimo taboão da serra",
+        "empréstimo tatuapé"
+      ],
+      "pessoasTambemPerguntam": [
+        "Onde posso fazer um empréstimo urgente?",
+        "Como conseguir 2.000 reais urgentemente?",
+        "Qual o banco mais fácil de aprovar um empréstimo?",
+        "Como conseguir 3 mil reais urgentemente?"
+      ],
+      "outrasPesquisas": [
+        "Vazoli empréstimo",
+        "Vazoli WhatsApp",
+        "PIKI empréstimo na conta de água",
+        "Empréstimo na conta de água pelo WhatsApp",
+        "Empréstimo na conta de água Sabesp",
+        "Empréstimo na conta de água onde fazer",
+        "Empréstimo Sabesprev",
+        "Crefaz empréstimo conta de água",
+        "Avaliações sobre vazoli empréstimos jundiaí centro",
+        "Vazoli empréstimos e financiamentos fotos",
+        "Mister Money empréstimo na conta de água",
+        "Meu tudo empréstimo na conta de água"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "ACREDITA emprestimo consignado, $L CredLever e Taboão Cred BMG Empréstimos reúnem agências de empréstimos e instituições financeiras em Taboão da Serra com atendimento focado em soluções de crédito, incluindo opções consignadas no caso da ACREDITA emprestimo consignado.",
+          "Qual tipo de crédito você busca, qual valor e prazo deseja simular e qual bairro ou região de Taboão da Serra prefere para o atendimento?"
+        ],
+        "fontes": []
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Unidades | Vazoli Empréstimos e Financiamentos",
+          "link": "https://vazoli.com.br/unidades"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Servidor de Taboão da Serra, seu crédito com desconto em folha está aqui",
+          "link": "https://flex.corbannodigital.com.br/taboao-da-serra/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Melhores empresas de Serviços Financeiros em Taboão da Serra - SP 2026",
+          "link": "https://www.ohub.com.br/empresas/servicos-financeiros/sp/taboao-da-serra"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Empréstimo consignado no Taboão, Curitiba | M&F",
+          "link": "https://emprestimobmg.com.br/areas-atendidas/curitiba/taboao/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "SERVIDOR EFETIVO DE TABOÃO DA SERRA, ESSA É PRA VOCÊ! A Liberi Soluções ...",
+          "link": "https://www.instagram.com/reel/DcTtGvHRXBs/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Empréstimos | SABESPREV",
+          "link": "https://www.sabesprev.com.br/pt-br/emprestimos"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Empréstimo para Construção | Financia Tudo em Taboão da Serra - SP",
+          "link": "https://financiatudo.com.br/emprestimo-construcao/taboao-da-serra-sp"
+        },
+        {
+          "posicao": 8,
+          "titulo": "CP Assessoria Financeira",
+          "link": "https://www.cpassessoriafinanceira.com.br/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Casa do Crédito | Soluções financeiras completas",
+          "link": "https://casadocredito.com.br/"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": "ACREDITA emprestimo consignado",
+          "tipo": "Agência de empréstimos"
+        },
+        {
+          "posicao": 2,
+          "titulo": "$L CredLever",
+          "tipo": "Agência de empréstimos"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Taboão Cred BMG Empréstimos",
+          "tipo": "Instituição financeira"
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Busca local com mapa (agências de consignado e correspondente de banco). Orgânicos só comerciais: rede de lojas, plataformas de consignado de servidor, diretório, página de outro Taboão (Curitiba), Instagram, fundo de pensão.",
+    "visaoDeIA": "Duas frases que só listam as agências do mapa; sem fonte e sem citar este site.",
+    "concorrentes": "Fracos: nenhuma página oficial nem guia local no topo; este guia não aparece na primeira página."
+  },
+  "serpImpact": [
+    {
+      "dado": "Conferência do Procon no Procon-SP",
+      "efeito": "Horário (seg–sex, 8h30–16h30), telefones 4786-2987/2986 e e-mail entraram; 'sem agendamento' segue atribuído à notícia da Prefeitura."
+    },
+    {
+      "dado": "Lista de unidades do Banco do Povo do Estado",
+      "efeito": "Unidade oficial na Rua Cesário Dau, 535 (Jardim Maria Rosa), (11) 4788-7888; curso obrigatório; a frase 'no mesmo complexo do Procon' foi corrigida."
+    },
+    {
+      "dado": "Outras pesquisas: 'empréstimo na conta de água' (Sabesp, WhatsApp, onde fazer, com nomes de financeiras)",
+      "efeito": "Parágrafo novo com a regra geral do crédito e link para a conta de luz; nomes de financeiras não entraram."
+    },
+    {
+      "dado": "PAA urgente (R$ 2.000, R$ 3 mil) e 'banco mais fácil de aprovar'",
+      "efeito": "Já coberto pelo bloco de urgência."
+    },
+    {
+      "dado": "Orgânicos de consignado de servidor de Taboão",
+      "efeito": "Já coberto pelo item 'convênio novo'."
+    },
+    {
+      "dado": "Outras pesquisas com marcas (Vazoli, PIKI, Crefaz, Mister Money, Meu Tudo, Sabesprev); visão de IA com lojas",
+      "efeito": "Não entraram: marca e ranking de lojas."
+    }
   ]
 }
