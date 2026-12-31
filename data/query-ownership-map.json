@@ -1074,5 +1074,12 @@
       "/emprestimos/emprestimo-com-garantia-de-imovel/",
       "/emprestimos/emprestimo-com-garantia-de-veiculo/"
     ]
+  },
+  "juros compostos": {
+    "canonicalOwner": "/calculadoras/juros-compostos/",
+    "supportingPages": [
+      "/juros-e-cet/como-calcular-juros-de-emprestimo/",
+      "/juros-e-cet/taxa-mensal-e-taxa-anual/"
+    ]
   }
 }

@@ -873,6 +873,53 @@
       "updatedAt": "2026-09-30"
     },
     {
+      "id": "juros-compostos",
+      "name": "Calculadora de juros compostos",
+      "shortName": "Juros compostos",
+      "route": "/calculadoras/juros-compostos/",
+      "cta": "Calcular juros compostos",
+      "type": "calculadora",
+      "category": "juros-taxas-e-custos",
+      "situation": "entender-numeros",
+      "question": "Quanto uma dívida ou aplicação vira com juros sobre juros?",
+      "whenItHelps": "Veja o valor final, os juros e a diferença para os juros simples, mês a mês, com taxa ao mês ou ao ano.",
+      "calloutLead": "Juros compostos incidem sobre o saldo que já inclui os juros anteriores. Veja quanto isso pesa no prazo que você escolher.",
+      "badge": "Simples × compostos",
+      "aliases": [
+        "juros sobre juros",
+        "calcular juros compostos",
+        "fórmula de juros compostos",
+        "juros compostos com aporte mensal",
+        "montante juros compostos",
+        "quanto rende com juros compostos",
+        "bola de neve da dívida"
+      ],
+      "keywords": [
+        "juros compostos",
+        "calculadora de juros compostos",
+        "juros compostos fórmula",
+        "juros compostos e simples",
+        "juros compostos exemplos",
+        "simulador de juros compostos"
+      ],
+      "tags": [
+        "juros-compostos",
+        "taxa-de-juros",
+        "capitalizacao"
+      ],
+      "triggerTerms": [
+        "juros compostos",
+        "juros sobre juros",
+        "capitalização",
+        "bola de neve"
+      ],
+      "defaultNextSteps": [
+        "conversor-de-taxas",
+        "emprestimo"
+      ],
+      "updatedAt": "2026-12-31"
+    },
+    {
       "id": "iof-emprestimo",
       "name": "Calculadora de IOF de empréstimo",
       "shortName": "IOF do empréstimo",
