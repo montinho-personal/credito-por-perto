@@ -598,6 +598,13 @@
           "optional": true
         },
         {
+          "id": "juros-compostos",
+          "title": "Quer ver quanto a taxa pesa com o tempo?",
+          "toolId": "juros-compostos",
+          "whyThisStep": "Juros compostos incidem sobre o saldo que já tem os juros anteriores; a conta mostra o efeito mês a mês.",
+          "optional": true
+        },
+        {
           "id": "entender-iof",
           "title": "E o IOF, de onde sai?",
           "toolId": "iof-emprestimo",
