@@ -17,17 +17,17 @@
       "organization": "Prefeitura Municipal de Indaiatuba — Defesa do Consumidor",
       "documentTitle": "Defesa do Consumidor (Procon Indaiatuba)",
       "sourceLocation": "https://www.indaiatuba.sp.gov.br/gabinete-do-prefeito/defesa-do-consumidor/",
-      "checkedAt": "2026-09-12",
-      "extractedFact": "O Procon de Indaiatuba atende na Av. Francisco de Paula Leite, 2263 — Jardim Kioto II, de segunda a sexta das 10h às 15h, pelos telefones (19) 3835-6200 e (19) 3834-7601 e pelo e-mail juridico.procon@indaiatuba.sp.gov.br.",
+      "checkedAt": "2026-12-31",
+      "extractedFact": "Em 31/12/2026: Rua Vinte e Quatro de Maio, 1670, Ponto Cidadão — Centro; 8h às 17h, segunda a sexta; (19) 3816-9254; juridico.procon@indaiatuba.sp.gov.br.",
       "relevanceToReader": "Endereço e horário vigentes do atendimento municipal de defesa do consumidor — divergentes do cadastro estadual, que ainda registra a sede anterior."
     },
     {
       "organization": "Procon-SP",
       "documentTitle": "Municípios conveniados — Indaiatuba",
       "sourceLocation": "https://www.procon.sp.gov.br/indaiatuba/",
-      "checkedAt": "2026-08-16",
-      "extractedFact": "O cadastro do Procon-SP registra o Procon de Indaiatuba na Rua 24 de Maio, 1670 — Vila Furlan (Ponto Cidadão) — endereço anterior, superado pelo que a Prefeitura divulga.",
-      "relevanceToReader": "Cadastro estadual desatualizado: é a fonte que ainda circula em listas de terceiros e leva o leitor à porta errada."
+      "checkedAt": "2026-12-31",
+      "extractedFact": "Procon de Indaiatuba: Rua 24 de Maio, 1670 – Vila Furlan (Ponto Cidadão), CEP 13339-315, (19) 3816-9254, segunda a sexta das 8h às 17h.",
+      "relevanceToReader": "Confirma o endereço atual, igual ao da Prefeitura."
     },
     {
       "organization": "Prefeitura de Indaiatuba",
@@ -36,14 +36,22 @@
       "checkedAt": "2026-08-16",
       "extractedFact": "A prefeitura noticiou mais de uma mudança de sede do Procon nos últimos anos (incluindo endereço na Av. Francisco de Paula Leite, 2263 — Jardim Kyoto II).",
       "relevanceToReader": "Como a sede já mudou mais de uma vez, o morador deve confirmar o endereço vigente por telefone antes do deslocamento."
+    },
+    {
+      "organization": "Prefeitura de Indaiatuba",
+      "documentTitle": "Banco do Povo oferece linha de crédito Empreenda Mulher (notícia de 01/03/2023)",
+      "sourceLocation": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/32038/banco-do-povo-oferece-linha-de-credito-empreenda-mulheR",
+      "checkedAt": "2026-12-31",
+      "extractedFact": "Banco do Povo na Rua 24 de Maio, 1670 - Centro (Ponto Cidadão, antiga Rodoviária); (19) 3816-9250 e 3816-9251; indaiatuba@bancodopovo.sp.gov.br; sem restrição na Serasa e no Cadin Estadual.",
+      "relevanceToReader": "Contato do Banco do Povo; dado de 2023, declarado."
     }
   ],
   "consumerProtectionResources": [
     {
       "organization": "Procon Indaiatuba",
-      "service": "Av. Francisco de Paula Leite, 2263 — Jardim Kioto II; segunda a sexta das 10h às 15h; telefones (19) 3835-6200 e (19) 3834-7601; e-mail juridico.procon@indaiatuba.sp.gov.br",
+      "service": "Ponto Cidadão, Rua Vinte e Quatro de Maio, 1670 — Centro (CEP 13339-315); segunda a sexta, 8h às 17h; (19) 3816-9254; e-mail juridico.procon@indaiatuba.sp.gov.br (Prefeitura e Procon-SP concordam em 31/12/2026)",
       "officialSource": "https://www.indaiatuba.sp.gov.br/gabinete-do-prefeito/defesa-do-consumidor/",
-      "checkedAt": "2026-09-12"
+      "checkedAt": "2026-12-31"
     },
     {
       "organization": "Consumidor.gov.br (plataforma federal)",
@@ -55,9 +63,9 @@
   "verifiedLocalPrograms": [
     {
       "program": "Banco do Povo Paulista — Indaiatuba",
-      "detail": "Atendimento no Ponto Cidadão, Rua Vinte e Quatro de Maio, 1.670, de segunda a sexta das 8h às 15h; telefone (19) 3816-9251; e-mail indaiatuba@bancodopovo.sp.gov.br.",
-      "officialSource": "https://www.indaiatuba.sp.gov.br/tecnologia-inovacao-e-desenvolvimento-economico/banco-do-povo/",
-      "checkedAt": "2026-08-29"
+      "detail": "Ponto Cidadão, Rua Vinte e Quatro de Maio, 1.670 — Centro; telefones (19) 3816-9250 e 3816-9251; e-mail indaiatuba@bancodopovo.sp.gov.br (notícia da Prefeitura de 01/03/2023). A página de serviço do programa estava sem conteúdo em 31/12/2026; em 29/08/2026 informava 8h às 15h.",
+      "officialSource": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/32038/banco-do-povo-oferece-linha-de-credito-empreenda-mulheR",
+      "checkedAt": "2026-12-31"
     }
   ],
   "verifiedServiceInformation": [],
@@ -74,6 +82,145 @@
     "A concorrência bancária local forte melhora propostas para quem compara e usa portabilidade"
   ],
   "pendingVerification": [
-    "Endereço e horários vigentes do Procon (histórico de mudanças de sede)"
+    "Horário vigente do Banco do Povo (página de serviço vazia em 31/12/2026)",
+    "Sede do Procon: histórico de mudanças; reconferir na próxima revisão"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo indaiatuba",
+      "data": "2026-12-31",
+      "aparelho": "mobile",
+      "local": "Indaiatuba,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "emprestimo pessoal indaiatuba",
+        "emprestimo consignado indaiatuba",
+        "emprestimo para negativado indaiatuba",
+        "empréstimo pessoal indaiatuba",
+        "emprestimo em indaiatuba",
+        "empréstimo indaial"
+      ],
+      "pessoasTambemPerguntam": [
+        "Onde posso fazer um empréstimo urgente?",
+        "Como conseguir 2.000 reais urgentemente?",
+        "Qual o banco mais fácil de aprovar um empréstimo?",
+        "Qual banco libera empréstimo mesmo com o nome sujo?"
+      ],
+      "outrasPesquisas": [
+        "Agiota Indaiatuba WhatsApp",
+        "Mais Cred empréstimo",
+        "Empréstimo pessoal",
+        "Mais Cred Soluções financeiras",
+        "Mais Cred e confiável",
+        "Empréstimo para negativado",
+        "Mais Card",
+        "Valora empréstimo",
+        "Mais card e confiável",
+        "Mais cred - Reclame AQUI",
+        "Mais cred valora",
+        "Mais Cred consignado"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "Mais Cred Soluções Financeiras destaca-se pelo volume de avaliações e pela variedade de modalidades, como empréstimo no limite do cartão de crédito em até 12x, antecipação de FGTS, crédito consignado (INSS e CLT) e renegociação de dívidas, enquanto Indacred e Cartão Cred - Indaiatuba SP complementam as opções locais de agência de empréstimos.",
+          "Qual modalidade de empréstimo, valor aproximado ou perfil de renda você busca para comparar condições ou simular propostas?"
+        ],
+        "fontes": []
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Mais Cred Soluções Financeiras 💰 (@maiscred_solucoes) · Indaiatuba, SP",
+          "link": "https://www.instagram.com/maiscred_solucoes/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Empréstimo em Indaiatuba",
+          "link": "https://www.bompracredito.com.br/emprestimo-indaiatuba"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Agente Omni Indaiatuba",
+          "link": "https://www.omni.com.br/agente/agente-omni-indaiatuba/"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Empréstimos e Créditos em Indaiatuba",
+          "link": "https://www.indaiatubafacil.com.br/guia/servicos/emprestimos-e-creditos-1772"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Banco do Povo oferece linha de crédito Empreenda Mulher",
+          "link": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/32038/banco-do-povo-oferece-linha-de-credito-empreenda-mulheR"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Finamax - Empréstimo pessoal, Financiamento e Investimento | Finamax",
+          "link": "https://www.finamax.com.br/"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Creditas: Empréstimo com a menor taxa do mercado",
+          "link": "https://www.creditas.com/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Crefisa, Contrate agora mesmo seu empréstimo com responsabilidade.",
+          "link": "https://www.crefisa.com.br/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Becker Financeira | Empréstimo Pessoal, Consignado e CDC",
+          "link": "https://www.beckerfinanceira.com.br/"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": "Indacred",
+          "tipo": "Agência de empréstimos"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Mais Cred Soluções Financeiras",
+          "tipo": "Instituição financeira"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Cartão Cred - Indaiatuba SP",
+          "tipo": "Agência de empréstimos"
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Busca local com mapa (três lojas de crédito). Orgânicos comerciais (Instagram de loja, comparador, correspondente, guia comercial, financeiras) e uma notícia da Prefeitura de 2023 sobre o Banco do Povo em 5º.",
+    "visaoDeIA": "Duas frases que comparam as lojas do mapa por avaliações e modalidades; sem fonte oficial e sem citar este site.",
+    "concorrentes": "Fracos: rede social, diretório e páginas comerciais; este guia não aparece na primeira página."
+  },
+  "serpImpact": [
+    {
+      "dado": "Conferência do Procon (Prefeitura e Procon-SP)",
+      "efeito": "Procon voltou ao Ponto Cidadão (Rua 24 de Maio, 1670), seg–sex 8h–17h, (19) 3816-9254; as duas fontes agora concordam. Endereço do Jardim Kioto II saiu do texto (citado como antigo)."
+    },
+    {
+      "dado": "5º orgânico: notícia do Banco do Povo (01/03/2023)",
+      "efeito": "Contatos do Banco do Povo no Ponto Cidadão e exigência de nome limpo, com a data declarada; limites da notícia não repetidos. A página de serviço do programa estava vazia."
+    },
+    {
+      "dado": "Outras pesquisas 'Agiota Indaiatuba WhatsApp'",
+      "efeito": "Já coberto pela seção do número de agiota."
+    },
+    {
+      "dado": "Autocompletar 'para negativado', 'pessoal', 'consignado'; PAA urgente, nome sujo, banco mais fácil",
+      "efeito": "Já coberto pela seção 'Para negativado, hoje, urgente'."
+    },
+    {
+      "dado": "Outras pesquisas e mapa com marcas (Mais Cred, Mais Card, Valora, Reclame Aqui); visão de IA com lojas",
+      "efeito": "Não entraram: marca e ranking de lojas."
+    },
+    {
+      "dado": "Autocompletar 'indaial'",
+      "efeito": "Não entrou: outra cidade (SC)."
+    }
   ]
 }
