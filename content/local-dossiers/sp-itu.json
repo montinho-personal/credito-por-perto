@@ -25,17 +25,25 @@
       "organization": "Procon-SP",
       "documentTitle": "Municípios conveniados — Itu",
       "sourceLocation": "https://www.procon.sp.gov.br/itu/",
-      "checkedAt": "2026-08-16",
-      "extractedFact": "Itu integra a rede de Procons municipais conveniados ao Procon-SP.",
+      "checkedAt": "2027-01-01",
+      "extractedFact": "Procon de Itu com dois postos: sede na Av. Itu 400 Anos, 111, Novo Centro, (11) 4886-9065, 8h–16h (reclamação) e 17h (informação); posto na Subprefeitura do Pirapitingui, Rod. Waldomiro Corrêa de Camargo, 14, 9h–15h.",
       "relevanceToReader": "Confirma o vínculo institucional do atendimento local."
+    },
+    {
+      "organization": "Secretaria de Desenvolvimento Econômico do Estado de São Paulo",
+      "documentTitle": "Banco do Povo — unidades e acesso às linhas",
+      "sourceLocation": "https://www.desenvolvimentoeconomico.sp.gov.br/DesenvolvimentoEconomico/institucional/Programas/banco_do_povo",
+      "checkedAt": "2027-01-01",
+      "extractedFact": "Unidade de Itu: Av. Itu 400 Anos, 111, Itu Novo Centro, CEP 13303-500, (11) 4886-9600, itu@bancodopovo.sp.gov.br; curso de qualificação empreendedora exigido.",
+      "relevanceToReader": "Endereço e telefone oficiais do Banco do Povo."
     }
   ],
   "consumerProtectionResources": [
     {
       "organization": "Procon Itu",
-      "service": "Atendimento presencial na Rodovia Waldomiro Corrêa de Camargo, nº 14 — Cidade Nova, de segunda a sexta, das 9h às 15h",
-      "officialSource": "https://itu.sp.gov.br/tag/procon/",
-      "checkedAt": "2026-08-16"
+      "service": "Posto 1 (sede): Av. Itu 400 Anos, 111 — Novo Centro (CEP 13303-500), (11) 4886-9065, segunda a sexta, 8h às 16h para reclamação e até 17h para informação. Posto 2: Subprefeitura do Pirapitingui, Rodovia Waldomiro Corrêa de Camargo, 14 — Cidade Nova, segunda a sexta, 9h às 15h.",
+      "officialSource": "https://www.procon.sp.gov.br/itu/",
+      "checkedAt": "2027-01-01"
     },
     {
       "organization": "Consumidor.gov.br (plataforma federal)",
@@ -66,7 +74,244 @@
     "A comparação pelo CET protege quem negocia no comércio tradicional"
   ],
   "pendingVerification": [
-    "Horários e telefones vigentes do Procon municipal",
-    "Endereço e horário do Banco do Povo confirmados em notícia oficial da prefeitura — reconfirmar em página de serviço ou por telefone, porque notícia envelhece mal para dado de atendimento."
+    "Site da Prefeitura de Itu bloqueado por verificação (Cloudflare) em 1º/1/2027: horários do Procon só pelo Procon-SP",
+    "ITUPREV: página de empréstimo consignado bloqueou o acesso (403); conferir regras do consignado do aposentado municipal",
+    "Horário atual das duas unidades do Banco do Povo (notícia da Prefeitura)"
+  ],
+  "serpEvidence": [
+    {
+      "busca": "empréstimo itu",
+      "data": "2027-01-01",
+      "aparelho": "mobile",
+      "local": "Itu,State of Sao Paulo,Brazil",
+      "autocompletar": [
+        "empréstimo itau",
+        "empréstimo ituiutaba",
+        "empréstimo itau consignado",
+        "empréstimo itau clt",
+        "empréstimo itau negativado",
+        "empréstimo itau cai na hora",
+        "empréstimo itau simulador",
+        "empréstimo itau inss",
+        "emprestimo itau",
+        "empréstimo itumbiara",
+        "emprestimo ituverava",
+        "emprestimo ituporanga",
+        "empréstimo itupeva",
+        "emprestimo pessoal itu",
+        "emprestimo pessoal ituiutaba"
+      ],
+      "pessoasTambemPerguntam": [
+        "Onde posso fazer um empréstimo urgente?",
+        "Quanto fica 10.000 financiado em 24 vezes?",
+        "O Itaú libera empréstimo para negativados?",
+        "Qual banco aceita fazer empréstimo com nome sujo?"
+      ],
+      "outrasPesquisas": [
+        "Itaú empréstimo simulação",
+        "Empréstimo pessoal",
+        "Itaú empréstimo pessoal",
+        "Empréstimo pessoal para negativado",
+        "Empréstimo pessoal online",
+        "Itaú empréstimo telefone",
+        "Empréstimo pessoal na hora",
+        "Microcrédito Itaú WhatsApp",
+        "Meu financiamento Itaú veículos boleto",
+        "Itaú financiamento de veículos telefone",
+        "Empréstimo consignado Itaú INSS",
+        "Microcrédito Itaú"
+      ],
+      "visaoDeIA": {
+        "texto": [
+          "Poupacred Itu destaca-se como instituição financeira, ao lado de ZP Fácil Empréstimos também como instituição financeira e Super Cred Financeira voltada à consultoria financeira.",
+          "Qual tipo de empréstimo você procura e qual valor e prazo deseja simular para comparar condições?"
+        ],
+        "fontes": []
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "Empréstimo Pessoal | Peça Online e Simule | Itaú",
+          "link": "https://www.itau.com.br/emprestimos-financiamentos/emprestimo-pessoal"
+        },
+        {
+          "posicao": 2,
+          "titulo": "ITUPREV | Empréstimo Consignado",
+          "link": "https://ituprev.sp.gov.br/emprestimo-consignado/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Crédito Itaú | Empréstimos e financiamentos",
+          "link": "https://www.itau.com.br/emprestimos-financiamentos"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Banco do Povo Paulista",
+          "link": "https://itu.sp.gov.br/emprego/banco-do-povo/"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Empréstimo Itaú ou Simplic? Compare os dois e veja qual o melhor para você",
+          "link": "https://www.simplic.com.br/emprestimo-itau"
+        },
+        {
+          "posicao": 6,
+          "titulo": "Crédito Consignado CLT",
+          "link": "https://www.itau.com.br/emprestimos-financiamentos/credito-do-trabalhador"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Empréstimo Banco Itaú",
+          "link": "https://www.comparaonline.com.br/emprestimo-pessoal?companhia=banco-itau"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Empréstimo com Imóvel em Garantia | Financia Tudo em Itu - SP",
+          "link": "https://financiatudo.com.br/emprestimo-imovel-garantia/itu-sp"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": "Poupacred Itu",
+          "tipo": "Instituição financeira"
+        },
+        {
+          "posicao": 2,
+          "titulo": "ZP Fácil Empréstimos",
+          "tipo": "Instituição financeira"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Super Cred Financeira",
+          "tipo": "Consultor financeiro"
+        }
+      ]
+    },
+    {
+      "busca": "empréstimo em itu sp",
+      "data": "2027-01-01",
+      "aparelho": "mobile",
+      "local": "Itu,State of Sao Paulo,Brazil",
+      "autocompletar": [],
+      "pessoasTambemPerguntam": [
+        "Onde posso fazer um empréstimo urgente?",
+        "Como conseguir R$ 500 urgentemente?",
+        "Como conseguir 10 mil reais urgentemente com nome sujo?",
+        "Onde achar pessoas que emprestam dinheiro?"
+      ],
+      "outrasPesquisas": [
+        "Agencia de emprego itu sp",
+        "Prefeitura de Itu Portal do Servidor",
+        "Www itu sp gov br",
+        "Empresas em Itu contratando",
+        "ITUPREV ITU",
+        "Vagas PAT Itu"
+      ],
+      "visaoDeIA": {
+        "texto": [],
+        "fontes": []
+      },
+      "organicos": [
+        {
+          "posicao": 1,
+          "titulo": "ITUPREV | Empréstimo Consignado",
+          "link": "https://ituprev.sp.gov.br/emprestimo-consignado/"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Banco do Povo Paulista",
+          "link": "https://itu.sp.gov.br/emprego/banco-do-povo/"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Empréstimo para Capital de Giro | Financia Tudo em Itu - SP",
+          "link": "https://financiatudo.com.br/emprestimo-capital-giro/itu-sp"
+        },
+        {
+          "posicao": 4,
+          "titulo": "Empréstimo Pessoal | Peça Online e Simule | Itaú",
+          "link": "https://www.itau.com.br/emprestimos-financiamentos/emprestimo-pessoal"
+        },
+        {
+          "posicao": 5,
+          "titulo": "Banco do Povo faz empréstimos de até R$ 10 mil para pequenos empresários",
+          "link": "https://itu.sp.gov.br/banco-do-povo-faz-emprestimos-de-ate-r-10-mil-para-pequenos-empresarios/"
+        },
+        {
+          "posicao": 6,
+          "titulo": "ITUANA CORRETORA DE SEGUROS - Empréstimo com Garantia de Imóvel",
+          "link": "https://www.ituanaseguros.com.br/seguros/1c36bf1b-2088-43d3-b2d4-595ae9214ccf"
+        },
+        {
+          "posicao": 7,
+          "titulo": "Desenvolve SP",
+          "link": "https://www.desenvolvesp.com.br/"
+        },
+        {
+          "posicao": 8,
+          "titulo": "Forte Negócios - Simulador de Empréstimo Consignado",
+          "link": "https://www.fortenegocios.com.br/"
+        },
+        {
+          "posicao": 9,
+          "titulo": "Invicta Financeira Itu | Itu SP",
+          "link": "https://www.facebook.com/invictafinanceiraitu/"
+        },
+        {
+          "posicao": 10,
+          "titulo": "UY3 · A infraestrutura por trás do crédito",
+          "link": "https://www.uy3.com.br/"
+        }
+      ],
+      "mapa": [
+        {
+          "posicao": 1,
+          "titulo": "ZP Fácil Empréstimos",
+          "tipo": "Instituição financeira"
+        },
+        {
+          "posicao": 2,
+          "titulo": "Super Cred Financeira",
+          "tipo": "Consultor financeiro"
+        },
+        {
+          "posicao": 3,
+          "titulo": "Poupacred Itu",
+          "tipo": "Instituição financeira"
+        }
+      ]
+    }
+  ],
+  "serpNotes": {
+    "formato": "Busca principal dominada pela marca Itaú (autocompletar, outras pesquisas, orgânicos); mapa com três lojas. Na secundária ('empréstimo em itu sp'), orgânicos oficiais no topo: ITUPREV (consignado), Banco do Povo da Prefeitura e notícia antiga do Banco do Povo.",
+    "visaoDeIA": "Só na principal: duas frases sobre as lojas do mapa; sem fonte e sem citar este site.",
+    "concorrentes": "ITUPREV e Prefeitura no topo da secundária; o resto é comercial. Este guia não aparece nas duas primeiras páginas do celular."
+  },
+  "serpImpact": [
+    {
+      "dado": "Conferência do Procon no Procon-SP",
+      "efeito": "Dois postos: sede na Av. Itu 400 Anos, 111 (8h–16h para reclamação, (11) 4886-9065) e posto do Pirapitingui (9h–15h). A 'janela das 9h às 15h' do texto valia só para o posto 2. Site da Prefeitura bloqueado (Cloudflare): declarado."
+    },
+    {
+      "dado": "2º orgânico da secundária (Banco do Povo) e lista do Estado",
+      "efeito": "Endereço Av. Itu 400 Anos, 111 e telefone (11) 4886-9600 da lista estadual; curso obrigatório."
+    },
+    {
+      "dado": "1º orgânico da secundária: ITUPREV (consignado do servidor aposentado)",
+      "efeito": "Não entrou: a página bloqueou o acesso (403); fica pendente no dossiê."
+    },
+    {
+      "dado": "PAA: urgente, R$ 500, R$ 10 mil com nome sujo, 'pessoas que emprestam dinheiro', 'R$ 10.000 em 24 vezes', 'banco com nome sujo'",
+      "efeito": "Já coberto pelo guia e pelo componente de onde conseguir crédito; a conta de 24 vezes é da calculadora de empréstimo."
+    },
+    {
+      "dado": "Autocompletar e outras pesquisas com Itaú; cidades parecidas (Ituiutaba, Itumbiara, Ituverava, Ituporanga, Itupeva)",
+      "efeito": "Não entraram: marca e outras cidades."
+    },
+    {
+      "dado": "Outras pesquisas 'Agência de emprego', 'PAT', 'Empresas contratando', 'Portal do Servidor'",
+      "efeito": "Não entraram: fora do tema de crédito."
+    }
   ]
 }
